@@ -49,6 +49,11 @@
       <button class="btn" id="btn-board">🏆 Scores</button>
     </div>
 
+    <div class="home-row">
+      <button class="btn" id="btn-hist">🕘 Historique</button>
+      <button class="btn" id="btn-err">📕 Mes erreurs</button>
+    </div>
+
     <button class="btn ghost" id="btn-solo">Entraînement contre un bot</button>
     <p class="note" id="net-note"></p>
   </section>
@@ -71,6 +76,10 @@
     <div class="panel">
       <div class="lbl-row"><span>Chapitres</span><button class="link" id="chap-all">Tout / rien</button></div>
       <div class="pills" id="chap-chips"></div>
+    </div>
+    <div class="panel" id="pl-panel" hidden>
+      <div class="lbl-row"><span>Joueurs dans le salon</span><span class="hint">toi compris</span></div>
+      <div class="pills" id="pl-chips"></div>
     </div>
     <div class="panel">
       <div class="lbl-row"><span>Difficulté</span><span class="hint">plusieurs choix possibles</span></div>
@@ -97,7 +106,7 @@
     <div class="slots">
       <div class="slot"><div class="av" id="lb-av-me"></div><div class="nm" id="lb-nm-me"></div></div>
       <div class="vs-mark">VS</div>
-      <div class="slot"><div class="av ghost-av" id="lb-av-opp">?</div><div class="nm" id="lb-nm-opp">En attente…</div></div>
+      <div class="opps" id="lb-opps"></div>
     </div>
     <p class="hint lb-pubnote" id="lb-pubnote" hidden>🌐 Ton salon apparaît dans la liste « Salons publics » de l'accueil : le premier qui clique sur « Rejoindre » joue contre toi, le duel démarre tout seul.</p>
     <p class="status" id="lb-status"></p>
@@ -124,10 +133,12 @@
         <div class="chip" id="chip-opp"></div>
       </div>
     </header>
+    <div class="mini-rank" id="mini-rank" hidden></div>
     <div class="bar"><i id="bar"></i></div>
     <div class="qcard" id="qtext"></div>
     <div class="choices" id="choices"></div>
     <div class="exp" id="exp" hidden></div>
+    <button class="btn primary" id="btn-next" hidden>Question suivante →</button>
     <div class="overlay" id="countdown" hidden></div>
   </section>
 
@@ -148,6 +159,7 @@
       <button class="icon-btn" id="rev-back" aria-label="Retour">←</button>
       <h2>Révision</h2>
     </header>
+    <button class="btn" id="rev-err" hidden>📕 Réviser mes questions ratées</button>
     <p class="hint">Les mots <span class="gl demo">surlignés en bleu</span> ont une bulle d'explication : passe la souris dessus ou touche-les.</p>
     <div id="rev-list"></div>
   </section>
@@ -164,6 +176,42 @@
     <button class="btn ghost" id="revr-up">↑ Haut de page</button>
   </section>
 
+  <!-- HISTORIQUE DES CHALLENGES -->
+  <section id="s-hist" class="screen">
+    <header class="top">
+      <button class="icon-btn" id="hist-back" aria-label="Retour">←</button>
+      <h2>Historique</h2>
+    </header>
+    <button class="btn primary" id="hist-err">📕 Réviser mes erreurs</button>
+    <p class="hint">Tes derniers challenges sur cet appareil. Touche-en un pour revoir les questions ratées.</p>
+    <div class="hs-list" id="hist-list"></div>
+    <button class="link center" id="hist-clear" hidden>Effacer l'historique</button>
+  </section>
+
+  <!-- HISTORIQUE : détail d'un challenge -->
+  <section id="s-hist-d" class="screen">
+    <header class="top">
+      <button class="icon-btn" id="hd-back" aria-label="Retour">←</button>
+      <h2 id="hd-title"></h2>
+    </header>
+    <div class="hd-res" id="hd-res"></div>
+    <p class="rv-sum" id="hd-sum"></p>
+    <div class="rf-rank" id="hd-players"></div>
+    <button class="btn primary" id="hd-drill">🔁 Réviser ces erreurs</button>
+    <h3 class="hd-mh" id="hd-mh"></h3>
+    <div id="hd-miss"></div>
+  </section>
+
+  <!-- MES ERREURS : révision des questions ratées -->
+  <section id="s-err" class="screen">
+    <header class="top">
+      <button class="icon-btn" id="err-back" aria-label="Retour">←</button>
+      <h2>Mes erreurs</h2>
+    </header>
+    <p class="hint" id="err-hint"></p>
+    <div class="theme-grid" id="err-grid"></div>
+  </section>
+
   <!-- RÉSULTATS -->
   <section id="s-result" class="screen">
     <div class="verdict" id="verdict"></div>
@@ -172,10 +220,12 @@
       <div class="vs-mark">VS</div>
       <div class="fp"><div class="av" id="rf-av-opp"></div><div class="nm" id="rf-nm-opp"></div><div class="big" id="rf-sc-opp">0</div></div>
     </div>
+    <div class="rf-rank" id="rf-rank" hidden></div>
     <p class="rv-sum" id="rv-sum"></p>
 
     <button class="btn primary" id="btn-rematch">Revanche</button>
     <button class="btn" id="btn-other">Autre matière</button>
+    <button class="btn" id="btn-drill-this" hidden>📕 Réviser mes erreurs</button>
     <button class="btn ghost" id="btn-home">Accueil</button>
 
     <div class="rv-bar">
@@ -185,7 +235,7 @@
         <button class="pill" id="rv-err">Mes erreurs</button>
       </div>
     </div>
-    <p class="hint">Touche une question pour voir la réponse et l'explication. ✓/✗ et points : toi, puis ton adversaire.</p>
+    <p class="hint" id="rv-hint">Touche une question pour voir la réponse et l'explication. ✓/✗ et points : toi, puis ton adversaire.</p>
     <div id="review"></div>
   </section>
 
