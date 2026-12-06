@@ -1,0 +1,264 @@
+148|À 3 ans|À 6 mois quoi qu'il arrive|À l'entrée à l'école
+381|1/10 000 ou 1/20 000|1/1 000 ou 1/5 000|1/500 000 ou 1/1 000 000
+382|Plus courte|Inchangée|Nulle
+383|Asthme, épilepsie, allergie|Grossesse, anémie, migraine|Hypotension, hypothyroïdie, obésité
+385|Bradycardie, somnolence, hypotension|Rougeur, urticaire, prurit|Nausées, diarrhée, fièvre
+386|Bulle d'air|Liquide clair|Résistance au piston
+387|Changer de molécule au hasard|Abandonner l'anesthésie|Doubler la dose
+388|Foie, rein|Peau, muqueuses|Sang, moelle
+389|2,2 mL|1 mL|5 mL
+390|2 mg/mL|200 mg/mL|0,2 mg/mL
+391|3,6 mg|20 mg|72 mg
+392|1-2 mg/kg|10-12 mg/kg|0,5 mg/kg
+393|7 mg/kg|0,5 mg/kg|10 mg/kg
+395|La musique|Les questions|Le tablier
+396|Rapide|Par à-coups|En bolus
+399|Fracture d'aiguille|Paralysie faciale|Trismus définitif
+400|Laisser en place|Aimant en cabinet|Tirer à la pince sans imagerie
+402|Mésial seulement|Distal seulement|Palatin
+404|1 cm au-dessus du plan occlusal|Au niveau de l'apex|Sous le plan occlusal
+405|Vers les molaires homolatérales|Parallèle au plan sagittal|Vers le plafond
+406|Gow-Gates|Spix classique|Intraligamentaire
+407|Morton, 1846|Davy, 1799|Priestley, 1772
+410|Sédation|Anxiolyse|Amnésie
+411|Hypertension|Allergie cutanée|Hypersalivation
+412|< 1 an|< 12 ans|< 18 ans
+413|Analgésie|Anesthésie chirurgicale|Dépression médullaire
+415|Oral|Tacite|Inutile
+416|Bruxisme|Traumatismes|Fluorose
+417|Fluorose, MIH|Dentinogenèse imparfaite, fusion|Taurodontisme, gémination
+418|Interne + externe|Adamantin interne + pulpe|Buccal + gingival
+419|Hypoplasie incisivo-maxillaire|Molaire à inclusion haute|Minéralisation irrégulière héréditaire
+420|« Chalky teeth »|« Milk teeth »|« Pearl molars »
+421|HMI|DMI|MHI
+423|Sucres, fructose|Fluor, calcium|Fer, vitamine D
+424|Accouchement par césarienne|Allaitement prolongé|Poids de naissance élevé
+425|6 ans|1 an|10 ans
+426|Fluor, caries|Tétine, pouce|Bruxisme, succion
+428|I sup > 6 > I inf|I inf > I sup > 6|7 > 6 > PM
+430|Esthétique|Coût|Ankylose
+431|Hygiène trop bonne|Fluorose associée|Racines courtes
+432|Émail trop dur|Pulpe trop petite|Salive trop abondante
+434|Extraction|Blanchiment|Composite d'emblée
+436|Amalgame|Composite|Couronne céramique
+439|Apexogenèse, apexification|Extraction, implant|Pulpotomie, blanchiment
+440|Endo complète|Extraction|Pulpotomie au formocrésol
+441|Coiffage direct|Abstention|Pulpotomie partielle
+442|Coiffage, endo|Pulpectomie, extraction|Blanchiment, composite
+443|Fermeture de l'apex|Retrait de la pulpe|Ankylose
+444|Formation de la racine|Pulpotomie|Retrait de la racine
+447|≈ 1 semaine|≈ 3 ans|≈ 1 mois
+448|Débris de Malassez|Fibres de Sharpey|Ligne néonatale
+449|Couleur grise, absence de saignement|Douleur, mobilité|Fistule, abcès
+450|Gutta, ZOE, iodoforme|Formocrésol, eugénol|IRM, amalgame
+452|Pulpectomie totale|Pulpotomie cervicale|Extraction
+454|Matière organique / cristaux|Les deux / rien|Rien / les deux
+455|Plus résistant|Se fraise facilement|Pas de dyschromie
+456|Formocrésol|Gutta|IRM
+457|Gutta-percha|Contention|Ankylose
+459|Formocrésol|Gutta|Amalgame
+462|10 s|30 min|1 h
+465|Ingression des molaires|Récession gingivale|Pas d'effet
+466|DDL ankylosée|DD inversée|DDL fracturée
+467|Élévateur|Curette|Anesthésie générale
+468|Fluorose des incisives|Caries des 2es molaires|Trauma des incisives
+470|42 %|18 %|48 %
+471|42 %|48 %|29 %
+472|29 %|18 %|42 %
+474|Bridge collé|Implant immédiat|Prothèse amovible
+475|L'homolatérale|Une PM|Une 7
+476|Une translation|Une égression|Une rotation
+477|Bascule mésiale|Ingression|Rotation distale
+478|Migration mésiale|Ingression|Ankylose
+479|Augmente|Inchangé|Double
+480|Retardée|Bloquée|Inchangée
+481|Translation de la 7|Fermeture parfaite|Égression de la 5
+484|Translation mésiale|Ingression|Rotation distale
+485|Intrusion des molaires sup|Ankylose de la 7|Fracture de la 5
+486|Gingivite généralisée|Récession vestibulaire|Abcès
+487|Hypercémentose|Ostéite|Croissance osseuse
+489|Diastème persistant|Égression de la 5|Bascule de la 7 inf
+490|Bascule mésiale|Ingression|Translation distale
+491|Forte|Systématique|Inversée
+496|Teinte|Sexe|Fluorose
+497|Fluorose|Diastème|Ankylose
+499|Dentiste seul|Parents seuls|Pédiatre
+501|La seule 6 saine reste|Uniquement les 3|Aucune
+502|Les 4|Aucune|Une seule
+503|Seulement les 2 atteintes|Aucune|Les 2 sup
+505|Fermeture forcée|Extraction des incisives|Disjonction
+506|Mainteneur obligatoire|Extraction des PM|Bridge
+507|6 inf|7 sup|PM1 sup
+509|Extraction des 6 inf|Extraction des 6 sup|Abstention
+510|Embrasure 6 inf/PM2 inf|Sillon distal de 7 inf|Fosse centrale de 6 inf
+511|Sillon V de 6 inf|Embrasure 6 inf/7 inf|Fosse de la 7 inf
+513|Mésiale|Au même niveau|Linguale
+514|Bascule de la 7 inf|Ankylose|Égression de la 5
+515|Diastème persistant|Ankylose de la 6|Égression de la 4
+516|Kystes|Caries|Frein court
+517|1/3 de racine|Racine complète|Germe sans racine
+518|Carie, fluorose|Fracture, nécrose|Égression, rotation
+521|Temps de contention long|Séchage de la racine|Âge du patient
+522|Cire de modelage|Gouttière thermoformée|Implant d'essai
+524|Fil rigide autotoronné|Attelle composite épaisse|Vis d'ostéosynthèse
+525|6 mois avant|1 an après|1 semaine après
+526|Remplacer une 6 de lait|Combler un kyste|Remplacer une canine de lait
+528|Prescrire des AB|Faire une radio|Recoller le fragment
+529|Fêlure d'émail|Gencive irritée|Ébréchure d'émail
+531|Fluorer|Extraire|Suturer
+532|Aspirine|Codéine|Amoxicilline
+534|Seulement les lésions visibles|Le prix des soins|Le nom de l'école
+536|Mutuelle|Assurance scolaire|Assurance auto
+537|≈ 5 %|≈ 90 %|≈ 20 %
+538|6 ans, 12 ans|2 ans, 8 ans|5 ans, 15 ans
+540|Mandibule|Les deux également|Molaires
+543|1|≥ 5|Toujours toutes
+544|Indolore, sec|Fracture, saignement nul|Fièvre, rougeur
+545|Fractures d'émail|Avulsions|Luxations latérales
+547|72 h|1 semaine|Jamais
+548|Toute plaie|Plaie de la langue|Œdème
+550|Fréquentes|Systématiques|Jamais observées
+551|Mort subite du nourrisson|Bébé secoué uniquement|Dysostose
+552|5 %|25 %|0,01 %
+554|Symétriques|Toutes récentes|Uniquement aux genoux
+555|Allergie|Morsure de chien|Auto-morsure
+556|Joyeux, bavard|Agité, rieur|Indifférent
+557|Ignorer|Fermer le dossier|Prévenir l'école
+559|Végétarisme, asthme|Fluorose, MIH|Myopie, surdité
+560|Classe III, diastèmes|Caries, plaque|Bruxisme, abrasion
+561|Qui, pourquoi, combien|Âge, poids, taille|Douleur, fièvre, saignement
+562|Facturer|Contacter l'école|Prévenir la police
+564|Bruits, douleur|Couleur, chaleur|Radio, IRM
+565|Avulsion|Fracture radiculaire|Agénésie
+566|Choc sur la dent seule|Coup de poing direct|Morsure
+567|Fracture coronaire|Pulpe atteinte|Carie
+569|Test au froid|Percussion|Sondage
+571|2 semaines|3 mois|10 jours
+572|Comparer les teintes|Vérifier l'hygiène|Mesurer la mobilité
+573|Extraire|Contentionner|Recouvrir
+574|Diagnostic, soin, facturation|Radio, AB, contrôle|Accueil, examen, sortie
+575|Point de Blair-Donati|Surjet simple|Point en U
+576|Pince Kocher|Pince à champ|Pince Péan
+577|Chlorhexidine 0,2 %|Eau oxygénée|Alcool
+578|Douleur|Saignement|Fièvre
+580|10 %|90 %|30 %
+582|Prix, goût, couleur|Âge, sexe, poids|Marque, forme, durée
+585|Fracture de l'émail|Concussion|Fêlure
+586|Angle|Hall|Mejare
+587|Émail seul|Racine fracturée|Avulsion
+588|Tissus parodontaux|Os alvéolaire|Pulpe
+589|Tiers moyen|Tiers apical|Tous équivalents
+590|Fêlure, fracture, éclat|Carie, érosion, abrasion|Nécrose, oblitération, résorption
+592|Extraction|Couronne|Endo
+593|Abstention|Extraction|Endo
+594|Composite|Couronne|Endo
+596|Endo, couronne|Extraction, implant|Fluor, surveillance
+597|Couronne céramique|Composite seul|Extraction
+599|Compression|Traction|Usure
+600|HF, silane, colle|Silane, flow, ciment|Primer, CVI, composite
+603|Carie|Brossage|Bruxisme
+604|Extraction ou implant|Apexification|Abstention
+605|Apexification d'emblée|Extraction|Endo complète
+607|Lime / fraise boule|Curette / lime|Fraise boule seule
+608|Extraction|Couronne|Implant
+609|L'os se résorbe|Aucun effet|L'os se fracture
+610|Aucune rotation|Rotation de 90°|Rotation de 45°
+611|20 à 30 %|50 %|0,01 %
+614|0°|45 à 60°|90°
+615|Bite-wing|Pano|Profil
+616|Contention|Endo complète|Abstention
+617|Contention|Abstention|Coiffage
+620|Fermeture apicale|Revascularisation pulpaire|Cicatrisation gingivale
+621|Rigide, longue, épaisse|Active, mobile, élastique|Collée sur 1 dent
+622|1 seule|Toute l'arcade|Uniquement la dent luxée
+624|Trop rigide|Inesthétique|Allergisant
+625|Luxation simple|Avulsion de DDL|Fêlure
+627|1 sem|12 sem|2 jours
+628|10 à 12 sem|3 jours|6 mois
+629|8 sem|1 jour|6 mois
+630|Couleur, âge, sexe|Type de fil, colle, sexe|Douleur, saignement, teinte
+631|Tissu de granulation|Tissu conjonctif seul|Fibrose
+632|Dent mature, choc vertical|Dent ankylosée|Dent dévitalisée
+633|Trait invisible, cal dur|Granulation, nécrose|Ankylose
+636|Endo immédiate|Extraction|Blanchiment
+637|Endo des 2 fragments|Extraction des 2 fragments|Abstention
+638|Mobilité importante|Déplacement de la dent|Saignement sulculaire abondant
+639|Contention 6 sem|Endo|Extraction
+640|Extraction|Surveillance seule|Couronne
+643|Appui vestibulaire|Traction ortho|Abstention
+644|Fracture radiculaire|Fracture coronaire|Carie
+646|Vis d'ostéosynthèse|Suture seule|Abstention
+647|Traction immédiate|Extraction|Endo immédiate
+649|Attendre|Extraire|Abstention
+650|Mettre dans un mouchoir|Extraire définitivement|Prothèse immédiate
+652|Garder la dent au sec|Brosser la racine|Mettre dans l'eau du robinet 1 h
+653|6 mois|3 mois|5 ans
+656|Composite|Extraction|Coiffage
+657|Composite|Extraction|Couronne
+658|Extraire les canines|Couronner|Ignorer
+659|CVI|Amalgame|Couronne acier
+661|3|1|4
+663|Cracking|Spalling|Flaking
+664|MTA|Ca(OH)2|Formocrésol
+667|Gutta ou IRM|Alganol ou formocrésol|Biodentine ou MTA
+668|Ca(OH)2, ZOE|Vitapex, iodoforme|NaOCl, papier
+669|1 an|3 mois|2 ans
+672|Composite|Gutta|Formocrésol
+673|Extraction|Endo|Couronne
+675|Pano|Bite-wing|Rétro des molaires
+676|À l'anesthésie locale seule|Sans anesthésie|En urgence au fauteuil
+677|Contention ou endo|Endo ou couronne|Réimplantation ou contention
+678|Contention rigide|Endo|Couronne
+681|Chute de vélo|Coup de poing|Chute en arrière
+682|Toujours 6 semaines|Toujours rigide|Systématique 2 sem
+683|Coût, esthétique|Douleur, allergie|Temps, matériel
+684|Os trop dur|Trop cher|Allergie
+685|Extraction|Contention|Endo
+686|Bite-wing|Pano|Rétro des molaires
+687|La couleur|La vitalité|La rhizalyse
+689|Trauma récent|Rhizalyse normale|Carie
+691|Aspirine|Paracétamol + codéine|Amoxicilline
+692|Classe II|Diastème|Fluorose
+693|Pas de rotation|Pas d'ouverture|Pas d'incision
+695|Extrusion|Avulsion|Concussion
+696|Extraire|Repositionner|Contentionner
+697|Couleur de la dent|Âge des parents|Saignement
+699|Toujours|Jamais|Seulement en postérieur
+700|Réimplanter|Contention|Prothèse fixe
+702|Extraire|Greffe osseuse|Contention
+703|On contentionne|On réimplante|On extrait toujours
+704|Aigu, chronique|Horizontal, vertical|Léger, sévère
+705|Durée|Couleur|Température
+708|Dilacération|Arrêt radiculaire|Séquestration
+709|10-12 ans|18-20 ans|8-9 ans
+710|Tête trop relevée|Langue trop basse|Lèvres ouvertes
+711|Surveillance|Antibiotiques|Ponction au fauteuil
+712|Carie|Ankylose|Fusion
+713|Bridge collé impossible|Implants|Pas de place
+714|Implant|Extraction|Orthodontie seule
+715|Dilacération, angulation|Fluorose, MIH|Rotation, séquestration
+717|Nécrose|Oblitération|Résorption interne
+718|Hyperhémie|Oblitération|Résorption externe
+719|Nécrose|Hémorragie|Résorption interne
+720|DDL infectée|DD ankylosée|DD en rotation
+722|Carie cachée|Fluorose|Kyste
+723|Pulpotomie ou coiffage|Antibiotiques ou abstention|Couronne ou composite
+726|-blastes|Fibroblastes|Ostéocytes
+728|Teinte|Mobilité seule|Vitalité au froid
+729|Fluorose, MIH, érosion|Carie, gingivite|Bruxisme, abrasion
+732|Colorées, fluorées|Brunes, noires|Grises, jaunes
+733|Couronne d'emblée|Extraction|Blanchiment interne
+734|Racine double|Couronne fracturée|Dent tournée
+736|Fluorose|Ankylose|Fracture
+737|Esthétique seule|Phonation|Fermer l'espace
+738|Extraire|Abstention|Contention
+741|Extraction|Abstention|Gouttière
+744|Extraction|Abstention|Gutta immédiate
+745|Carie cachée|Abcès parodontal|Fluorose
+746|Oui, toujours|Extraire|Blanchir
+747|Non, jamais|Extraire|Surveiller seulement
+748|Lobulaire, dentine, évolutive|Remplacement osseux|Interne, pulpaire
+749|Lacunes superficielles|Fusion os-racine|Ballonnement pulpaire
+751|Résorption de surface|Résorption interne|Résorption inflammatoire
+752|Croissance accélérée|Aucun effet|Égression
+L3: 382,383,385,386,388,391,392,393,400,402,405,406,407,412,413,417,418,420,421,423,424,425,426,430,431,432,447,448,452,454,455,456,457,459,462,465,466,467,470,471,472,474,475,477,478,479,480,481,484,486,487,491,497,501,502,503,505,506,511,513,514,515,516,521,522,524,525,526,537,540,544,545,547,548,550,552,555,556,557,559,560,562,564,566,569,571,572,574,575,576,577,580,582,585,586,591,592,593,599,600,603,607,608,609,610,611,614,615,616,617,621,622,624,625,627,628,629,630,632,633,637,643,644,646,649,657,658,661,663,667,668,672,673,675,676,677,678,681,684,686,687,689,691,692,693,697,699,702,705,708,709,710,711,712,713,714,722,723,726,728,732,733,734,736,737,738,744,745,746,747,748

@@ -23,10 +23,12 @@
     <div class="logo">Supa <b>BossuDeLaNaturu</b></div>
     <p class="tag">Révise en duel, en direct.</p>
 
-    <div class="home-row">
-      <button class="btn primary" id="btn-rev">📚 Révision</button>
-      <a class="btn btn-dl" href="anki/Master_Medecine_ma1.apkg" download="Master Médecine ma1.apkg">📥 Anki <small>1,7 Mo</small></a>
-    </div>
+    <button class="btn rev-hero" id="btn-rev">
+      <span class="rh-i">📚</span>
+      <span class="rh-t"><b>Fiches résumés</b><small id="rev-hero-sub">Tous tes cours, mots clés expliqués</small></span>
+      <span class="rh-a">›</span>
+    </button>
+    <button class="btn btn-dl" id="btn-anki">📥 Paquets Anki <small>choisis lesquels</small></button>
 
     <div class="group">
       <h3 class="group-t">⚔️ Multijoueur</h3>
@@ -62,9 +64,9 @@
   <section id="s-themes" class="screen">
     <header class="top">
       <button class="icon-btn" id="themes-back" aria-label="Retour">←</button>
-      <h2>Choisis une matière</h2>
+      <h2 id="themes-title">Choisis une matière</h2>
     </header>
-    <div class="theme-grid" id="theme-grid"></div>
+    <div id="theme-grid"></div>
   </section>
 
   <!-- RÉGLAGES DE LA PARTIE -->
@@ -157,7 +159,7 @@
   <section id="s-rev" class="screen">
     <header class="top">
       <button class="icon-btn" id="rev-back" aria-label="Retour">←</button>
-      <h2>Révision</h2>
+      <h2 id="rev-title">Fiches résumés</h2>
     </header>
     <button class="btn" id="rev-err" hidden>📕 Réviser mes questions ratées</button>
     <p class="hint">Les mots <span class="gl demo">surlignés en bleu</span> ont une bulle d'explication : passe la souris dessus ou touche-les.</p>
@@ -240,6 +242,14 @@
   </section>
 
 </main>
+<div class="anki-dlg" id="anki-dlg" hidden>
+  <div class="anki-box" role="dialog" aria-labelledby="anki-h">
+    <div class="anki-top"><h3 id="anki-h">📥 Paquets Anki</h3><button class="gl-x" id="anki-x" aria-label="Fermer">×</button></div>
+    <p class="hint">Coche les paquets à télécharger (à importer dans Anki : Fichier › Importer).</p>
+    <div id="anki-list"></div>
+    <button class="btn primary" id="anki-go">Télécharger</button>
+  </div>
+</div>
 <div id="toast" role="status"></div>
 <div id="gl-pop" class="gl-pop" role="dialog" aria-live="polite" hidden>
   <button class="gl-x" id="gl-x" aria-label="Fermer">×</button>
@@ -259,7 +269,9 @@
 <script src="questions/radio.js"></script>
 <script src="questions/chir.js"></script>
 <script src="questions/neuro.js"></script>
+<script src="questions/dent-ma1-q1.js"></script>
 <script src="revision/index.js"></script>
+<script src="catalogue.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

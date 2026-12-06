@@ -1,0 +1,41 @@
+33|Couche de smear layer|Couche inhibée par l'oxygène|Couche de silane
+39|HEMA|Bis-GMA|TEGDMA
+42|Ciments et colles|CVI et compomères|Primers et silanes
+43|2 (acide + primer/bonding)|1 (tout-en-un)|4 (acide, primer, bonding, silane)
+48|15 s|60 s|5 s
+49|30 s|60 s|5 s
+65|Fracture de la restauration|Décoloration de la teinte|Nécrose pulpaire immédiate
+69|Successivement, à des profondeurs différentes|Après un rinçage intermédiaire|Uniquement dans l'émail
+89|Elle libère trop de fluor|Elle dissout le silane|Elle bloque la camphoroquinone
+97|SAM1|SAM2|CVI
+98|M&R3|M&R2|Acide phosphorique seul
+128|Céramique fondue assistée par ordinateur|Contrôle de fabrication automatisé optique|Coulée et finition assistées par ordinateur
+130|Indirecte|Semi-directe|Conventionnelle
+141|Cristaux|Charges de silice|Oxydes métalliques
+142|Matrice vitreuse|Phase résineuse|Glaçure de surface
+145|Feldspathiques, leucites, zircones|Pressées, usinées, stratifiées|Monolithiques, stratifiées, infiltrées
+155|≈ 20 GPa|≈ 200 GPa|≈ 45 GPa
+165|Capacité à se déformer plastiquement|Résistance maximale en compression|Rapport contrainte/déformation
+181|Vita Suprinity|IPS Empress CAD|Celtra Duo
+186|Bridges antérieurs de longue portée|Facettes ultra-fines sur dents dyschromiées|Piliers implantaires
+200|GC Cerasmart|Vita Suprinity|IPS e.max CAD
+211|Vitrocéramiques > hybrides > composites > conventionnelles|Conventionnelles > composites > hybrides > vitrocéramiques|Hybrides > vitrocéramiques > composites > conventionnelles
+213|Épaisseur de la colle|Teinte de la colle|Éclairage du cabinet
+228|Zircone > alumine > vitrocéramique|Alumine > vitrocéramique > zircone|Vitrocéramique > zircone > alumine
+250|Épaisseur de la céramique|Teinte de la restauration|Forme de l'armature
+253|Collage|Scellement adhésif|Mordançage
+254|Collage|Scellement|Silanisation
+255|Scellement|Scellement adhésif|Microclavetage
+259|Polycarboxylate de zinc|CVI|Oxyde de zinc-eugénol
+273|Scellement définitif des bridges étendus|Collage des facettes|Scellement des tenons coulés
+278|Polymérisation radicalaire|Photopolymérisation|Condensation
+287|Chémo, photo, duale|Provisoire, définitive, semi-définitive|Résine, silane, MDP
+288|Un silane|Un mordançage HF|Un ciment provisoire
+294|M&R3|M&R2|SAM2
+301|Polymérisation vs acide-base|Microclavetage vs collage|Les deux par polymérisation
+311|Acide phosphorique 37 %|Acide polyacrylique|EDTA
+312|Dissout la phase cristalline|Dépose une couche de silice|Polymérise la surface
+323|MDP|Primer acide|Acide phosphorique
+342|4-META|HEMA|Bis-GMA
+343|60 s|5 s|2 min
+L3: 

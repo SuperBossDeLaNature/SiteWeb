@@ -1,0 +1,289 @@
+1|ortho = correct, odontos = mâchoire|ortho = os, odontos = dent|ortho = droit, odontos = gencive
+2|forme des dents|couleur des dents|nombre des dents
+3|les caries|les maladies parodontales|les troubles de l'ATM
+4|Égyptiens|Grecs|Phéniciens
+7|Pierre Fauchard|Charles Tweed|Norman Kingsley
+8|préventif et curatif|fonctionnel et parodontal|esthétique et économique
+10|traitement, contention|extraction, chirurgie|pose d'appareils, contrôle
+13|accélérer la croissance|réduire la durée du traitement|éviter la carie
+14|face, radio, modèles|profil, ATM, langue|endobuccal, phonation, posture
+16|la ligne bipupillaire|le plan de Francfort|la ligne horizontale vraie
+17|attendre la fin de croissance|abstention|meulage sélectif
+18|panoramique|CBCT systématique|rétro-alvéolaire
+19|Camper, Simon, Dreyfus|occlusal, palatin, bipupillaire|Spee, Wilson, Monson
+20|point le plus antérieur de la symphyse|centre du conduit auditif|point le plus bas de l'orbite
+21|centre de la selle turcique|point le plus bas de l'orbite|pointe du menton osseux
+22|nasion – sella|tragus – aile du nez|nasion – gnathion
+23|les canines sup et inf|les lignes bipupillaire et bicommissurale|les 1res molaires
+24|canines temporaires|incisives centrales|2es molaires permanentes
+25|vertical|transversal|frontal
+28|l'embrasure M1–M2 inf|la fosse centrale de la M1 inf|le sillon distal de la M1 inf
+31|en arrière (distale)|alignée|décalée en vestibulaire
+32|rétroclinées|normales|ingressées
+33|proclinées|normales|égressées
+35|béance antérieure|articulé croisé|overjet négatif
+37|en avant (mésiale)|alignée|décalée en lingual
+38|supraclusion|béance antérieure|overjet augmenté
+40|résorption apicale induite|rapport axial incisif|recul alvéolaire inférieur
+41|l'âge du patient|la classe molaire seule|la teinte des dents
+42|béance latérale|articulé inversé|occlusion en ciseaux
+44|le maxillaire|les deux également|aucune
+47|aligné|dévié du côté opposé|inchangé
+48|1–2 ans|8–10 ans|12–14 ans
+50|les dents de sagesse|les lèvres|les doigts
+51|sagittal et vertical|sagittal uniquement|transversal uniquement
+52|3–4 ans|10–12 ans|14–15 ans
+54|supraclusion|articulé croisé antérieur|classe III
+55|dents définitives|premières molaires|dents de sagesse
+56|incisives inf|palais mou|plancher buccal
+58|la couleur des lèvres|l'odeur de l'haleine|la mobilité dentaire
+60|meulage sélectif|chirurgie|extraction
+61|long et musclé|large et épaté|busqué
+64|articulé croisé antérieur|supraclusion|diastème médian
+65|ronflements|énurésie|maux de ventre
+66|test du coton|test au froid|test de la paille
+68|tête en arrière, dos cambré|tête droite, épaules relevées|tête penchée sur le côté
+69|haute, au palais|entre les incisives|contre les molaires
+70|longueur de la mandibule|hauteur du nez|largeur des joues
+71|diastèmes|béance|ankylose
+72|macroglossie|glossite|frénulite
+75|rétrusion maxillaire, supraclusion|classe III, diastèmes|ankylose, inclusion
+77|DDM par manque de place|agénésie de molaire|ankylose
+79|bruxisme → abrasion|carie → fracture|tabac → coloration
+80|pano, CBCT, IRM|téléradio, scanner, échographie|empreintes, IRM, rétro-alvéolaires
+81|le dépistage des caries|la localisation 3D d'une dent incluse|le bilan parodontal
+83|téléradio de profil|pano|bite-wing
+84|1 an|5 ans|7–8 ans
+85|3 ans|8 ans|12 ans
+86|3 ans|10 ans|12 ans
+87|3 ans|5 ans|12 ans
+88|5 ans|3 ans|après la fin de croissance
+89|pic pubertaire|5 ans|après 15 ans
+91|dents définitives présentes|meilleure coopération|moins cher
+92|correction spontanée|aucun effet|classe II
+93|béance antérieure|classe II div 2|exognathie
+94|classe III squelettique|béance antérieure|endognathie maxillaire
+95|recul|ingression|égression
+97|meilleure hygiène|coût réduit|moins de douleur
+98|diminué|négatif|nul
+99|augmenté|toujours positif|inchangé
+101|5–7°|−2–0°|8–10°
+103|I squelettique|II squelettique|II div 2
+104|SNB − SNA|SNA + SNB|FMA − SNA
+106|concave|droit|plat
+107|titane uniquement|résine|nickel uniquement
+109|hebdomadaire|trimestrielle|annuelle
+110|3 à 6 mois|4 à 5 ans|1 mois
+111|gouttière de blanchiment ou bague|masque facial ou twin-block|disjoncteur ou quad-hélix
+112|1res prémolaires|incisives latérales|canines
+114|croissance, rapidité, coopération|caries, ATM, phonation|béance, bruxisme, déglutition
+115|bagues vestibulaires métal|appareils amovibles|masques
+117|classe I|classe III|classe II div 2
+118|BSSO|génioplastie|Le Fort III
+119|Le Fort I|SARPE|DO
+121|attendre 1 an|extraction préventive|bilan sanguin
+123|fonctionnel|dentaire seul|normal
+125|béance latérale|ankylose|égression
+126|il provoque des caries|il bloque la croissance de la mandibule|il gêne la phonation
+127|les caries|les dents de sagesse|les agénésies
+128|RPE (Rapid Palatal Expansion)|Hyrax|quad-hélix
+130|appareil de Blue Grass|twin-block|masque de Delaire
+131|classe III|supraclusion|agénésie
+132|denture|les deux|aucune
+134|24 / 32|20 / 28|16 / 32
+135|homodonte|polyphyodonte|diphyodonte
+136|prémolaires et molaires|incisives et prémolaires|canines et molaires
+138|3e semaine in utero|3e mois in utero|naissance
+141|gencive → bord incisif|apex → collet|pulpe → émail
+142|Angle, Tweed|Bolton, Ricketts|Ericson, Kurol
+143|16e siècle|19e siècle|20e siècle
+144|initiale, intermédiaire, finale|préparatoire, active, passive|coronaire, radiculaire, apicale
+145|former la racine|guider l'éruption|résorber la dent lactéale
+147|1/4|1/2|totale
+149|rhizalyse + pression linguale|sac folliculaire + cément|occlusion + pression labiale
+151|accélérateur|guide|aucun rôle
+154|minéralisation cuspidienne|émail achevé|apparition en bouche
+155|prolifération épithéliale|émail achevé|fermeture apicale
+156|minéralisation cuspidienne|apparition en bouche|mise en place fonctionnelle
+157|émail achevé|mise en place fonctionnelle|fermeture apicale
+158|apparition en bouche|fermeture apicale|déplacement, adaptation
+159|mise en place fonctionnelle|usure fonctionnelle|émail achevé
+160|fermeture apicale|usure fonctionnelle|mise en place fonctionnelle
+161|déplacement, adaptation|fermeture apicale|apparition en bouche
+163|4e (apparition en bouche)|3e (émail achevé)|8e (usure)
+164|ankylose, carie|fracture, nécrose|égression, mobilité
+166|5e|6e|3e
+168|odontoblastes, améloblastes|cémentoblastes|fibroblastes gingivaux
+169|émail|pulpe|gencive
+171|ankylose de la canine|carie des IL|égression des PM
+172|salive, lèvres, gencive|alimentation, fluor, brossage|pulpe, cément, émail
+174|1res molaires|canines|2es molaires
+175|IC sup, IC inf, IL inf, IL sup|IL inf, IC inf, IC sup, IL sup|IC inf, IL inf, IC sup, IL sup
+176|6–12 mois|18–24 mois|24–30 mois
+177|12–18 mois|6–12 mois|24–30 mois
+178|18–24 mois|12–18 mois|36–42 mois
+180|dents surnuméraires|dents de sagesse|dents géminées
+182|esthétique, phonation, goût|respiration, posture, audition|fluor, salive, défense
+185|très profond|inversé|nul
+186|excès de place|classe III|agénésie
+187|distal de 53 et 63|mésial de 73 et 83|distal de 54 et 64
+188|mésial de 73 et 83|mésial de 53 et 63|distal de 74 et 84
+190|espaces de Lee way|espaces de Baume|diastèmes de Nance
+191|PM plus larges que les molaires lactéales|incisives définitives plus petites|croissance de la symphyse
+192|éruption des incisives|éruption des 2es molaires|chute des canines
+193|faces mésiales des 1res molaires temporaires|pointes des canines|faces distales des 1res molaires permanentes
+194|II uniquement|I ou II|II ou III
+195|I ou III|III|toujours I
+196|I|III|I ou III
+198|en arrière|au même niveau|en lingual
+199|vers 3 ans|vers 9 ans|vers 12 ans
+200|sous les incisives lactéales|en distal des molaires lactéales|en vestibulaire des canines
+201|vestibulaire aux lactéales|distale|directement sous l'apex
+203|1 mand., 1 max., 6 mand.|6 max., 6 mand., 2 mand.|1 mand., 6 mand., 2 max.
+204|PM2 mandibulaire|canine mandibulaire|PM1 maxillaire
+208|mésiale|verticale|vestibulaire
+210|occlusion en bout-à-bout|position de repos|relation centrée
+211|Monson et Bonwill|Camper et Francfort|Spee et Monson
+213|IC sup et IL sup|canine sup et PM1 sup|PM1 et PM2 sup
+215|0 mm|5–6 mm|8 mm
+216|0 mm|5 mm|−2 mm
+218|bords incisifs sup et inf (vertical)|canines sup et inf|1res molaires
+219|recouvrement horizontal|décalage des milieux|distance canine-canine
+220|plan vestibulo-lingual|plan mésio-distal|plan vertical
+221|plan horizontal|plan vestibulo-lingual|plan occlusal
+222|plan mésio-distal|plan horizontal|plan sagittal
+223|position des dents uniquement|teinte de l'émail|longueur des racines
+225|III|I|variable
+228|la langue appuie sur les incisives|la langue repose sur le plancher|la langue est entre les dents
+229|appuie sur la papille|contre le voile du palais|derrière les incisives inf
+230|frôle les incisives|repose au plancher|contre les molaires
+233|4|12|25
+234|≈ 7|≈ 50|≈ 100
+235|la phonation des voyelles|la respiration|le brossage
+236|Angle|Moyers|Delaire
+237|mous|liquides|sucrés
+238|caries, gingivite|béance, supraclusion|mobilité, rhizalyse
+239|50 à 100|5 000 à 10 000|200 à 300
+240|oral, nasal, laryngé|volontaire, réflexe, automatique|préparatoire, réflexe, gastrique
+244|10 ± 5 g/cm²|500 ± 50 g/cm²|1 000 ± 100 g/cm²
+246|linguale vs jugale|labiale vs occlusale|jugale vs occlusale
+247|pointe sur la papille|au plancher buccal|contre le voile du palais
+248|0 – 6 mois|10 – 18 ans|6 – 12 mois
+249|âge, sexe, poids|fluor, salive, hygiène|tétine, pouce, biberon
+250|sur la papille palatine|au plancher|contre les molaires
+253|caries, gingivite, bruxisme|tabac, alcool, café|reflux, asthme, eczéma
+254|plat|large|en U
+255|béance ou supraclusion|diastème ou encombrement|classe II ou III
+256|nasion, pogonion, gnathion, menton|glabelle, tragus, gonion, nez|bipupillaire, Camper, Francfort, bicommissurale
+257|au niveau du tragus|10 mm en arrière du tragus|au niveau du gonion
+258|bizygomatique × 100 / ophryon-gnathion|nasion-menton / bigoniaque|ophryon-gnathion / largeur bigoniaque
+259|leptoprosope|mésoprosope|dolichocéphale
+260|euryprosope|leptoprosope|brachycéphale
+261|euryprosope|mésoprosope|brachyprosope
+263|glabelle → point sous-nasal|racine des cheveux → glabelle|ophryon → nasion
+264|glabelle → gnathion|racine des cheveux → bipupillaire|sous-nasal → gnathion
+265|ligne bipupillaire → sous-nasal|stomion → gnathion|nasion → menton
+266|1/2|2/3|1/4
+267|25 / 30 mm|15 / 15 mm|30 / 32 mm
+268|Simon|Ricketts|Holdaway
+270|Dreyfus|Steiner|Tweed
+272|plan occlusal|plan sagittal médian|plan de Camper
+274|transfrontal|cisfrontal|rétrofrontal
+275|cisfrontal|orthofrontal|antéfrontal
+276|transfrontal|orthofrontal|antéfrontal
+278|90° / 100°|110° / 120°|80° / 85°
+280|60–70°|120–130°|140–150°
+282|65°|90°|105°
+283|plan occlusal et ligne nasion-menton|plan mandibulaire et axe incisif|plan de Camper et plan de Dreyfus
+284|dentaires, squelettiques|précoces, tardives|congénitales, infectieuses
+287|génétiques, syndromiques|ethniques, familiales|chromosomiques, héréditaires
+288|forme, nombre, situation, structure, éruption|sagittales, verticales, transversales, mixtes, fonctionnelles|classe I, II, III, béance, supraclusion
+289|sagittal, vertical, transversal|émail, dentine, pulpe|DDM, DDD, Bolton
+290|division incomplète d'un germe|division complète d'un germe|union de racines par le cément
+291|union de 2 germes séparés|division complète d'un germe|dent supplémentaire harmonieuse
+293|une de plus|le même nombre|deux de moins
+294|1 (1 canal)|aucune|3 (3 canaux)
+295|2 (2 canaux)|aucune|3
+298|canine sup|PM2 inf|incisive centrale inf
+299|DDM par manque de place|DDD|béance
+301|émail, dentine|sup, inf|antérieure, postérieure
+302|fusions, géminations, transpositions|inclusions, ectopies, rotations|micro-, macro-, taurodontie
+303|surnuméraire|dysmorphique|conoïde
+306|paramolaire|distomolaire|odontome
+307|syndrome de Down|syndrome de Crouzon|syndrome de Pierre Robin
+309|reins, foie, dents|membres, peau, cheveux|cœur, poumons, yeux
+311|0,5–1 %|20–25 %|12–15 %
+315|6–7 %|0,1 %|10 %
+316|incisive latérale sup|PM2 supérieure|canine supérieure
+317|PM2 inférieure|incisive centrale inf|canine inférieure
+318|incisive latérale inf|canine supérieure|1re molaire
+319|PM2 supérieure|canine supérieure|incisive centrale sup
+320|incisive latérale inf|1re molaire|incisive centrale sup
+322|PM2 inférieure|incisive latérale sup|canine sup
+325|dent sortie en mauvaise position|dent sans racine|dent fusionnée à l'os
+326|incisive centrale sup|PM2 inférieure|canine inférieure
+327|canine inférieure|PM2 inférieure|1re molaire
+328|10–12 %|0,1 %|20 %
+329|50 % / 50 %|15 % / 85 %|70 % / 30 %
+331|carie, fracture|béance, supraclusion|ankylose, égression
+332|12 %|85 %|25 %
+334|6 ans|15 ans|18 ans
+335|carie, trauma, fluor|bruxisme, tabac|caries précoces, sucre
+336|Down, Turner|Marfan, Ehlers-Danlos|Gardner, Gorlin
+337|carie profonde, fluor, bruxisme|ortho précoce, sucette|tabac, alcool, café
+338|génétique (Peck)|guidance des IL (Becker)|trauma de la lactéale
+339|DDM (Jacobs), trauma|infection, ankylose|tétine, pouce
+341|80–95 %|1–5 %|50–60 %
+343|carie, fracture, nécrose|rotation, transposition, fusion|ankylose, égression, dilacération
+344|asiatique|africaine|hispanique
+345|Andreasen|Becker|Mossey
+346|la taille de la canine lactéale|la longueur de la racine|l'âge du patient
+348|mésial à la bissectrice de l'IL|distal à la tangente distale de l'IL|au-delà de la tangente mésiale
+349|distal à la bissectrice de l'IL|au-delà de la tangente mésiale|distal à la tangente distale
+350|mésial à la bissectrice|distal à la bissectrice|distal à la tangente distale
+352|98 %|12 %|45 %
+353|78 %|50 %|12 %
+354|6–7 ans|12–14 ans|15 ans
+356|mobilité, carie|rotation, diastème|ankylose, infraclusion
+357|bite-wing ou pano seule|rétro-alvéolaire unique|téléradio de profil
+358|extraction de la canine définitive|abstention jusqu'à 15 ans|extraction de l'IL
+359|12 % en 6–12 mois|78 % en 1 mois|95 % en 2 ans
+361|extraction systématique|abstention|autotransplantation d'emblée
+362|47,7 %|1,5 %|78 %
+363|12,5 %|78 %|98 %
+364|taille des dents sup et inf|taille des mâchoires sup et inf|longueur des racines
+365|diastèmes|béance|supraclusion
+366|encombrement|classe II|rotation
+367|sup, inf, mixte|sagittale, verticale, transversale|dentaire, alvéolaire, basale
+369|abrasion palatine|carie proximale|ankylose
+370|incisives|M1 / M2|canines
+371|disto-linguale|mésio-linguale|disto-vestibulaire
+374|rotation des PM|ankylose de M1|égression de M2
+375|taille des dents et périmètre d'arcade|maxillaire et mandibule|racines et couronnes
+376|Kollmann|Tweed|Ericson
+377|Σ MD 6 max. × 100 / Σ MD 6 mand.|Σ MD 12 mand. / Σ MD 12 max.|Σ VL 6 mand. × 100 / Σ VL 6 max.
+378|91,3 %|65,4 %|100 %
+380|diastèmes inf, encombrement sup|surplomb augmenté|béance antérieure
+383|haut, bas, milieu|dentaire, gingival, osseux|antérieur, latéral, postérieur
+384|rétrochéilie|incompétence labiale seule|lèvre inf éversée seule
+385|< 107°|= 90°|> 135°
+387|prochéilie|béance labiale|gummy smile
+389|DDM par excès de place|macrodontie|agénésies
+390|15, 25, 35, 45|11, 21, 31, 41|16, 26, 36, 46
+391|> 1 mm|> 8 mm|< 0 mm
+395|toujours < 135°|toujours > 135°|toujours = 135°
+396|condyle antérieur → luxation|aucune|ankylose
+397|béance, diastèmes, gingivite|carie, fluorose, MIH|fracture, nécrose, ankylose
+398|supraclusion|articulé croisé|proalvéolie
+399|deep bite, sillon accentué|diastèmes, prochéilie|rétrochéilie, abrasion
+400|surcharge du guide antérieur|condyle distal|luxation discale
+401|carie des molaires|fracture des incisives|abrasion palatine
+403|exoalvéolie|proalvéolie|supraclusion
+404|béance antérieure|classe III dentaire|ankylose
+406|hyper-, hypodivergence|endo-, exognathie|infra-, supragnathie
+407|prognathie, rétrognathie, endo-, exognathie|pro-, rétroalvéolie, supra-, infraclusion|béance, supraclusion, classe II, III
+408|prognathie, rétrognathie|infragnathie, supragnathie|hyper-, hypodivergence
+409|hypodivergence|endognathie|prognathie
+412|prognathie mandibulaire|rétrognathie maxillaire|normal (classe I)
+413|béance antérieure + gummy smile|diastèmes + prochéilie|supraclusion + abrasion
+L3: 4,19,20,21,22,40,48,58,61,65,66,68,86,89,107,109,110,117,118,119,121,128,130,131,138,142,143,149,154,155,156,157,158,159,160,161,163,166,168,169,175,176,177,178,190,200,201,203,204,208,213,215,221,222,229,230,233,234,236,239,244,247,248,249,256,257,259,260,261,263,264,265,267,268,270,276,278,280,282,283,301,303,307,309,311,315,317,318,319,320,322,327,328,332,334,336,341,343,344,345,346,348,349,350,352,353,356,359,362,363,369,370,371,374,377,385,390,395,396,397,401,404,407,412

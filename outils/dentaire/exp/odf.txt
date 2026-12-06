@@ -1,0 +1,31 @@
+ODF|Orthopédie Dento-Faciale
+ANB|angle point A – Nasion – point B
+SNA|angle Selle – Nasion – point A
+SNB|angle Selle – Nasion – point B
+FMA|Frankfort-Mandibular plane Angle
+RAI|Réduction Amélaire Interproximale
+RPE|Rapid Palatal Expansion
+SPE|Slow Palatal Expansion
+BSSO|Bilateral Sagittal Split Osteotomy
+CBCT|Cone Beam Computed Tomography
+DDM|Dysharmonie Dento-Maxillaire
+DDD|Dysharmonie Dento-Dentaire
+RC|Relation Centrée
+PIM|Position d'Intercuspidie Maximale
+MV|Mésio-Vestibulaire
+M1|1re Molaire
+M2|2e Molaire
+M3|3e Molaire (dent de sagesse)
+PM|PréMolaire
+PM1|1re PréMolaire
+PM2|2e PréMolaire
+IC|Incisive Centrale
+IL|Incisive Latérale
+ICS|Incisive Centrale Supérieure
+ILS|Incisive Latérale Supérieure
+IF|Indice Facial
+MD|Mésio-Distal
+HEI|Hauteur de l'Étage Inférieur
+CT|Computed Tomography (scanner)
+NiTi|Nickel-Titane
+ATM|Articulation Temporo-Mandibulaire

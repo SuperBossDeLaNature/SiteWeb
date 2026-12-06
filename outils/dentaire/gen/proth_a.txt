@@ -1,0 +1,230 @@
+2|Oui, en premier|Au milieu, après la radio|Il n'y a pas de choix
+3|Blanchiment, facettes, implants|Couronnes, inlays, onlays|Gouttière, fluor, scellement
+5|Bite-wing + CBCT|Téléradio de profil + pano|Occlusal + CBCT
+6|Pharmacien|Kinésithérapeute|Cardiologue d'office
+7|Couleur des dents|Groupe sanguin|Marque du dentifrice
+8|Radio + sondage|Polissage + fluor|Curetage + lambeau
+10|Sinus, oreilles|Langue, joues|Muscles du cou, épaules
+11|Aucun|Seulement si symptômes|Réservé à l'ORL
+12|Caries|Mobilité|Teinte
+14|Changer de matériau|Utiliser un porte-empreinte adulte|Raccourcir le porte-empreinte
+15|Pendant la séance|Avant l'anamnèse|Au téléphone
+16|Choix du traitement|Liste des soins|Devis
+17|Esthétique, fixe, amovible, implant, ortho, chir|Radio, photo, empreinte, devis, consentement, essai|Anamnèse, examen, diagnostic, devis, pose, contrôle
+18|Brosse électrique|Fil dentaire|Bain de bouche
+19|Couronner ou bridger|Ignorer ou meuler|Implanter ou greffer
+22|Ignorer|Monter des dents plus longues|Laisser un trou
+23|Gratuite, payante, remboursée|Résine, métal, céramique|Rapide, moyenne, lente
+25|≤ 20 / jour|0 (jamais)|≤ 1 paquet
+26|Définitive|Esthétique uniquement|Contre-indiquée
+27|Ordonnance + radio|Consentement + photo|Devis + facture
+29|Environ 50 €/h|Environ 500 €/h|Environ 1 000 €/h
+30|Prix INAMI seul|Revenu du patient|Prix du labo seul
+31|Bridge + PAP résine|Implants + PAC|Couronnes postérieures + résine
+32|Coulée, finition, polissage|Montage, essai, remise|Empreinte, cire, teinte
+33|Placement|Essai maquettes|Examen initial
+35|Placement|Retouches|Empreinte primaire
+37|Essai armature|Retouches|Empreinte secondaire
+38|Essai maquettes|Empreinte|Teinte
+40|Problème de coulée|Erreur de teinte|Problème d'occlusion
+41|Teinte, forme, poids, prix|Rétention, sensibilité, goût, couleur|Douleur, saignement, mobilité, odeur
+42|Sur la maquette finale|En bouche sans rien|Sur la PAP résine
+43|Alginate|Plâtre|Cire
+45|Aucun|1 mois|1 semaine obligatoire
+48|Remplacer les dents|Esthétique|Améliorer la phonation
+50|Oui, comme une PAC|Oui, plus qu'une PAC|Par la langue
+51|Bridge, couronne, facette, inlay|Résine, implant, gouttière, ortho|Fixe, amovible, provisoire, définitive
+52|Prothèse en 2 matériaux|PAP résine + crochets|Implant + bridge
+54|Résine|Elles sont égales|Hybride
+55|QCM|Oral théorique|Travaux pratiques
+56|PAP squelettique|Implant|Bridge
+58|La muqueuse|Les implants|Les dents et la muqueuse à parts égales
+59|Esthétique, solidité, confort|Fixe, discret, rapide|Durée, remboursement, poids
+60|Prix, mutilation|Douleur, fragilité|Carie, gingivite
+61|Dento-portée|Dento-muco-portée|Implanto-portée
+62|Muco-portée|Dento-portée|Implanto-portée
+63|Ancrage stable|Protection parodontale|Contention
+66|10 ans|À vie|5 ans
+68|2 mm|3 mm|0,1 mm
+71|Esthétique|Rétention|Phonation
+72|Trois|Deux|Aucun
+73|Pince plate|Pince coupante|Pince Kocher
+75|40 ans|60 ans|65 ans
+76|Définitive|À privilégier|Hybride
+77|Angle|Applegate|Andreasen
+78|Unilatérale postérieure|Unilatérale encastrée|Antérieure
+79|Bilatérale postérieure|Unilatérale encastrée|Antérieure
+80|Bilatérale postérieure|Antérieure|Unilatérale postérieure
+81|Unilatérale encastrée|Bilatérale postérieure|Totale
+82|La gravité de l'édentement|Le nombre de dents|La mobilité
+84|III.1|I.1|IV
+85|Or-platine|Titane pur|Nickel-chrome
+86|Groupe sanguin|Tabagisme|Diabète
+88|Couronne, racine, crochet, base|Bras, appui, épaule, potence|Résine, métal, dents, crochets
+89|Barre linguale / palais|Crochet / appui|Selle / potence
+91|Toujours au maxillaire|Antérieur|Intercalaire uniquement
+94|Au JPP exactement|Au-delà du JPP|Au niveau des 6
+95|Papille rétro-incisive|Mi-palais|Rugosités palatines
+96|IV seule|III petite|I faible
+97|Classe IV|I grande, II > 3 dents|III petite/moyenne
+98|8/10 mm ; 16 mm|4/10 mm ; 3 mm|2 mm ; 20 mm
+99|I grande, II > 3 dents|I faible|Voûte ogivale
+101|Bandeau lingual|Plaque linguale pleine|Barre vestibulaire
+102|0 mm (au contact)|2 mm|3 mm
+106|Au-dessous des cinguli|Au collet|Au bord libre
+107|Esthétique|Patient jeune|Prix moins cher
+108|Le labo|Le patient|L'assurance
+109|Rétention|Stabilisation|Esthétique
+110|Bras, épaule, potence|Selle, barre, appui|Grillage, résine, dent
+112|En dessous|Au niveau exact|Indifférente
+114|Sa base|Son épaule|Toute sa longueur
+115|Rétention|Esthétique|Sustentation
+116|Potence|Appui|Selle
+117|Rétention|Calage|Esthétique
+119|L'appui du squelettique|La dent naturelle|Rien
+120|Le dentiste en bouche|Le patient|Le logiciel d'empreinte
+123|Crochet anneau|Crochet T|Crochet fourche
+124|Molaire versée|Incisive latérale|Canine esthétique
+126|Crochet anneau|Crochet double|Crochet T
+129|Molaire versée|Terminal unilatéral|Canine
+130|Côté opposé à l'édentement|Au centre de la dent|Indifférent
+132|Relie les contacts|Relie les crochets|Relie les selles
+133|Relie les appuis|Relie les crochets|Relie les potences
+134|Ligne de charge|Polygone de rétention|Axe de rotation
+135|Levier > résistance|Égalité|Aucune règle
+136|Fracture, carie, usure|Mobilité, esthétique, phonation|Translation, glissement, poids
+138|Transversal|Diagonal|Vertical
+139|Le plus antérieur possible|Au centre|Aucune rétention
+140|Crochet sans appui|Appui sur implant|Appui muqueux
+142|Barre linguale|Crochet Bonwill|Logette incisale
+144|Plâtre, cire|Silicone, alginate|Résine, métal
+145|Plâtre|Cire|Résine
+146|Thermoplastiques|Rigides|Réutilisables
+149|Rigidité, allergie, prix|Fragilité, couleur|Oxydation, toxicité
+151|Poids, prix|Corrosion, couleur|Fragilité, goût
+152|La résine|Le plâtre|La céramique
+153|Dentier|Prothèse|Plaque
+154|Elle est chère|Elle est en métal|Elle est définitive
+155|Antérieure / postérieure|Sup / inf|Résine / métal
+156|Esthétique|Coût|Phonation
+157|Aménagement de la rétention|Bras de calage|Fil d'appui
+158|Logettes|Fils d'appui|Bras de calage
+159|Logettes|Aménagement de la rétention|Mortaises
+162|Fraise flamme|Fraise cylindrique 012|Fraise boule 010
+163|0,23 mm|23 mm|0,023 mm
+164|78 N|7 800 N|10 N
+165|Incisives centrales|Incisives latérales|Dents de sagesse
+166|Esthétique, phonation|Carie, sensibilité|Rétention, prix
+169|Rien|Couronne|Extraction
+172|Rien|Meilleure rétention|Carie
+173|En « U », bords droits|Plate|Ronde profonde
+174|Oui, toujours|Oui, après fluor|Oui, sans précaution
+176|Teinte|Hygiène|Position du frein
+177|Tiers occlusal|Milieu de la couronne|Collet
+179|Tiers cervical|Bord occlusal|Collet
+180|Plus rétentif, plus esthétique|Aucune|Fracture du crochet
+182|Le patient|L'assistant|Le logiciel
+183|L'extraire d'office|La meuler|Mettre un crochet quand même
+185|Couronne télescope|Couronne Richmond|Couronne jacket
+188|Mettre un crochet quand même|Composite|Abstention
+189|Coronoplastie au cabinet|Préparation en bouche|Logette
+190|Rétention, esthétique|Calage, phonation|Isolation, protection
+192|Glissière ou bouton|Rainure ou crochet|Logette ou cingulum
+193|Rétentives|Convergentes|Divergentes
+194|Distale|Vestibulaire|Linguale
+195|Mortaise, puits|Logette, crochet|Glissière, verrou
+197|Vestibulaires|Occlusales|Proximales
+199|Tiers de la couronne|1 mm|Toute la couronne
+200|Bombée|Concave|Rétentive
+201|Résine, composite|Or seul|Titane, céramique feldspathique
+202|Coût, poids|Esthétique, couleur|Allergie, goût
+205|Bridge + crochets|PAP résine|Squelettique classique
+206|Non|Seulement si le labo accepte|Non, jamais
+207|Barre linguale|Plaque linguale épaisse|Aucun
+208|5 min|2 h|Une journée
+209|Radios|Modèles en plâtre|Vidéos
+211|Prix, crochets, matériau, amovible/fixe|Crochets, prix, amovible/fixe, matériau|Matériau, prix, amovible/fixe, crochets
+212|PAP résine|Bridge cantilever|Abstention
+213|Prothèse mixte|Prothèse télescope|Prothèse adjointe
+214|Liaison fixe-fixe|Crochet coulé|Appui occlusal
+215|Bras + appui|Selle + barre|Potence + épaule
+220|Straumann|Ivoclar|Nobel Biocare
+221|Rigide, rupteur, axial, barre|Coronaire, radiculaire, implantaire, mixte|Fixe, amovible, hybride, composite
+222|Rigides, rupteurs|Fixes, amovibles|Métal, plastique
+223|Dans la couronne|Dans la racine|Sur un plateau
+224|Hauteur faible, encombrement V-L important|Aucune hauteur|Esthétique parfaite
+225|Antérieur unitaire|Édentement total|Terminal long
+226|Couronne longue|Patient âgé|Dent dévitalisée
+228|Bouton-pression|Barre|Verrou
+230|Rapidité, prix|Résistance, réparabilité|Faible mutilation, rupteur
+231|Surcontour|Inesthétique|Rupteur
+233|Molaires, PM sup|PM inf|Molaires inf
+234|Couronne intacte|Dent mobile|Édentement terminal court
+235|Couronne fraisée|Bridge|Implant seul
+237|Rigide vs rupteur|Métal vs plastique|Intra vs extra
+238|Esthétique, phonation|Calage, appui|Isolation, protection
+239|Fragilité|Prix|Inesthétique
+240|Position sur la dent|Mode de rétention|Fabrication
+241|Rotation libre|Plusieurs mouvements|Aucun
+242|Translation axiale seule|Aucun mouvement|Rotation seule
+244|Rupteur d'office|Les deux|Ni l'un ni l'autre
+245|Rigide seulement|Rupteur seulement|Aucun
+248|Carrée, triangle|Ovale, sphère|Plate, ronde
+249|Édentement terminal long|Édentement total|Implant isolé
+250|Mettre un rupteur seul|Un seul pilier|Abstention
+251|Glissière intracoronaire|Rigide sur un seul pilier|Crochet E
+254|Encastré court|Hauteur coronaire faible|Patient jeune
+256|Crochet, appui, potence, selle, barre|Rigide, rupteur, axial, barre, glissière|Collage, scellement, vissage, ancrage, clip
+257|Âge du patient|Teinte|Marque
+258|Plus solide|Moins cher|Plus esthétique
+260|Extracoronaire glissière|Barre de Dolder|Intracoronaire
+261|Attachements sur les racines|Bridge sur racines|Abstention
+263|Pas de rotation|Translation seule|Rigide intracoronaire
+264|Radiographie 3D|Essai biscuit|Blanchiment
+265|Teinte, poids, prix|Longueur radiculaire, os, gencive|Âge, sexe, motivation
+267|Partie en plus vs en moins|Identiques|Couronne fraisée plus chère
+269|Environ 200 €|Environ 5 000 €|Environ 50 €
+270|Extraction immédiate|Implant immédiat|Attelle composite
+272|Été|Janvier-février|Pâques
+273|Environ 1 mois|Environ 2 ans|Aucun délai
+274|Meuler la couronne|Garder la couronne|Coller l'attachement
+275|Profil sans écarteurs|Occlusale|Sourire forcé
+276|Devis signé|Pose de l'amovible|Blanchiment
+278|Radio panoramique|Photo seule|Teintier
+280|Bridge haut, squelettique bas|Implants haut et bas|PAP résine haut et bas
+282|Résine|Flexible (nylon)|PAC
+283|Crochets sur dents délabrées|Extraction|Composite
+284|Intracoronaire sur 13|Barre de Dolder|Rupteur sur canine seule
+285|Une semaine avant|Après 1 mois|Le lendemain
+288|Retirer l'élément seul|Rien|Couper l'attachement
+290|Teinte, forme|Rétention, phonation|Occlusion, esthétique
+291|Teinte des dents|Fluor|Occlusion
+292|Essai cire|Essai maquette|Essai glaçure
+293|Silicone|Alcool|Eau
+295|Collage réussi|Normal|Attachement cassé
+296|Javel|Dentifrice abrasif|Vinaigre chaud
+299|Environ 200 €|Environ 5 000 €|Environ 50 €
+300|Édentement total|Patient jeune|Bruxisme
+302|Carie|Mobilité|Gingivite
+303|Bisphosphonates|Extraction|Ortho
+304|PAC complète|PAP résine|Bridge complet
+305|Inlay-onlays|Implants|Facettes
+307|PAC|PAP résine|Bridges
+308|Robot|Mâchoire|Gabarit
+309|7 jours|1 mois|24 heures
+310|Radios|Anesthésie|Frais de labo
+311|×1|×10|×1,5
+312|Diabète, HTA|Grossesse, allaitement|Âge < 18 ans
+314|BIME|VIPO|OMNIO
+315|50 à 100 €|2 000 à 3 000 €|5 000 €
+317|Remise (30 min)|Essai maquette (30 min)|Empreinte II (30 min)
+318|Empreinte I (30 min)|Occlusion + teinte (1 h)|Remise (30 min)
+320|Occlusion + teinte (1 h)|Remise (30 min)|Empreinte II (30 min)
+321|Doléances (30 min)|Essai maquette (30 min)|Empreinte I (30 min)
+322|Remise (30 min)|Empreinte II|Teinte
+323|5 jours ouvrables|1 jour|10 jours
+324|1 jour|5 jours|10 jours
+326|Le matin même|Une semaine avant|Une heure avant
+327|Teinte des dents|Essai armature|Pose
+330|Mésial PM, distal M2|Occlusal PM, cingulum M2|Vestibulaire PM, palatin M2
+L3: 3,6,7,8,9,14,18,19,20,22,25,29,30,31,32,40,41,42,43,44,52,54,55,56,57,59,60,64,66,68,72,73,75,84,85,86,88,89,93,95,96,97,98,99,100,103,104,106,107,108,111,114,116,119,120,121,123,124,125,126,127,128,129,132,133,134,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,163,164,166,168,169,170,171,172,173,174,175,176,179,180,181,182,184,187,188,192,193,194,195,197,198,199,200,201,202,203,204,205,206,208,209,210,211,215,216,217,219,220,222,224,225,227,228,229,230,231,233,234,235,236,237,238,239,240,245,246,247,248,250,252,253,254,255,256,257,260,261,262,263,265,266,267,268,269,270,271,272,273,274,280,283,284,286,287,288,289,290,292,294,295,296,297,299,301,302,303,304,305,306,307,308,309,310,311,312,314,315,316,317,318,319,320,321,322,323,324,325,327,329,330

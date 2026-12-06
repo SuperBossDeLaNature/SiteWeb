@@ -1,0 +1,218 @@
+1|« Less is more »|« Form follows function »|« Nature does nothing in vain »
+3|Teinte, opacité, brillance|Taille, symétrie, alignement|Longueur, largeur, axe
+5|Volume plus grand des centrales|Teinte plus claire des centrales|Position plus haute des centrales
+6|Zircone|Disilicate de lithium|Alumine
+7|Feldspathique|Leucite|Disilicate de lithium
+10|Vitruve|Praxitèle|Phidias
+11|Polyclète|Léonard de Vinci|Aristote
+12|Bipupillaire, Camper, Francfort|Ophryaque, Camper, bicommissurale|Bipupillaire, bicommissurale, mentonnière
+14|Nasion – menton|Pointe du nez – pogonion|Arc de Cupidon – gnathion
+15|Droit, oblique, fuyant|Classe I, II, III|Long, moyen, court
+17|Ligne bipupillaire, philtrum|Corridor buccal, zénith|Ligne médiane, embrasures
+18|S|F|E
+19|Espace de phonation|Position de repos|Longueur de la lèvre sup.
+20|Inclinaison des incisives|Position de repos|Visibilité incisive
+22|1/2 haut, 1/2 bas|2/3 haut, 1/3 bas|1/4 haut, 3/4 bas
+25|Galip Gürel|Didier Dietschi|Ronald Goldstein
+28|Concavité centrale|Teinte plus saturée|Allongement de la pointe
+29|Larges = masculin|Absentes = féminin|Étroites = féminin
+30|Forme de la lèvre inf.|Visibilité gingivale|Largeur du corridor buccal
+31|IC plus longues que IL et C|C plus longues que IC|Dents de longueurs différentes
+32|1,9 mm|5 mm|0,5 mm
+33|3,4 mm|4,5 mm|0,5 mm
+35|Teinte, forme, axe, émail|Profil, ligne médiane, DVO|Taille des dents, occlusion, hygiène
+37|Droite, en S, concave|Gingivale, dentaire, labiale|Large, étroite, moyenne
+38|La lèvre supérieure|La ligne bipupillaire|Le plan de Camper
+39|Ligne bipupillaire|Ligne ophryaque|Pointe du menton
+40|Golden proportion, RED|Zénith, ligne médiane|Axes, embrasures
+42|1,414|1,333|1,732
+43|1 / 1 / 1|1,6 / 1,2 / 0,8|1 / 0,6 / 1,6
+45|50-55 %|90-95 %|60-65 %
+46|Teintier Vita|Compas de Willis|Arc facial
+47|RED puis golden|Symétrie puis RED|Wax-up puis golden
+49|Teinte, opacité, fluorescence|Profil, DVO, lèvres|Corridor, phonétique, âge
+50|Gencive trop apicale (récession)|Dents trop longues|Défaut d'éruption des canines
+51|Allongement coronaire avec os|Orthodontie d'ingression|Abstention
+52|Gingivoplastie|Greffe conjonctive|Ingression orthodontique
+53|Agénésie, diastèmes, DVO augmentée|Classe III, béance, érosion|Fluorose, MIH, récession
+55|Arc facial|Teintier|Gouttière de blanchiment
+56|Changer la forme à tout prix|Couvrir toute la dent|Dévitaliser pour la rétention
+57|Remplacer le consentement|Choisir la teinte|Prédire la survie
+60|Magne, Belser|Okeson, Dawson|Angle, Tweed
+62|Ce qui est symétrique|Ce qui est utile|Ce qui est naturel
+63|Espace entre incisives centrales|Espace entre lèvre et gencive|Espace entre arcades au repos
+65|Profil plat en Grèce antique|Peau bronzée au Moyen Âge|Dents blanches au Japon ancien
+66|Prognathe, anguleux|Orthognathe, plat|Classe III, mince
+69|Effet halo inversé|Biais de confirmation|Effet Pygmalion
+71|Le regard|Les mains|Les pleurs
+72|Raison légale obligatoire|Partage des frais|Aide à la teinte
+73|Fluorescence|Opalescence|Translucidité
+74|Prendre la teinte sous digue|Une seule lumière froide|Prendre la teinte au scialytique
+75|Devis signé seul|Prescription médicale|Certificat d'aptitude
+76|Réversible, garanti, sans entretien|Gratuit, rapide, définitif|Indolore, garanti 10 ans, sans contrôle
+77|Non, jamais|Seulement après 50 ans|Seulement pour les facettes
+78|Recherche de naturel, refus des implants|Retour aux couronnes métal, discrétion|Méfiance envers l'orthodontie
+79|Tooth gems|Twinkles|Veneers
+80|Gencive et lèvres|Taille et occlusion|Axes et embrasures
+81|Couleur des lèvres, peau, yeux|DVO, ATM, occlusion|Profil, nez, menton
+82|La ligne bipupillaire|La gencive|Le plan de Francfort
+86|Facettes|Orthodontie seule|Blanchiment
+87|Bridge collé|Fermeture orthodontique|Prothèse amovible
+88|Réservé à l'orthodontiste|Purement prothétique|Unidisciplinaire
+90|Fraisage d'essai|Facettes provisoires collées|Blanchiment test
+91|3-4-6|4-6-3|6-3-4
+92|Teinte trop claire|Perte de l'émail|Fracture de l'angle
+93|Facettes céramique|Blanchiment|Composites directs
+94|Fracture radiculaire|Récession gingivale|Hypersensibilité
+95|La garder au sec dans un mouchoir|La frotter puis la jeter|La mettre dans l'eau du robinet 24 h
+97|Dent plus foncée|Dent plus translucide|Aucun effet
+98|Teintier Vita classique|Teintier céramique|Photo numérique seule
+100|Polychromatique|Stratifiée|Opalescente
+101|Dentine – émail – dentine|Émail seul|Opaque – émail – dentine
+103|Masse émail translucide|Pigment bleu|Plus de dentine translucide
+104|Masquer|Sillons|Fluorescence
+106|Élargissent|Raccourcissent|Accentuent la profondeur
+111|Arrondie vs pointue|Courte vs longue|Claire vs foncée
+113|Mordançage prolongé|Tenon dentinaire|Couche épaisse de flow
+114|Au sec dans un mouchoir|Au congélateur|Dans l'alcool
+116|Mélange Équivalent Oxygène Protoxyde d'Azote|Mélange Équilibré d'Oxyde de Protoxyde Anesthésique|Mélange Expansé Oxygène Pur Azoté
+118|1 sur 10|3 sur 4|9 sur 10
+119|3 à 7 %|30 à 40 %|1 à 2 %
+120|13 à 20 %|0,5 à 1 %|20 à 30 %
+122|Douleur → confiance → visites régulières|Prévention → absence de soins|Fluor → reminéralisation
+123|Une extraction|Un détartrage complet|Une pulpotomie
+124|Danger futur incertain|Souvenir traumatique|Stimulus anodin
+125|Réponse à une menace imminente|Évitement disproportionné|Panique sans objet
+126|Agression|Sidération|Agitation
+127|Anxiété sociale|Agoraphobie|Phobie spécifique situationnelle
+128|Perte totale de conscience|Abolition de la douleur|Paralysie musculaire
+129|Perte de conscience|Diminution de l'anxiété|Relaxation musculaire
+130|Hydroxyzine|Paracétamol|Antihistaminiques
+131|Midazolam|Diazépam|Morphine
+134|70 %|30 %|100 %
+136|Augmenter le N2O|Arrêter tout et attendre|Donner du midazolam
+137|Morton|Priestley|Davy
+138|Interdiction du N2O|Création du MEOPA|Formation obligatoire des dentistes
+139|Wells|Davy|Guedel
+140|Entonox|Medimix|Oxynox
+141|Janvier 2005|Mars 2010|Décembre 2018
+142|Assurance hospitalisation|Agrément INAMI|Diplôme d'anesthésiste
+146|30 min|90 min|15 min
+147|Tolérance accrue (accoutumance)|Amnésie définitive|Dépendance psychologique
+148|ASA I à III|ASA I seulement|ASA II à IV
+149|Patient sain|Atteinte systémique sévère|Menace vitale constante
+150|Atteinte systémique modérée|Menace vitale constante|Moribond
+151|Moribond|Menace vitale constante|Patient sain
+152|Adultes sains, femmes enceintes, ASA III|Bruxomanes, fumeurs, diabétiques|Enfants < 2 ans, ASA III, BPCO
+156|Stade II|Stade III|Stade I, phase 3
+158|Excitation|Anesthésie chirurgicale|Analgésie
+159|20-55 %|50-70 %|0-5 %
+160|5-25 %|50-70 %|70-90 %
+161|20-55 %|5-25 %|80-100 %
+164|Parler plus fort|Mettre de la musique|Augmenter la dose
+165|Explosion|Cristallisation du N2O|Surpression
+166|Vertical 24 h|À l'envers 12 h|Au réfrigérateur 48 h
+168|Concentration anesthésique maximale|Capacité alvéolaire mesurée|Coefficient d'absorption moyen
+169|0,75 %|50 %|1,15 %
+172|< 1 min|< 30 min|< 2 h
+176|Démixtion|Toxicité cutanée|Contamination du filtre
+177|Il comprime l'azote|Il est plus lourd que l'air|Il se lie aux parois
+178|Bohr|Haldane|Valsalva
+179|La titration lente|L'hydroxyzine|Le jeûne
+180|Glaucome, asthme, HTA|Diabète, épilepsie, allergie|Grossesse 3e trimestre, anémie, myopie
+183|3e trimestre|2e trimestre|Toute la grossesse
+184|Assistée par masque|Nasale|Au ballon
+185|GABA-A|NMDA|Dopaminergiques
+186|NMDA|Opioïdes|α2-adrénergiques
+189|40 à 50 %|99 %|60 à 70 %
+190|Céphalées|Allergie cutanée|Hypotension
+191|6 h boire, 8 h manger|Aucun jeûne|30 min boire, 1 h manger
+192|Rires, euphorie, picotements|Hypertension, tachycardie|Toux, hoquet
+193|B1|C|D
+194|Anémie ferriprive|Neuropathie diabétique|Insuffisance rénale
+195|Diabétiques, hypertendus|Enfants, femmes enceintes|Sportifs, fumeurs
+196|100 ppm / 4 h|25 ppm / 1 h|500 ppm / 8 h
+197|24 h|1 mois|3 mois
+198|BLS seul|ACLS et PALS|ATLS
+200|Moins cher|Pas de démixtion|Bouteille unique
+202|SAGE|SEVA|SOMA
+203|Réduire le débit|Arrêter la séance|Changer de masque
+209|Test au froid, test électrique|Test au chaud, percussion|Test de cavité, transillumination
+211|Dent, fauteuil, fraise|Bobo, aiguille, sang|Lumière, gant, miroir
+212|Expliquer – rassurer – récompenser|Montrer – faire – répéter|Distraire – faire – récompenser
+213|≈ 5 min|≈ 45 min|≈ 1 h
+215|Incisive centrale supérieure|Incisive latérale inférieure|Canine inférieure
+216|6-7 ans|8-9 ans|14-15 ans
+218|Tous les 3 mois|Tous les ans|Tous les 2 ans
+219|Émail épais, dentine hyperminéralisée|Fluor absent, salive acide|Racines courtes, pulpe petite
+222|Courtes et arrondies|Absentes|Calcifiées
+224|Fusionnées|Coniques|Parallèles
+225|Rhizogenèse|Ankylose|Apexification
+226|Canaux latéraux apicaux|Tubuli dentinaires|Canaux accessoires coronaires
+228|Adhesive Restorative Technique|Alternative Root Therapy|Antibacterial Resin Treatment
+230|Reminéraliser l'émail|Remplacer la pulpotomie|Blanchir la dent
+231|Peu vascularisée, fibreuse|Calcifiée, inactive|Peu innervée, nécrotique
+233|Articaïne|Lidocaïne|Bupivacaïne
+234|Extraction|Pulpectomie|Abstention
+235|Pulpectomie systématique|Coiffage direct|Apexification
+236|Le test au froid|Le test électrique|La couleur de la dent
+238|Pulpe, dentine, émail|Os, gencive, sinus|Carie, restauration, contact
+239|Fracture radiculaire|Nécrose pulpaire|Carie du plancher
+241|La nuit|Au réveil|Spontanément, sans cause
+243|Pulpectomie|Extraction|Coiffage direct
+244|Provoquée, brève|Absente|À la mastication seulement
+246|Pulpotomie|Coiffage indirect|Abstention
+247|Saignement abondant|Saignement rouge vif contrôlable|Pulpe vivante saine
+249|Syndrome du septum|Inflammation réversible|Pulpite irréversible
+250|Antibiotiques et contrôle à 1 mois|Pulpectomie au cabinet|Incision et drainage au fauteuil
+251|Mucocèle|Épulis|Fistule cutanée
+252|Fusion|Gémination|Taurodontisme
+253|Pulpotomie, apexification, extraction|Coiffage, endodontie, apexogenèse|Curetage, ART, SDF
+254|> 1/2 distance E-P, symptomatique|Effraction pulpaire|Pulpite irréversible
+256|< 1/2 distance E-P|Pulpite irréversible|Nécrose
+257|Inflammation réversible, syndrome du septum|Carie de l'émail, fêlure|Rhizalyse > 2/3, carie du plancher
+258|Faciliter l'éruption|Prévenir la carie|Éviter l'ankylose
+259|> 1/4|> 1/3|Toute résorption
+260|Anxiété, coût, âge < 4 ans|Inflammation réversible, carie occlusale|Dent asymptomatique, rhizalyse débutante
+261|Égression de la dent définitive, diastème|Ankylose, fusion|Carie de la dent voisine, fluorose
+262|Pulpotomie sans anesthésie|ART au CVI|Obturation au SDF
+264|Pulpite irréversible|Nécrose|Abcès
+265|Composite fluide|Amalgame|Ciment provisoire
+266|Formocrésol, ZOE, IRM|Gutta, ZOE, iodoforme|Sulfate ferrique, eugénol, CVI
+267|82,6 %|62 %|99 %
+268|94,4 %|60 %|99 %
+270|La pulpe radiculaire|La totalité de la pulpe|Les cornes pulpaires seules
+271|Inflammation réversible|Carie profonde asymptomatique|Dent vitale saignante contrôlable
+272|Fraise boule diamantée|Fraise Gates|Fraise cylindro-conique
+273|Ouvrir trop largement|Toucher les cornes|Rincer au sérum
+274|Torabinejad|Hall|Wells
+275|15 s|1 min|15 min
+279|82 à 94 %|5 à 10 %|94 à 99 %
+280|5 %, 1 min|38 %, 5 min|1 %, 2 min
+281|Buckley, 1904|Hermann, 1920|Hall, 2006
+283|Moins cher, radio-opaque|Plus résorbable, plus mou|Libère de l'eugénol
+285|Oxyde de zinc + eau|Hydroxyde de calcium + iode|Sulfate ferrique + eugénol
+286|ZOE avec iodoforme|CVI renforcé|Ca(OH)2 à prise rapide
+287|Composite|CVI|Amalgame
+288|1 semaine puis 1 an|3 mois puis 1 an|1 an seulement
+290|Apex radiologique|Jonction cémento-dentinaire|Bord du germe
+291|Chlorhexidine 2 %|NaOCl 0,5 %|EDTA 17 %
+294|Radio-opaque et dur comme la gutta|Insoluble|Non résorbable
+296|Cavit|Calxyl|Endomethasone
+297|Interdits < 6 ans|Interdits en Belgique|Autorisés sans restriction
+298|1 semaine puis 1 an|6 mois puis 2 ans|1 an seulement
+301|Faire une radio annuelle|Toujours anesthésier|Toujours mettre la digue
+302|Carie récidivante sur une dent extraite|Carie sur une autre face de la dent|Carie de la dent voisine
+303|Au centre de la restauration|Sur la face opposée|En profondeur, sous la pulpe
+305|Gain de temps|Raison esthétique|Demande du patient
+306|Hypersensibilité, fluorose|Abrasion, attrition|Rétention de plaque, érosion
+309|La couleur|L'humidité|La forme
+310|Carie secondaire, fracture|Bruxisme, érosion|Mauvaise teinte
+311|Au collet|Sur la face occlusale|En vestibulaire
+312|Carie secondaire vraie|Fracture de la cuspide|Mauvais choix de colle
+313|Carie active profonde|Fracture marginale|Défaut d'adhésif
+314|Carie secondaire avérée|Amalgame corrodé|Fracture radiculaire
+316|Mordançage|Fluor|Reconstitution
+318|Transillumination, CBCT, pano|Test au froid, percussion, palpation|Électrique, laser, ultrasons
+320|Très spécifique|Peu coûteux|Le plus récent
+L3: 1,3,10,11,25,29,32,33,45,46,53,54,60,65,66,79,91,105,118,119,120,137,138,139,140,141,149,150,151,159,160,161,166,169,172,178,185,186,187,189,192,195,196,197,198,201,202,206,213,216,217,233,252,263,267,268,274,275,279,280,281,282,286,288,289,291,297,298,299,301,312,313,314

@@ -1,0 +1,74 @@
+# Glossaire Logopédie
+logopède;logopédie|Thérapeute du langage et de la communication (orthophoniste en France) : prévention, évaluation, traitement et recherche, du bébé à la personne âgée.|Orthophonie
+orthophoniste|Nom français de la logopède.|Orthophonie
+Decroly|Ovide Decroly, médecin et pédagogue belge : consultation pour les troubles de la parole à Saint-Pierre (1905).|Ovide Decroly
+INAMI|Institut national d'assurance maladie-invalidité : fixe la nomenclature et le remboursement des séances de logopédie.|Institut national d'assurance maladie-invalidité
+PMS|Centres psycho-médico-sociaux : bilans et réorientations scolaires en Belgique.|Centre psycho-médico-social
+BIM|Bénéficiaire de l'intervention majorée : statut qui donne un meilleur remboursement.|
+guidance parentale|Accompagnement des parents pour qu'ils prolongent la rééducation à la maison, compris dans la séance.|
+rabattage|Détournement de patients vers son cabinet, interdit par la déontologie.|
+fonction appétitive|Désir d'entrer en communication ; absente dans l'autisme.|
+fonction ordonnatrice|Capacité à reconnaître, mémoriser et découper le flux verbal.|
+fonction réalisatrice|Production de la parole avec la bouche, les lèvres et les cordes vocales.|
+gazouillis|Vocalisations de 2 à 6 mois (sons en « R » en position couchée), sur le « clavier international ».|
+babillage;lallations|Productions de syllabes du bébé (6–9 mois) qui se réduisent progressivement aux sons de l'entourage.|Babillage
+préverbage|Phase de 6–9 mois où la boucle audio-phonatoire réduit le clavier aux sons de la langue maternelle.|
+boucle audio-phonatoire|Contrôle de sa propre production par l'audition ; absente chez l'enfant sourd.|
+métalalie;jargon|Phase (10–14 mois) de répétitions différées et de jargon, avec l'intonation de la langue mais sans mots.|
+angoisse du 8e mois|Peur de l'étranger vers 8 mois : l'enfant distingue sa mère des autres ; il parle moins et intègre plus.|Angoisse de séparation
+pré-concept;pré-concepts|Concept incomplet du jeune enfant (un mot couvre une catégorie trop large ou trop étroite).|
+langage constitué|Stade (≈ 3 ans) où l'enfant dialogue avec « je, tu, il ».|
+Dame de Fay|Épreuve de dessin narratif utilisée après 6 ans (« une dame se promène et il pleut »).|
+dessin du bonhomme|Épreuve de développement avant 6 ans : têtard vers 3 ans, tronc vers 5 ans.|
+FOXP2|Gène du chromosome 7 lié au langage, découvert dans une famille anglaise (« KE ») aux troubles de l'articulation.|FOXP2
+aphasie|Perte du langage par lésion cérébrale : Broca (perte des mots, « Tan Tan ») ou Wernicke (discours fluide incompréhensible).|Aphasie
+Broca|Aire du lobe frontal gauche liée à la production du langage ; sa lésion donne une aphasie non fluente.|Aire de Broca
+Wernicke|Aire temporale liée à la compréhension ; sa lésion donne un discours fluide mais incompréhensible, sans conscience du trouble.|Aire de Wernicke
+bilinguisme|Usage de deux langues ; analysé selon la compétence, le lien langage-pensée, l'âge, le statut socio-économique et l'identité.|Bilinguisme
+additif|Bilinguisme où les deux langues sont valorisées (néerlandais + français).|
+soustractif|Bilinguisme où une langue est dévalorisée (wallon + français).|
+acculturé;acculturé anomique|Bilingue qui renonce à son identité d'origine ; « anomique » s'il n'appartient plus à aucun groupe.|Acculturation
+phonétique|Science de la substance des sons de la parole.|Phonétique
+phonologie|Étude des phonèmes d'une langue et de leurs oppositions.|Phonologie
+phonème;phonèmes|Plus petite unité sonore distinctive, sans sens (36 en français) : 2e articulation du langage.|Phonème
+monème;monèmes|Plus petite unité porteuse de sens (« port » dans « emporter ») : 1re articulation du langage.|Monème
+aperture|Degré d'ouverture de la bouche pour une voyelle.|
+labialisation|Arrondissement et avancée des lèvres pour une voyelle.|
+occlusive;occlusives|Consonne produite par une fermeture puis un relâchement brusque (p, t, k).|Consonne occlusive
+constrictive;constrictives|Consonne produite par un rétrécissement qui donne un bruit continu (f, s, ch).|Consonne fricative
+sourde;sonore|Une consonne sonore fait vibrer les cordes vocales (d, b, v), une sourde non (t, p, f).|Voisement
+co-articulation|Influence des sons voisins sur la production d'un son, qui rend difficile un son placé au milieu du mot.|Coarticulation
+sigmatisme|Trouble de la prononciation du « s » (zozotement).|Sigmatisme
+chuintement|Prononciation déformée des sifflantes (« s » prononcé « ch »).|
+interdentalité|Langue interposée entre les incisives pendant la parole (t, d, n, s).|
+déglutition|Action d'avaler, en 3 phases : orale (volontaire puis réflexe), pharyngée et œsophagienne.|Déglutition
+déglutition atypique;déglutition infantile|Déglutition avec appui lingual antérieur (entre les incisives) compensé par lèvres et joues ; normale chez le nourrisson, anormale après 4–6 ans.|Déglutition atypique
+papille palatine;papille rétro-incisive|Petit relief du palais derrière les incisives centrales : point d'appui de la pointe de langue au repos et à la déglutition.|
+Bauer et Holt|Classification des poussées linguales (A sans malformation, B déformation antérieure, C latérale, D antérieure + latérale).|
+orbiculaires;orbiculaire|Muscle orbiculaire des lèvres : il se contracte excessivement en déglutition atypique.|Muscle orbiculaire de la bouche
+buccinateurs;buccinateur|Muscles des joues, qui compensent l'appui lingual antérieur de la déglutition atypique.|Muscle buccinateur
+praxies;praxies bucco-linguo-faciales|Mouvements volontaires coordonnés de la langue, des lèvres et des joues, testés au bilan.|Praxie
+respiration buccale;respirateur buccal|Respiration par la bouche (obstacle nasal) : langue basse, lèvres hypotoniques, maxillaire étroit, béance.|
+végétations|Hypertrophie des amygdales pharyngées, obstacle inflammatoire à la respiration nasale.|Végétations adénoïdes
+atrésie des choanes;atrésie|Fermeture congénitale des orifices postérieurs des fosses nasales.|Atrésie des choanes
+sténose|Rétrécissement d'un conduit (ici des fosses nasales).|
+chéilite|Inflammation et gerçures des lèvres, fréquente chez le respirateur buccal.|Chéilite
+trompe d'Eustache|Conduit qui relie l'oreille moyenne au rhinopharynx ; son dysfonctionnement est rééduqué par la logopède.|Trompe auditive
+Valsalva|Manœuvre d'auto-insufflation (expiration bouche et nez fermés) pour ouvrir la trompe d'Eustache.|Manœuvre de Valsalva
+frein lingual;ankyloglossie|Repli muqueux sous la langue ; trop court, il empêche de lever la pointe (langue bifide en protrusion, « L » → « i »).|Ankyloglossie
+frénotomie|Section chirurgicale d'un frein trop court ; la rééducation commence dès l'ablation des sutures.|Frénotomie
+ancrage|Bonne posture corporelle (appui sur les deux pieds, bassin centré, menton légèrement rentré) qui favorise la position mandibulaire.|
+fente labiale;fentes|Défaut de fusion de la lèvre supérieure (4e–7e semaine in utero) ; ≈ 1 naissance sur 800 avec la fente palatine.|Fente labio-palatine
+fente palatine|Défaut de fusion du palais et du voile (7e–12e semaine) ; source de nasalisation.|Fente labio-palatine
+nasalisation;rhinolalie|Passage d'air excessif par le nez pendant la parole (« A » → « AN ») par insuffisance du voile.|Rhinolalie
+voile du palais|Partie molle et mobile du palais qui ferme le rhinopharynx pendant la déglutition et la parole.|Voile du palais
+macroglossie|Langue trop volumineuse.|Macroglossie
+glossopathie;glossopathies|Maladie ou malformation de la langue.|
+ostéotomie;ostéotomies|Section chirurgicale de l'os pour repositionner une mâchoire.|Ostéotomie
+dyslexie|Trouble spécifique de l'apprentissage de la lecture, pris en charge sur de longues périodes.|Dyslexie
+# Sigles (générés depuis exp/)
+UCL|Abréviation de « Université Catholique de Louvain ».|
+HE|Abréviation de « Haute École ».|
+QI|Abréviation de « Quotient Intellectuel ».|
+NL|Abréviation de « NéerLandais ».|
+FR|Abréviation de « FRançais ».|

@@ -1,0 +1,42 @@
+DDL|Dents De Lait
+DD|Dents Définitives
+DDS|Dents De Sagesse
+LAD|Ligament Alvéolo-Dentaire
+IU|In Utero
+IL|Incisive Latérale
+PM1|1re PréMolaire
+PM2|2e PréMolaire
+PM|PréMolaire
+MV|Mésio-Vestibulaire
+AB|AntiBiotiques
+WE|Week-End
+AG|Anesthésie Générale
+CAOD|dents Cariées, Absentes, Obturées (par Dent)
+CAOF|Cariées, Absentes, Obturées (par Face)
+FDI|Fédération Dentaire Internationale
+EAPD|European Academy of Paediatric Dentistry
+CHX|ChlorHeXidine
+ART|Atraumatic Restorative Treatment
+RDV|Rendez-Vous
+CVI|Ciment Verre Ionomère
+SDF|Silver Diamine Fluoride
+BW|Bite-Wing
+CBCT|Cone Beam Computed Tomography
+UE|Union Européenne
+SN|Système Nerveux
+IMAO|Inhibiteurs de la MonoAmine Oxydase
+N2O|protoxyde d'azote
+VC|VasoConstricteur
+PCB|PolyChloroBiphényles
+MIH|Molar-Incisor Hypomineralisation
+SIM|Syndrome Incisives-Molaires
+MTA|Mineral Trioxide Aggregate
+ZOE|Oxyde de Zinc – Eugénol
+R4|ciment canalaire à l'eugénate (« R4 »)
+IADT|International Association of Dental Traumatology
+RC|Responsabilité Civile
+ATM|Articulation Temporo-Mandibulaire
+Q1|Quadrant 1 (maxillaire droit)
+Q2|Quadrant 2 (maxillaire gauche)
+Q3|Quadrant 3 (mandibule gauche)
+Q4|Quadrant 4 (mandibule droite)

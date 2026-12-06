@@ -1,0 +1,113 @@
+# Glossaire Prothèse
+PAP|Prothèse amovible partielle : remplace des dents manquantes en s'appuyant sur les dents restantes et/ou la muqueuse ; en résine ou squelettique.|Prothèse dentaire amovible
+PAC|Prothèse amovible complète (« dentier ») de l'édenté total.|Prothèse dentaire amovible
+squelettique|PAP à châssis métallique coulé en une pièce (Cr-Co-Mo), dento-muco-portée, avec crochets coulés ; la solution à privilégier.|
+châssis|Armature métallique coulée de la PAP squelettique : élément de stabilisation, selles, potences et crochets.|
+Kennedy|Classification des édentements partiels : I bilatéral postérieur, II unilatéral postérieur, III unilatéral encastré, IV antérieur.|
+Cr-Co;stellite|Alliage chrome-cobalt(-molybdène) du châssis : léger, peu cher, rigide ; allergie possible.|Stellite
+selle;selles|Partie du châssis qui porte la résine et les dents prothétiques sur la crête édentée.|
+barre linguale|Connexion mandibulaire hémi-piriforme (3,5 × 2 mm) à 0,5 mm de la muqueuse ; possible si plus de 7 mm entre frein et gencive.|
+bandeau lingual|Connexion mandibulaire posée au-dessus des cinguli, quand la place manque ou que le parodonte est affaibli.|
+plaque palatine|Connexion maxillaire pleine, ajourée, en entretoise ou en fer à cheval, qui s'arrête avant le joint palatin postérieur.|
+JPP|Joint palatin postérieur : limite postérieure de la prothèse au palais, à la jonction palais dur / palais mou.|
+potence;potences|Bras qui relie un crochet ou un appui à la base du châssis.|
+crochet;crochets|Élément de rétention qui ceinture la dent support (≈ 270°) : bras de rétention, bras de calage et appui occlusal.|
+bras de calage|Bras rigide au-dessus de la ligne guide, côté lingual/palatin, qui touche la dent en premier et stabilise.|
+bras de rétention|Bras élastique qui franchit la ligne guide ; seule son extrémité, sous le plus grand contour, retient.|
+appui occlusal|Butée verticale du crochet logée dans une logette, qui transmet les forces dans l'axe de la dent.|
+logette;logettes|Cavité préparée dans l'émail (2 mm de profondeur, 3 mm V-L, fraise boule 023) pour recevoir un appui.|
+ligne guide;LPGC|Ligne de plus grand contour de la dent déterminée au paralléliseur, qui sépare zones rétentive et non rétentive.|
+paralléliseur|Appareil de labo qui trouve l'axe d'insertion de la PAP et trace la ligne guide.|
+Ackers|Crochet coulé en E, le plus utilisé (un bras de rétention, un bras de calage, un appui).|
+Bonwill|Crochet double qui enjambe deux dents voisines.|
+Nally-Martinet|Crochet à action postérieure, surtout sur prémolaire.|
+Roach|Crochet en T, esthétique mais moins rétentif.|
+polygone de sustentation|Surface délimitée par les lignes reliant les appuis occlusaux ; la prothèse est stable si les charges tombent dedans.|
+appui indirect|Appui posé loin de l'édentement, sans crochet, pour s'opposer à la rotation d'une selle terminale.|
+couronne fraisée;couronnes fraisées|Couronne sans forme anatomique, fraisée au labo pour recevoir parfaitement crochet, appuis et bras de calage.|
+fraisages;fraisage|Aménagements de labo sur une couronne (mortaises, puits, épaulements) qui stabilisent et soutiennent la PAP.|
+mortaise|Fraisage principal en forme de rainure qui reçoit un appui et stabilise la prothèse.|
+attachement;attachements|Dispositif mâle-femelle qui relie une partie fixe (couronne, implant) à une prothèse amovible, à la place des crochets.|Attachement (dentisterie)
+prothèse hybride;hybride|Prothèse composite : partie fixe (couronnes solidarisées) + squelettique reliés par attachements.|
+extracoronaire|Attachement fixé à la périphérie de la couronne ; rigide ou rupteur de force.|
+intracoronaire|Attachement dont la femelle est dans la couronne : glissière rigide à friction, esthétique mais mutilante.|
+rupteur de force|Attachement qui permet plusieurs mouvements et ne transmet aux dents que les forces axiales ; pour l'édentement terminal.|
+glissière;glissières|Attachement rigide en rail, pour l'édentement encastré.|
+plateau de Richmond|Coiffe radiculaire coulée qui porte un attachement supra-radiculaire.|
+barre de Dolder|Barre de connexion entre dents ou implants : en U (rigide) ou en oméga (rotation).|
+Cendres + Métaux|Firme suisse de référence pour les attachements.|
+wax-up|Modélisation en cire du projet sur modèle, indispensable avant attachements et prothèse complexe.|
+surempreinte|Empreinte prise avec l'armature en place pour transférer sa position exacte au labo.|
+essai biscuit|Essai de la céramique cuite avant le glaçage final.|
+DVO|Dimension verticale d'occlusion : hauteur de l'étage inférieur dents serrées.|
+PEI|Porte-empreinte individuel fabriqué au labo pour l'empreinte secondaire.|
+INAMI|Institut national d'assurance maladie-invalidité : rembourse la PAP dès 50 ans tous les 7 ans, et 2 implants mandibulaires dès 70 ans.|Institut national d'assurance maladie-invalidité
+BIM|Bénéficiaire de l'intervention majorée (ex-VIPO) : meilleur remboursement.|
+dent dépulpée;dents dépulpées|Dent dont la pulpe a été retirée ; c'est la perte de substance, pas l'absence de pulpe, qui la fragilise.|
+crêtes marginales;crête marginale|Bourrelets d'émail mésial et distal de la face occlusale : poutres de résistance de la dent.|
+MMP|Métalloprotéinases matricielles qui dégradent le collagène dentinaire ; inhibées par la chlorhexidine 2 %.|Métalloprotéinase matricielle
+endocouronne|Restauration partielle collée monobloc sans tenon, retenue par la chambre pulpaire (≥ 3 mm) et un trottoir cervical (≥ 2 mm).|
+overlay|Restauration collée qui recouvre toute la face occlusale.|
+onlay|Restauration partielle collée qui recouvre au moins une cuspide.|Inlay
+inlay-core|Reconstitution corono-radiculaire coulée (tenon + faux-moignon d'une pièce) sous couronne.|Inlay core
+RCR|Reconstitution corono-radiculaire : foulée (tenon + composite) ou coulée (inlay-core).|
+tenon;tenons|Ancrage radiculaire qui retient la reconstitution coronaire ; il ne renforce pas la racine.|Tenon dentaire
+tenon fibré;tenons fibrés|Tenon en fibres de verre ou de quartz : module proche de la dentine (≈ 18 GPa), démontable, fractures réparables.|
+effet de cerclage;ferrule|Ceinture de 2 mm de dentine saine sous la couronne, qui réduit les fractures.|
+gutta;gutta-percha|Matériau d'obturation canalaire ; on en garde 4–5 mm apicaux sous un tenon.|Gutta-percha
+silane|Agent de couplage qui relie la colle aux fibres de verre ou à la céramique.|Silane
+SiSta|Classification du délabrement selon le site et le stade des lésions.|
+implant;implants|Racine artificielle en titane ostéo-intégrée, placée en fonction de la future prothèse.|Implant dentaire
+ostéo-intégration|Liaison directe entre l'os et la surface de l'implant, sans tissu fibreux.|Ostéo-intégration
+guide radiologique|Gouttière avec un repère radio-opaque dans l'axe de la future couronne, porté pendant le scanner, puis transformé en guide chirurgical.|
+nerf alvéolaire inférieur|Nerf sensitif dans le canal mandibulaire ; on garde 2 mm de sécurité au-dessus.|Nerf alvéolaire inférieur
+foramen mentonnier|Orifice de sortie du nerf mentonnier, entre les prémolaires inférieures.|Foramen mentonnier
+flapless|Chirurgie implantaire sans lambeau, à travers la gencive, avec guide à appui muqueux.|
+pilier;piliers|Pièce vissée dans l'implant qui porte la couronne (titane, zircone, multi-unit droit ou angulé).|
+connexion interne|Liaison pilier-implant à l'intérieur de l'implant (polygone, cône morse) : moins de contraintes sur la vis et sur l'os crestal.|
+cône morse|Connexion conique autobloquante (5 %, ≈ 3°) entre pilier et implant.|Cône morse
+platform switching|Pilier plus étroit que le col de l'implant, qui limite la résorption osseuse autour du col.|
+indexation|Forme anti-rotation de la connexion (hexagone, octogone) qui fixe la position du pilier.|
+transfert;transferts|Pièce vissée sur l'implant pendant l'empreinte pour enregistrer sa position (pick-up en ciel ouvert, pop-up en ciel fermé).|
+pick-up;ciel ouvert|Empreinte directe : les transferts sont dévissés à travers un porte-empreinte fenêtré et restent dans l'empreinte.|
+pop-up;ciel fermé|Empreinte indirecte : les transferts coniques restent en bouche puis sont replacés dans l'empreinte.|
+analogue|Réplique de l'implant vissée dans l'empreinte pour couler le modèle de travail ; à usage unique.|
+scan body;scan bodies|Transfert pour empreinte optique, propre à chaque marque d'implant.|
+Duralay|Résine autopolymérisante qui solidarise les transferts entre eux.|
+misfit|Défaut d'adaptation entre deux pièces implantaires, contrôlé à la radio.|
+prothèse vissée;vissée|Couronne fixée par une vis à travers un puits occlusal : démontable, sans ciment ; obligatoire si la hauteur < 5 mm.|
+prothèse scellée;scellée|Couronne cimentée sur le pilier : plus esthétique, mais risque d'excès de ciment (péri-implantite).|
+péri-implantite|Inflammation avec perte osseuse autour d'un implant.|Péri-implantite
+PACSI|Prothèse amovible complète stabilisée sur implants (souvent 2 implants mandibulaires) : 1re intention chez l'édenté mandibulaire.|
+McGill|Consensus de McGill (2002) : la PACSI sur 2 implants est le standard de soin minimal à la mandibule édentée.|
+York|Consensus de York (2009) qui confirme celui de McGill.|
+occlusion bilatérale balancée|Contacts simultanés des deux côtés en latéralité, qui stabilisent une prothèse complète.|
+Locator|Attachement axial à insert en nylon dans un boîtier en titane ; forces de rétention codées par couleur, divergence jusqu'à 10–20° (30° pour le RTX).|
+Novaloc|Attachement axial à revêtement carbone (ADLC) et inserts en PEEK ; droit (20°) ou angulé.|
+PEEK|Polyétheréthercétone : polymère technique des inserts Novaloc.|Polyétheréthercétone
+ADLC|Amorphous Diamond-Like Carbon : revêtement carbone très dur des piliers Novaloc.|
+cavaliers;cavalier|Clips de rétention fixés dans la prothèse qui se clipsent sur une barre.|
+test de Sheffield|Test de passivité d'une barre : vissée d'un seul côté, elle ne doit pas se soulever de l'autre.|
+Fit Checker|Silicone fluide de contrôle de l'adaptation de l'intrados d'une prothèse.|
+rebasage;rebasages|Remplacement de la résine de l'intrados pour réadapter une prothèse à une crête qui s'est résorbée.|
+marginage|Mise en forme des bords de l'empreinte par les mouvements des muscles (pâte de Kerr ou silicone).|
+# Sigles (générés depuis exp/)
+RC|Abréviation de « Relation Centrée ».|
+PM|Abréviation de « PréMolaire ».|
+IL|Abréviation de « Incisive Latérale ».|
+M2|Abréviation de « 2e Molaire ».|
+DO|Abréviation de « Dentisterie Opératoire ».|
+CBCT|Abréviation de « Cone Beam Computed Tomography ».|
+ATM|Abréviation de « Articulation Temporo-Mandibulaire ».|
+HBD|Abréviation de « Hygiène Bucco-Dentaire ».|
+VIPO|Abréviation de « Veufs, Invalides, Pensionnés, Orphelins ».|
+MOD|Abréviation de « Mésio-Occluso-Distale ».|
+RCRC|Abréviation de « Reconstitution Corono-Radiculaire Coulée ».|
+RCRF|Abréviation de « Reconstitution Corono-Radiculaire Foulée ».|
+GP|Abréviation de « Gutta-Percha ».|
+LAD|Abréviation de « Ligament Alvéolo-Dentaire ».|
+PE|Abréviation de « Porte-Empreinte ».|
+CFAO|Abréviation de « Conception et Fabrication Assistées par Ordinateur ».|
+RTX|Abréviation de « Locator « RTX » (rétention externe) ».|
+H2O2|Abréviation de « peroxyde d'hydrogène (eau oxygénée) ».|
+ISO|Abréviation de « International Organization for Standardization ».|

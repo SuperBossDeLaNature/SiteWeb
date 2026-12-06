@@ -1,0 +1,94 @@
+# Glossaire Orthodontie
+ODF|Orthopédie dento-faciale : traite les malpositions dentaires et les décalages des mâchoires.|Orthodontie
+Angle;classification d'Angle|Classification sagittale d'Edward Angle selon le rapport des 1res molaires (et des canines) en intercuspidie maximale : classe I, II (div. 1 ou 2), III.|Classification d'Angle
+classe II div 1|Classe II avec incisives supérieures proclinées et overjet augmenté.|
+classe II div 2|Classe II avec incisives centrales supérieures rétroclinées et supraclusion (deep bite).|
+céphalométrie|Analyse des mesures du crâne et de la face sur une téléradiographie de profil (plans de Francfort, S-N, mandibulaire).|Céphalométrie
+téléradiographie|Radiographie du crâne prise à grande distance (profil), qui limite l'agrandissement ; base de la céphalométrie.|
+ANB|Angle entre les points A (maxillaire) et B (mandibule) vus du nasion : ANB = SNA − SNB ; 1–3° = classe I squelettique.|
+SNA|Angle selle–nasion–point A : position sagittale du maxillaire.|
+SNB|Angle selle–nasion–point B : position sagittale de la mandibule.|
+FMA|Angle entre le plan de Francfort et le plan mandibulaire : élevé = hyperdivergence, faible = hypodivergence.|
+plan de Francfort|Plan horizontal passant par le porion et le point orbitaire.|Plan de Francfort
+overjet|Surplomb : distance horizontale entre les incisives supérieures et inférieures (≈ 2 mm).|
+overbite|Recouvrement vertical des incisives (≈ 2 mm) ; négatif = béance.|
+supraclusion;deep bite|Recouvrement vertical incisif excessif (> 3 mm).|
+béance;infraclusion|Absence de contact vertical entre les incisives (open bite), souvent liée à la langue ou à la succion.|
+articulé croisé;crossbite|Inversion transversale de l'engrènement (cuspides supérieures en dedans des inférieures) ; à traiter tôt.|Articulé croisé
+RAI|Réduction amélaire interproximale (stripping) : on retire un peu d'émail entre les dents pour gagner de la place.|
+RPE;Hyrax|Disjoncteur rapide fixe qui ouvre la suture palatine médiane (dès 7–8 ans).|Expansion rapide du palais
+SPE|Expansion palatine lente (Slow Palatal Expansion), appareil amovible dès 5–6 ans.|
+disjonction|Ouverture de la suture palatine médiane pour élargir le maxillaire.|
+twin-block|Appareil amovible de propulsion mandibulaire au pic pubertaire pour la classe II squelettique.|
+Le Fort I|Ostéotomie horizontale du maxillaire pour le repositionner.|Fracture de Le Fort
+BSSO|Ostéotomie sagittale bilatérale des branches mandibulaires (Bilateral Sagittal Split Osteotomy).|
+CBCT|Cone Beam Computed Tomography : imagerie 3D à faible dose pour localiser une dent incluse.|Tomographie volumique à faisceau conique
+parafonctions;parafonction|Habitudes nocives (succion du pouce, déglutition infantile, respiration buccale) qui déforment les arcades.|
+déglutition infantile|Déglutition avec la langue entre les arcades ; doit disparaître avec l'arrivée des dents de lait, corrigée par logopédie.|Déglutition atypique
+pulsion linguale|Poussée de la langue contre ou entre les dents (béance).|
+respiration buccale|Respiration par la bouche : langue basse, maxillaire étroit, palais creux, faciès allongé.|
+ankyloglossie;frein lingual|Frein lingual trop court qui agit comme un tendon et empêche la langue de toucher le palais.|Ankyloglossie
+dentition|Phénomène dynamique de formation et d'éruption des dents.|
+denture|Ensemble des dents présentes à un moment (statique) ; on dit « denture mixte ».|
+hétérodonte|Denture à dents de formes différentes (incisives, canines, prémolaires, molaires).|
+Van der Linden|Auteur des 3 phases de l'éruption : pré-éruptive, éruptive pré-fonctionnelle, éruptive fonctionnelle.|
+Fauchard|Pierre Fauchard (18e s.), père de la dentisterie ; décrit 8 étapes du développement dentaire.|Pierre Fauchard
+rhizalyse|Résorption physiologique des racines des dents de lait.|
+espaces de primates;diastèmes de Bogue|Diastèmes physiologiques des dents temporaires : en mésial des canines supérieures et en distal des canines inférieures.|
+Lee way|Espace gagné quand les molaires de lait, plus larges, sont remplacées par les prémolaires.|
+plan terminal|Relation des faces distales des 2es molaires temporaires (marche mésiale, droite ou distale) qui prédit la classe molaire définitive.|
+endognathie|Maxillaire trop étroit (palais ogival) → articulé croisé.|
+exognathie|Maxillaire trop large.|
+Kollmann|Indice facial : ophryon-gnathion × 100 / distance bizygomatique (< 97 euryprosope, > 104 leptoprosope).|
+euryprosope|Face large et courte (indice facial < 97).|
+leptoprosope|Face longue et étroite (indice facial > 104).|
+Dreyfus|Plan frontal antérieur perpendiculaire à Francfort, passant par le nasion cutané.|
+Simon|Plan frontal postérieur perpendiculaire à Francfort, passant par le point sous-orbitaire.|
+orthofrontal|Menton entre les plans de Dreyfus et de Simon (profil harmonieux).|
+transfrontal|Menton en avant du plan de Dreyfus (classe III).|
+cisfrontal|Menton en arrière du plan de Simon (classe II).|
+angle naso-labial|Angle entre la columelle et la lèvre supérieure (≈ 100° chez la femme, 95° chez l'homme).|
+Tweed-Merrifield;angle Z|Angle entre le plan de Francfort et la ligne menton cutané – lèvre la plus saillante (≈ 78°).|
+fusion|Union de deux germes séparés : une dent de moins sur l'arcade, deux chambres pulpaires.|Fusion dentaire
+gémination|Division incomplète d'un germe : nombre normal de dents, une couronne fendue, une chambre.|Gémination dentaire
+schizodontie|Division complète d'un germe qui donne une dent supplémentaire.|
+microdontie|Dent anormalement petite (surtout l'incisive latérale supérieure).|Microdontie
+macrodontie|Dent anormalement grande.|Macrodontie
+mésiodens|Dent surnuméraire entre les incisives centrales supérieures.|Mésiodens
+agénésie;agénésies|Absence congénitale d'une dent (6–7 %, souvent la PM2 inférieure ou l'incisive latérale supérieure).|Agénésie dentaire
+dysostose cléido-crânienne|Maladie autosomique dominante : clavicules absentes, crâne anormal, dents surnuméraires et incluses multiples.|Dysostose cléido-crânienne
+inclusion;incluse|Dent absente de l'arcade à sa date d'éruption, encore dans l'os.|Dent incluse
+canine incluse|Canine maxillaire restée dans l'os (1–2 %, 85 % palatines) ; menace les racines des incisives.|
+Ericson et Kurol|Schéma (modifié par Lindauer) qui classe la cuspide canine en 4 secteurs par rapport à l'incisive latérale pour prédire l'inclusion.|
+transposition|Inversion de position de deux dents (ex. canine et prémolaire).|
+DDM|Dysharmonie dento-maxillaire : décalage entre la taille des dents et le périmètre d'arcade (encombrement ou diastèmes).|
+DDD|Dysharmonie dento-dentaire : décalage de taille entre dents supérieures et inférieures (analyse de Bolton).|
+Bolton|Analyse du rapport des largeurs des dents mandibulaires et maxillaires (antérieur normal 77,2 %).|
+proalvéolie|Avancée des procès alvéolaires et des incisives (prochéilie, diastèmes).|
+rétroalvéolie|Recul des procès alvéolaires (rétrochéilie, encombrement).|
+prognathie|Mâchoire trop en avant.|Prognathisme
+rétrognathie|Mâchoire trop en arrière.|Rétrognathie
+hyperdivergence|Rotation postérieure, FMA élevé, face longue.|
+hypodivergence|Rotation antérieure, FMA faible, face courte.|
+contention|Maintien des dents en fin de traitement (amovible nocturne ou fil collé lingual).|
+NiTi;nickel-titane|Alliage superélastique des premiers fils orthodontiques.|Nitinol
+aligneurs;gouttières|Gouttières transparentes successives qui déplacent progressivement les dents.|
+# Sigles (générés depuis exp/)
+RC|Abréviation de « Relation Centrée ».|
+PIM|Abréviation de « Position d'Intercuspidie Maximale ».|
+MV|Abréviation de « Mésio-Vestibulaire ».|
+M1|Abréviation de « 1re Molaire ».|
+M2|Abréviation de « 2e Molaire ».|
+M3|Abréviation de « 3e Molaire (dent de sagesse) ».|
+PM|Abréviation de « PréMolaire ».|
+PM1|Abréviation de « 1re PréMolaire ».|
+PM2|Abréviation de « 2e PréMolaire ».|
+IC|Abréviation de « Incisive Centrale ».|
+IL|Abréviation de « Incisive Latérale ».|
+ICS|Abréviation de « Incisive Centrale Supérieure ».|
+ILS|Abréviation de « Incisive Latérale Supérieure ».|
+IF|Abréviation de « Indice Facial ».|
+MD|Abréviation de « Mésio-Distal ».|
+HEI|Abréviation de « Hauteur de l'Étage Inférieur ».|
+CT|Abréviation de « Computed Tomography (scanner) ».|
+ATM|Abréviation de « Articulation Temporo-Mandibulaire ».|

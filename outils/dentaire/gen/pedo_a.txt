@@ -1,0 +1,265 @@
+1|3|1|4
+2|2|4|1
+4|Lactéale, mixte, adulte|Sup, inf, mixte|Avant, pendant, après traitement
+5|Chiffres arabes|Lettres minuscules|Lettres majuscules
+6|Une croix X|Un cercle O|Une flèche ↑
+8|Une croix|Un trait barré|« Ag »
+9|7 jours|28 jours|3 mois
+10|0 à 2 semaines|8 à 12 semaines|12 à 40 semaines
+11|2 à 8 semaines|12 à 40 semaines|20 à 40 semaines
+12|Microphtalmie|Exophtalmie|Strabisme
+15|Le thorax|Les membres inférieurs|L'abdomen
+16|Hormones, nutrition, génétique|Muscles, dents, langue|Sinus, orbites, os nasaux
+18|Cartilage, condyle, synchondroses|Croissance enchondrale, épiphyses|Poussée dentaire, muscles, langue
+20|1 an|6 ans|Naissance
+21|Plat|Large en U|Profond et large
+22|Lèvres serrées|Joues rouges|Nez long
+23|Mandibule hypertrophiée|Dents trop grandes|Langue trop haute
+24|Orbites, oreilles|Bouche, pharynx|Trompes, larynx
+26|Entre les incisives|Au plancher, lèvres ouvertes|Contre les molaires, bouche ouverte
+27|2 ans|7 ans|12 ans
+29|Pas de muscles|Grosse langue|Mandibule longue
+31|1 fois|3 fois|Jamais (os basal)
+32|Effet de levier|Effet de coin|Effet piston
+33|« Ankylose vraie »|« Inclusion »|« Rétention »
+34|Racine très longue|Radio-clarté apicale|Élargissement desmodontal
+35|Ankylose|Égression|Hypercémentose
+37|2 semaines IU|12 semaines IU|20 semaines IU
+38|La dentine|Le cément|La pulpe
+39|Émail et cément|Cément et LAD|Os alvéolaire
+41|Initiation|Apposition|Minéralisation
+43|13 %|32 %|0,5 %
+44|Ligne de Retzius|Ligne d'Owen|Ligne de von Ebner
+45|Stries d'Owen|Lignes de Hunter-Schreger|Fuseaux de Tomes
+47|Pano annuelle|Tableau de Dean|Courbe de croissance
+49|Débris de Serres|Perles d'émail|Fibres de Sharpey
+50|Odontoblastes|Fibroblastes|Améloblastes
+51|Fibres de Korff|Fibres de Tomes|Fibres oxytalanes
+52|1/3|Racine complète|1/4
+53|Initiale, active, finale|Coronaire, radiculaire, apicale|Germinale, alvéolaire, buccale
+55|Abrasion|Érosion|Abfraction
+56|6 mois par apex|3 ans par apex|Aucune règle
+57|Vestibulaire|Distal|Mésial
+60|Primates et Lee way|Développement et Bogue|Lee way et rétention
+61|Distal sup, mésial inf|Mésial sup et inf|Entre les incisives
+63|Mésial 4 / distal 3|Occlusal 6|Distal 5 / mésial 6
+65|Incisive centrale|Prémolaire|Canine lactéale
+66|Carie de l'IL|Fracture de l'IL|Agénésie de la canine
+70|Bite-wing|Pano|Rétro des molaires
+71|± 3 ans|± 1 mois|± 6 mois
+72|3 ans|12 ans|5 ans
+73|Carie, détartrage, scellement|Bilan ortho, frein, fluor|Visite annuelle, carie, teinte
+74|Alimentation molle|Brossage|Fluor
+75|Contact occlusal fort|Inflammation pulpaire|Pression du sac
+79|Apex radiologique|Jonction cémento-émail|Tiers coronaire
+80|Rhizalyse, stabilité, édification|Formation, éruption, chute|Couronne, racine, apex
+81|Stade 1|Stade 3|Tous équivalents
+83|Apex|Collet|Face vestibulaire
+85|Canines sup, IC inf, M1|IC sup, PM1, M2|M1, M2, canines inf
+87|Blocage des canaux sodiques|Vasodilatation|Anesthésie centrale
+89|1 mois|12 mois|Naissance
+90|8 semaines IU|Naissance|6 mois
+91|2 semaines|2 mois|6 mois
+92|Salé|Amer|Acide
+93|Préopératoire|Opérations concrètes|Opérations formelles
+95|« Non »|« Moi »|« Je »
+96|Logique concrète|Abstraite, formelle|Sensori-motrice
+97|Préopératoire|Opérations formelles|Sensori-motrice
+98|0-3 mois|2-3 ans|4-5 ans
+99|Récompense différée|Explication logique|Contention physique
+100|Mots techniques|Mots enfantins|Mots positifs
+101|Reflux gastrique isolé|Consommation de soda seule|Bruxisme
+103|Gingivite|Enfant non coopérant|Hypersensibilité
+106|Gain de temps|Remboursement|Facturation
+108|Est-il allergique ?|Avez-vous un test ?|Quel antibiotique ?
+109|Quel antibiotique ?|Depuis quand ?|Qui l'a diagnostiqué ?
+112|Fièvre, fatigue|Douleurs, nausées|Toux, rhume
+113|Choc anaphylactique|Crise d'épilepsie|Hypoglycémie
+114|Assis droit|Latérale de sécurité d'emblée|Debout
+115|Insuline|Glucagon|Atropine
+116|Prévenir l'allergie|Prévenir l'hémorragie|Prévenir l'infection locale
+117|Générale, locale, buccale, dentaire|Médicale, chirurgicale, ortho, paro|Personnelle, scolaire, sportive, alimentaire
+118|Groupe sanguin|Vaccinations|Taille et poids
+119|Dents, os, sinus, ATM|Palais, joues, voile, luette|Gencive, salive, dents, os
+120|Vision, audition, toucher, goût|Marche, posture, sommeil, toux|Mémoire, langage, attention, motricité
+121|Carie, gingivite, tartre|Bruxisme, fluorose, MIH|Ronflement, apnée, toux
+122|1 jour|1 semaine|1 mois
+123|Vitalité pulpaire|Fluorose|Respiration
+124|Bonne hygiène|Zone fluorée|Zone saine
+126|Dents « mini »|Dents « baby »|Dents « kid »
+127|Classe II|Béance|Supraclusion
+128|Actif|Fonctionnel|Fixe
+129|Passif|Fonctionnel|Fixe
+130|Carie|Béance antérieure|Diastème
+132|Labial|Les deux en même temps|Aucun
+133|Verticale / horizontale|Oblique / oblique|Horizontale / horizontale
+134|Antibiotiques|Suture serrée|Bain de bouche
+136|Carie|Brossage trop doux|Tartre
+137|Pouce|Doigts|Biberon
+138|Tétine|Pouce|Biberon
+141|20 %|1 %|0,5 %
+144|Horizontale|Croisée|Exogène
+145|Verticale|Familiale|Endogène
+149|Brosse électrique|Brosse adulte souple|Fil dentaire
+151|3 ans|6 ans|6 mois
+152|Prise de sang|Taille de l'enfant|Nombre de dents
+153|Supersoft|Trident|Tribrush
+154|Ca10(PO4)6(OH)2|CaF2|NaF
+155|Défaut de brossage|Alimentation sucrée|Carence en calcium
+158|Bleu|Blanc|Jaune
+159|Elle sera remplacée|C'est une dent de lait|Elle n'a pas besoin de brossage
+160|À 12 ans|Après la 1re carie|Jamais
+161|Composite flow|Amalgame|Vernis fluoré
+164|Couleur, viscosité|Température, lumière|Solvant, primer
+166|Para-apicale seule|Intra-osseuse seule|Spix seule
+167|Mettre du fluor|Faire une radio|Suturer
+168|Articulé croisé|Corridor buccal|Ligne médiane
+169|Éviter la parole|Arrêter la succion|Masquer les lèvres
+170|Mâcher du chewing-gum|Tirer la langue|Souffler dans une paille
+171|≈ 10 mm|≈ 0,5 mm|≈ 6 mm
+173|Suture palatine|Condyle|Os basal
+174|Syndrome de Down|Dysplasie ectodermique|Syndrome de Crouzon
+175|Une dent par séance|Abstention|Extractions sous AL
+176|Caries rampantes|Caries arrêtées de l'adulte|Odontoclasie
+178|6-12 ans|3-6 ans|0-3 ans
+179|Amalgame|Arrêtée|Atteinte
+180|Carie / obturation|Adulte / enfant|Absente / extraite
+181|Majuscules|Chiffres romains|Indifférent
+182|Indice de Dean|Indice CAOF|Indice de plaque
+184|50 %|100 %|75 %
+186|≈ 1|≈ 10|≈ 0,5
+187|Précoce, tardive, finale|Individuelle, collective, communautaire|Dentaire, médicale, sociale
+188|Secondaire|Tertiaire|Quaternaire
+191|Matin|Midi|Indifférent
+192|Après|Pendant|Ne pas brosser
+194|Grosse tête, poils durs|Poils moyens, tête large|Brosse adulte
+196|Trop abrasif|Trop cher|Trop fluoré
+197|Petit pois|Noisette|Toute la longueur
+199|Rincer abondamment|Rincer au bain de bouche|Boire de l'eau
+201|Appliquer au coton|Le laisser 10 min|Rincer immédiatement
+202|1 jour|7 jours|1 mois
+203|Quantité de sucre|Débit salivaire|pH de la plaque
+205|Fructose > saccharose > glucose|Lactose > saccharose|Glucose > saccharose
+207|Brosser 3 fois|Pas de bonbons|Fluor tous les jours
+208|Pommes|Jus d'orange|Miel
+209|Le fluor|Le calcium|L'eau
+211|Coloration, polissage, protection|Anesthésie, désinfection, blanchiment|Antiseptique, antalgique, cicatrisant
+212|1 g/L|10 mg/L|1 mg/mL
+213|5 à 10 %|90 à 95 %|20 à 25 %
+214|≈ 1 ppm|> 2 ppm|≈ 5 ppm
+216|Spa Reine|Evian|Vittel
+218|5 mg/kg|1 mg/kg|50 mg/kg
+220|ICDAS|Thylstrup-Fejerskov (0 à 9)|Andreasen
+221|≈ toute la surface|≈ 1/2|Une seule tache ponctuelle
+223|Taches blanches isolées|Stries fines|Coloration brune légère
+225|> 0,5 mg/j|> 10 mg/j|> 0,1 mg/j
+226|0,5 %|25 %|50 %
+227|≈ 6 h|≈ 24 h|≈ 5 s
+228|Convulsions|Coma|Arythmie
+229|Hémorragie digestive|Insuffisance rénale|Allergie
+231|1000-1450 ppm|5000 ppm|0 ppm
+232|500 ppm|1000 ppm|5000 ppm
+233|> 500 ppm|> 1000 ppm|> 10 000 ppm
+234|4 à 6 x/an|Jamais|1 x tous les 3 ans
+236|1450 ppm|5000 ppm|12 300 ppm
+237|Les bactéries|L'anatomie du sillon|La salive
+238|La dent|Le sillon|La gencive
+239|La dent (fluorapatite)|Les bactéries|La salive
+241|Sodium Dental Fluoride|Stannous Difluoride|Silver Dioxide Fluoride
+242|Goût amer|Toxicité|Prix élevé
+244|Chlorhexidine|Nitrate de potassium|Fluorure stanneux
+246|Dentiste, piqûre, fraise|Bruit, lumière, odeur|Parents, école, amis
+247|Génétiques, innées|Familiales, scolaires|Sensorielles, motrices
+248|Récompense, punition, contention|Expliquer, rassurer, insister|Distraire, endormir, soigner
+250|< 5 min|< 40 min|< 1 h
+251|< 30 min|< 2 min|< 1 h
+252|Commencer par le plus urgent|Tout en une séance|Difficulté décroissante
+254|Reminéralisation|Phase de guérison|Fluorose
+255|Cavités profondes|Coloration noire|Abcès
+256|Antibiotiques|Antihistaminiques|Fer
+258|Occlusales, vestibulaires|Collets|Cuspides
+260|Extractions|Restaurations définitives|Couronnes
+261|Chaussures, montre|Vêtements|Appareils auditifs
+263|Non|Seulement si dent définitive|Impossible à dire
+265|Extraire|Pulpectomie|Couronne
+266|Slice forcé|Disjonction|Abstention
+267|Quad-hélix|Arc de Ginestet|Plaque de Hawley
+268|Arc de Nance|Plaque de Hawley|Twin-block
+271|DDL plus longue|DD plus globuleuse|Même aspect
+272|Bridge collé|Fermeture orthodontique|Prothèse amovible
+273|Thermiques, mécaniques|Locaux, régionaux|Aigus, différés
+274|Yeux, cerveau|Peau, cheveux|Os, dents
+276|≈ 60 bananes|≈ 1000 bananes|≈ 1 banane
+277|20-30 bananes|0,1 banane|100 bananes
+279|« C'est raté »|Ne rien dire|« Tu as bougé »
+281|Avez-vous fumé ?|Êtes-vous allergique ?|Avez-vous mangé ?
+283|Porter un tablier|S'éloigner de 50 cm|Utiliser un cône long
+284|Porte-film Rinn|Doigt du parent|Rouleau de coton
+285|2 radios|10 radios|18 radios
+287|ATM droite|Incisives sup|Molaire inf gauche
+288|Tragus-commissure|Francfort|Camper-menton
+289|Tragus-aile du nez|Bipupillaire|Francfort
+290|55°|65°|−5°
+291|40°|65°|25°
+292|40°|65°|30°
+293|−25°|+8°|+40°
+294|Surexposé|Flou cinétique|Cône coupé
+295|Caries proximales, parodonte|ATM, sinus|Âge osseux, croissance
+296|40°|25°|80°
+297|Tragus-aile du nez // sol|Tête en arrière|Plan occlusal // sol
+298|Longueur radiculaire|Âge dentaire|Densité osseuse
+301|Carie|Agénésie|Kyste
+302|Lésions apicales|ATM|Germes de 8
+303|−25°|40°|65°
+304|Zoom ×10|Fausses couleurs|Rotation 3D
+305|Composite immédiat|Extraction|Couronne
+307|Caries proximales|Hauteur osseuse|Position des 8
+308|−25°|+40°|+65°
+309|Attendre|Pulpectomie|Couronne
+310|Caries|Fractures radiculaires|ATM
+311|Teinte, vitalité, mobilité|Caries proximales, tartre|Gingivite, plaque
+312|Iode|Plomb|Fluor
+313|Oui|Seulement chez l'enfant|Non, « gingivite »
+314|Autorisé sans restriction|Interdit < 15 ans seulement|Recommandé en pédo
+315|Ankylose|Rhizalyse accélérée|Fusion
+316|Mobilité|Douleur à la mastication|Fistule ancienne
+322|Vestibulaire|Spix|Intraligamentaire
+325|Liquides, froid|Yaourt, glace|Eau, soupe tiède
+326|Aspirine|Codéine|Tramadol
+327|Recommandée|Obligatoire|Sans risque
+330|Infection apicale|Racine stérile|Résorption complète
+331|Fil de suture|Amalgame|Pointe de gutta
+333|Physique et chimique|Aiguë et chronique|Réelle et imaginaire
+334|Aiguë, chronique, psychogène, neuropathique|Physique, psychique, sociale, morale|Superficielle, profonde, viscérale, référée
+335|Nocicepteurs|Fièvre|Âge
+336|Intensité mesurée|Localisation|Durée
+337|Inflammatoire|Aiguë|Rapide
+340|Non, à 2 ans|Non, à 6 mois|Non, à 12 ans
+343|Donner un jouet|Ignorer|Changer de pièce
+344|Cris, agitation, rires|Sommeil, faim|Bavardage, mouvements
+346|Fatigue|Faim|Bruit
+348|Extraction|Pulpectomie|Couronne
+349|« Ça ne fera pas mal »|« Une toute petite piqûre »|« On va endormir l'enfant »
+350|Distraction|Dire-montrer-faire|Renforcement
+351|Parler de la douleur|Décrire les instruments|Compter les dents
+352|Retenir sa respiration|Souffler fort|Crier
+353|Fixation|Lévitation|Régression
+355|EVA chiffrée|Douleur 0-10|Questionnaire écrit
+356|Hypnose, sophrologie|Distraction, musique|Sédation, AG
+357|Anesthésie, antalgiques|Fluor, scellement|AG, AB
+359|pH basique|Trop de sang|Nerf détruit
+360|Antibiotiques seuls|Extraction immédiate|Pulpotomie
+361|Toute fistule|Mobilité|Douleur légère
+363|Iodoforme|Chlorhexidine|Eugénol
+365|Suture|Ca(OH)2|Rien
+366|Augmentin|Clindamycine|Métronidazole
+367|Esters, alcools|Amines, éthers|Bases, acides
+369|Procaïne, tétracaïne|Benzocaïne, cocaïne|Chloroprocaïne, procaïne
+370|Lidocaïne|Mépivacaïne|Procaïne
+372|4 %|0,5 %|10 %
+373|30 min|240 min|60 min
+375|Lidocaïne|Articaïne|Bupivacaïne
+376|60 à 90 min|2 à 5 min|120 min
+377|Acte long, chirurgie|Enfant agité|Abcès
+379|Trop chère|Pas assez puissante|Allergisante
+L3: 4,6,9,11,12,15,16,18,23,24,29,32,33,35,39,41,43,44,45,47,49,50,51,55,56,63,66,67,71,74,75,77,85,87,89,90,91,92,93,96,97,98,103,113,115,116,118,119,120,121,124,126,127,128,129,133,136,141,142,145,153,154,155,158,161,164,166,167,169,170,171,173,175,176,178,180,183,184,186,190,192,195,201,202,205,208,211,213,214,216,220,221,223,225,226,227,228,229,231,232,233,234,236,244,250,251,254,255,256,265,266,267,268,269,270,271,272,276,277,279,281,284,285,287,290,291,292,293,296,297,298,299,301,303,304,305,306,308,309,311,312,313,314,315,318,321,322,325,326,327,330,331,333,335,336,337,343,344,348,349,351,352,353,355,361,363,365,366,369,372,373,376,377,378,379

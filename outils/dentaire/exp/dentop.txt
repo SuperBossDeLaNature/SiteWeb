@@ -1,0 +1,48 @@
+CAOD|dents Cariées, Absentes, Obturées (par Dent)
+ICDAS|International Caries Detection and Assessment System
+VP|Vrais Positifs
+FN|Faux Négatifs
+VN|Vrais Négatifs
+FP|Faux Positifs
+ROC|Receiver Operating Characteristic
+AUC|Area Under the Curve
+JND|Just Noticeable Difference
+ALARA|As Low As Reasonably Achievable
+ROI|Region Of Interest
+QLF|Quantitative Light-induced Fluorescence
+FOTI|Fiber-Optic TransIllumination
+OCT|Optical Coherence Tomography
+ECM|Electronic Caries Monitor
+SDF|Silver Diamine Fluoride (fluorure diamine d'argent)
+NRCT|Non-Restorative Cavity Treatment
+PRR|Preventive Resin Restoration
+KISS|Keep It Simple and Short
+CHX|ChlorHeXidine
+CVI|Ciment Verre Ionomère
+HCl|acide ChlorHydrique
+KI|iodure de potassium (K = potassium, I = iode)
+USPHS|United States Public Health Service
+MEOPA|Mélange Équimolaire Oxygène – Protoxyde d'Azote
+N2O|protoxyde d'azote
+CAM|Concentration Alvéolaire Minimale
+ASA|American Society of Anesthesiologists
+HTIC|HyperTension IntraCrânienne
+GABA-A|récepteur A de l'acide Gamma-AminoButyrique
+NMDA|N-Méthyl-D-Aspartate
+SEGA|Système d'Évacuation des Gaz Anesthésiques
+CSS|Conseil Supérieur de la Santé
+ILS|Immediate Life Support
+EPILS|European Paediatric Immediate Life Support
+MTA|Mineral Trioxide Aggregate
+ZOE|Oxyde de Zinc – Eugénol
+IRM|Intermediate Restorative Material
+CIRC|Centre International de Recherche sur le Cancer
+NaOCl|hypochlorite de sodium
+RED|Recurring Esthetic Dental proportion
+MIH|Molar-Incisor Hypomineralisation
+IC|Incisive Centrale
+IL|Incisive Latérale
+DV|Dimension Verticale
+AG|Anesthésie Générale
+IA|Intelligence Artificielle
+DSM-5|Diagnostic and Statistical Manual of Mental Disorders, 5e édition

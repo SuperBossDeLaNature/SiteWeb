@@ -1,0 +1,239 @@
+341|Bord libre inc. inf.|Cuspides d'appui post.|Face vestibulaire inc. sup.
+342|Face palatine inc. sup.|Versant mésial cusp. vest. inf.|Fosse centrale molaire
+343|Versants mésio-externes cusp. palatines|Pointes cusp. palatines|Fosses centrales sup.
+344|Versants disto-externes cusp. vest.|Pointes cusp. vest.|Fosses centrales inf.
+347|Meulage d'essai en bouche|Gouttière 6 mois|Radiographie panoramique
+348|Anamnèse, radio, modèles, devis|Palpation, percussion, test au froid, sondage|Photo, teinte, empreinte, articulateur
+349|Croissance normale|Bruxisme|Carie
+350|Paresthésies, vertiges|Hypersalivation, nausées|Trismus, fièvre
+351|25–30 mm|55–60 mm|30–35 mm
+352|< 35–40 mm|< 15 mm|< 45 mm
+353|> 40 mm|> 45 mm|> 70 mm
+355|Marfan|Down|Turner
+357|35–40 mm|5–10 mm|> 50 mm
+359|Musculaire|Psychogène|Neurologique
+360|Courbe en S|Déviée vers le côté droit|En zigzag
+361|Déviation|Subluxation|Latéralité
+363|Déflexion|Subluxation|Ankylose
+365|Luxation discale irréductible|Crépitement|Déflexion
+367|Saillie du condyle en arrière|Gonflement parotidien|Rougeur cutanée
+368|0 à 10|1 à 5|0 à 100
+369|Musculaire|Articulaire|Dentaire
+370|Dentaire, gingivale, sinusienne|Temporale, frontale, occipitale|Cervicale, scapulaire, dorsale
+371|Long, sourd, continu|Multiple, rugueux, sableux|Grinçant, aigu, répété
+373|Crépitement|Clic unique|Subluxation
+375|Pointe de la canine sup.|Bord du menton|Philtrum
+377|~200 µm|~2 µm|~1 mm
+378|Âge, sexe|Fluor, salive|Teinte, forme
+379|Bruxisme|Paresthésie|Dysgueusie
+381|Contacts parfaits|Interférence protrusive|Ouverture limitée
+383|Molaires inférieures|Prémolaires supérieures|Incisives inférieures
+386|Papier d'occlusion|Cire Moyco|Silicone d'occlusion
+387|40 µm|200 µm|1 µm
+390|40–60 µm|100–200 µm|1–2 µm
+393|Linéaire|Large et étalée|Annulaire
+395|Punctiforme isolée|Absente|Interrompue en plusieurs points
+396|Eau|Chlorhexidine|Air comprimé
+398|Changement de couleur|Brillance|Épaississement
+399|En V|En lyre|Carrée
+400|↑ calage, ↓ cycles|Aucun effet|↑ interférences
+402|Usure par frottement|Usure à 3 corps|Lésion par flexion
+403|Usure chimique|Usure par la brosse|Lésion cervicale
+404|Usure dent-dent|Usure chimique|Lésion par flexion
+405|Usure chimique acide|Usure à 3 corps|Usure dent-dent
+406|Usure 3 corps (particules)|Usure chimique|Frottement dent-dent
+407|Miller|Glickman|Kennedy
+408|< 1 mm VL|> 1 mm, fonction conservée|Axiale
+410|Physiologique|< 1 mm VL|Axiale, fonction perturbée
+411|Physiologique|< 1 mm VL|> 1 mm sans perte de fonction
+414|Très stable|Stable si parodonte sain|Identique à la classe I
+416|Versants mésiaux inf.|Pointes cuspides inf.|Fosses centrales inf.
+417|Effet de levier|Effet piston|Effet de coin
+419|Gain de DVO|Diastèmes postérieurs|Ankylose
+420|↓ activité musculaire|Aucun effet|Paralysie musculaire
+421|~2 mm|~0 mm|~5 mm
+423|Prématurité|Interférence travaillante|Contact normal
+424|Interférence NT|Prématurité|Contact physiologique
+425|Classe II|Classe III|Indifférente
+429|DVO réduite|Bruxisme|Classe III
+430|Prothèse complète|Bruxisme|Classe II div. 2
+432|Moins cher|Plus léger|Plus précis en PIM
+433|Réhabilitation complète|DTM|Modification de DVO
+436|Branche inférieure|Plateau incisif|Arc facial
+438|45°|25°|30°
+439|Angle de Bennett|DVO|Distance intercondylienne
+440|Pente condylienne|Pente incisive|DVO
+441|Courbes|Individualisés|Circulaires
+443|Pente incisive|DVO|Angle de Bennett
+445|Arc gothique|Fourchette seule|Clé en silicone
+446|Plan de Camper|Plan d'occlusion|Plan bipupillaire
+447|Métallique rigide|Silicone|Plâtre
+448|Arc gothique|Arc de Ginestet|Arc facial arbitraire
+449|Pointe du nez|Nasion|Point sous-nasal
+451|20 % des cas|50 % des cas|99 % des cas
+452|Tragus–aile du nez|Francfort|Camper
+453|À prise lente|Extra-dur classe V|Plâtre de Paris
+454|+4|−2|+2
+455|0|+2|+8
+456|Cire Aluwax|Cire rose|Cire collante
+457|37 °C|72 °C|100 °C
+458|Un|Deux|Cinq
+459|Latéralité maximale|PIM|Ouverture 10 mm
+460|Droit (travaillant)|Les deux|Aucun
+462|Jusqu'à 80 µm|Jusqu'à 8 mm|Aucun
+463|200–280 µm|2–3 µm|1 mm
+465|Bruxisme, abrasion|Carie, gingivite|Âge, sexe
+466|Identique à la RC|Rétrusion maximale|Toujours pathologique
+467|Équilibration immédiate|Extraction|Abstention
+468|Plâtre de Paris|Plâtre ordinaire|Résine
+469|5 min|24 h|10 s
+470|PIM + guidance de groupe|Overjet 2 mm + overbite 2 mm|DVO + espace libre
+471|Ligaments seuls|Disque articulaire|Os hyoïde
+472|Dents seules|2 ATM + hyoïde|Incisives + molaires
+474|Le disque|Les ligaments|Le liquide synovial
+476|Organes de Golgi|Corpuscules de Pacini|Récepteurs parodontaux
+477|Noyau du VII|Thalamus|Cortex moteur
+478|Motoneurone gamma|Neurone sensitif du ganglion de Gasser|Interneurone inhibiteur
+480|Relaxation du temporal|Ouverture réflexe|Contraction du digastrique
+482|Fuseaux neuromusculaires|Récepteurs parodontaux|Corpuscules de Meissner
+483|Dans le muscle|Dans l'os|Dans le ligament
+484|Contraction|Spasme|Aucun effet
+485|Inhibition|Relaxation|Paralysie
+486|Coup sur le menton|Mastication|Déglutition
+487|Digastrique, PLI, temporal|Masséter, PLI, digastrique|PLS, PLI, PM
+488|Postéro-supérieure|Antéro-inférieure|Postéro-inférieure
+490|Dents en PIM|Ligaments tendus|Bouche ouverte
+491|Gravité, salive, dents|Ligament TM, digastrique|Os, cartilage, synoviale
+493|Position de repos|PIM|Rétrusion maximale
+495|Antérieurs seuls|Unilatéraux|Ant. > post.
+496|La droite|Vers l'avant|Pas de déviation
+497|Quatre|Douze|Six
+499|Disque articulaire|Os alvéolaire|Gencive
+500|Horizontales|Verticales|Circulaires seulement
+501|Compression|Torsion|Résorption
+503|Horizontale|Rotative|Nulle
+504|Pénétration|Pilon-mortier|Bipodisation
+506|Carie cachée|Trauma ancien|Parodontite
+507|Perpendiculaires au grand axe|Vers le vestibulaire|Vers le palais
+508|Balance (levier 1re classe)|Poulie|Ressort
+511|Fonction de groupe|Occlusion balancée|Contacts médiotrusifs
+512|Couronne courte, os spongieux, mobilité|Racine courte, émail épais, dent antérieure|Position centrale, deux racines, gros volume
+514|Canine + incisives|PM + molaires seulement|Toutes les molaires
+515|26 %|68 %|90 %
+519|Levier de 3e classe|Levier de 2e classe|Pas de levier
+520|Côté travaillant|Les deux|Aucune
+522|Vestibulaire (PM/M inf.)|Linguale (M inf.)|Vestibulaire (M sup.)
+523|Contacts médiotrusifs bilatéraux|Protrusion sur molaires|RC ≠ PIM
+524|Postérieures seules|Toutes les dents|Molaires + canines
+525|Occlusion balancée|Fonction de groupe|Guidance relais
+526|Guidance|Désocclusion|Incision
+527|Calage vertical|Arrêt de la fermeture|Maintien de la DVO
+528|Ingression, ankylose|Abrasion des molaires|Égression des molaires
+529|En arrière de la PIM|En avant de la PIM|Pas de contact
+532|Usure molaire|Ingression antérieure|Fracture molaire
+533|Contacts ant. > post.|Guidance canine obligatoire|Contacts médiotrusifs bilatéraux
+535|Trois|Quatre|Six
+536|Stylo-mandibulaire|Sphéno-mandibulaire|Capsulaire
+538|Fracture condylienne|Ankylose|Récidive orthodontique
+539|Hommes|Enfants|Personnes âgées
+541|Classe III adulte|Béance antérieure|Articulé croisé
+542|Arthrose|Luxation irréductible|Subluxation
+543|Bruxisme|Ronflement simple|Hypersialorrhée
+544|Spasme douloureux|Contracture myofibrotique|Hypertrophie massétérine
+546|Supraclusie|Classe III|Articulé croisé
+547|IRM|CBCT|Arc gothique
+549|EMG de surface|Kinésiographe seul|Arc facial
+550|Physiologique|Centrique|Myotatique
+552|Ratio C/R favorable|DVO réduite|Usure accrue
+554|Diagnostic des DTM|Position thérapeutique|Mesure de la DVO
+555|Sensibilité|Rapidité|Coût
+556|10 %|50 %|30 %
+557|Hasard|Placebo|Ligaments élastiques
+558|Rétrusion maximale|Position neuromusculaire|Position 4/7
+559|PIM existante|Protrusion|Position neuromusculaire
+560|PIM, stabilité MS|RC, PIM|Aucune
+561|Protrusion, 4/7|Neuromusculaire, rétrusion|4/7, NM
+562|Innovant et ambitieux|Technologique|Esthétique avant tout
+563|Musculaires et ligamentaires|Verticaux et horizontaux|Dentaires et osseux
+564|Guidance antérieure|Overjet|Courbe de Wilson
+566|Pente condylienne|Angle de Bennett|Distance intercondylienne
+568|Plan d'occlusion|Plan sagittal médian|Ligne bipupillaire
+569|Plus horizontal|Inchangé|Latéral
+571|Antérieurs|Phonétiques|Musculaires
+572|Postérieurs|ATM uniquement|Phonétiques
+573|30°|60°|90°
+574|Inférieur à 45°|Supérieur à 57°|Exactement 51°
+575|Direction crêtes et sillons|Largeur VL des dents|Teinte et forme
+576|Hauteur cuspides, profondeur fosses|DVO|Teinte
+577|Courtes (plates)|Inchangées|Absentes
+578|Supérieure à 45°|Égale à 90°|Exactement 45°
+579|Plates|Inchangées|Absentes
+580|Longues|Inchangées|Pointues
+583|Lente (progressive)|Nulle|Retardée
+586|Plus plate|Inchangée|Inversée
+587|Plates|Inchangées|Nulles
+588|Cuspides longues|Cuspides absentes|Fosses profondes
+589|Cuspides courtes|Cuspides plates|Fosses peu profondes
+590|Plus de cuspides longues|Aucun changement|Courbe inversée
+593|Haut, arrière, extérieur|Bas, arrière, extérieur|Haut, avant, intérieur
+594|PLS + disque|Lig. stylo-mandibulaire + PM|Tubercule articulaire + masséter
+596|Pente, angle, vitesse|Rotation, translation, élévation|Hauteur, largeur, profondeur
+597|Longues|Inchangées|Pointues
+598|Plus faible|Nulle|Inchangée
+599|30°|90°|15°
+600|Longues|Pointues|Inchangées
+601|Courtes|Plates|Inchangées
+605|Diminue|Inchangé|Nul
+606|Diminue|Inchangé|Nul
+607|Angle maximal|Angle nul|Cuspides longues
+609|Molaires|Égal|Aucune différence
+610|Diminue|Inchangé|Nul
+611|Augmente|Inchangé|Double
+613|Augmente fortement|Inchangé|Double
+614|Distance au condyle pivotant|Translation latérale|Distance au plan sagittal
+616|Contacts trop faibles|Teinte incorrecte|Fracture
+617|Élévation et abaissement|Flexion et extension|Glissement et pivotement
+619|Transversal, coronal, oblique|Vertical, oblique, sagittal|Frontal, occlusal, axial
+620|Muscles seuls|Langue, lèvres, joues|Disque seul
+621|Axe vertical|Axe sagittal|Axe oblique
+622|Protrusion|Latérotrusion|Ouverture maximale
+624|Descend|Recule|Reste immobile
+625|Avance|Recule|Tourne sur place
+626|Le plan d'occlusion|Le plan de coupe|La direction du mouvement
+628|Rotation autour d'un axe|Mouvement dans un seul plan|Rotation + translation
+631|Arc gothique|Triangle de Bonwill|Schéma de Bennett
+632|Ouverture, fermeture, latéralité, rétrusion|Rotation, translation, Bennett, repos|Incision, mastication, déglutition, phonation
+633|Muscles élévateurs|Dents antérieures|Surfaces occlusales
+634|Ligaments|Muscles|Disque
+635|40–60 mm|5–10 mm|10–12 mm
+637|Contact dentaire|Tension du PLS|Bouchon du disque
+639|Antéro-supérieur|Latéral|Vertical pur
+640|Ligament TM|Contact dentaire|Muscle digastrique
+641|20–25 mm|70–80 mm|10–15 mm
+642|PLS|Digastrique|Masséter
+645|3–4 mm|0,1 mm|5–6 mm
+647|Postéro-inférieure|Latérale|Verticale pure
+649|Bout-à-bout canin|Ouverture maximale|Rétrusion
+650|Vertical|Latéral|Rotatif
+652|Ouverture maximale|Vraie position de repos|Protrusion maximale
+653|8–12 mm|0 mm|15–20 mm
+654|Réflexe myotatique inverse|Réflexe nauséeux|Réflexe de déglutition
+655|2–4 mm|0,5 mm|20–25 mm
+656|Muscles et ligaments|Langue et lèvres|Disque et ligaments
+658|~5 mm|~0,5 mm|~10 mm
+659|DVO = DVR + 2 mm|DVO = DVR − 5 mm|DVO = DVR
+660|Nez–menton = front–nez|Œil–oreille = oreille–menton|Pupille–pupille = commissure–commissure
+662|Ligne ophryaque|Plan de Francfort|Ligne bicommissurale
+664|Confort du patient|Contact molaire|Esthétique
+665|Arc facial|Pantographe|Kinésiographe
+667|Ouverture, fermeture, repos|Rotation G/D|RC et PIM uniquement
+669|Gauche|Les deux|Aucun
+670|PLS droit|Masséter gauche|Temporal droit
+672|Position de repos|Ouverture max|Rétrusion
+673|Droite horizontale|Courbe à concavité sup.|Ligne verticale
+674|Ligaments du condyle orbitant|Dents antérieures|Muscles sus-hyoïdiens
+675|Concave latéralement|Rectiligne|Circulaire
+676|Remontée|PIM|Protrusion
+677|Enveloppes fonctionnelles 2D|Trajets dentaires|Mouvements condyliens seuls
+L3: 343,344,355,357,367,368,370,377,387,390,398,406,408,410,411,416,417,426,436,437,438,448,449,451,452,453,454,455,457,458,460,462,463,469,476,477,478,482,483,485,486,491,496,497,500,504,515,519,520,522,535,536,539,543,546,547,549,550,552,553,554,555,556,569,573,574,578,586,587,588,589,590,591,594,598,599,600,601,603,606,607,608,609,610,611,612,613,614,623,625,626,632,633,634,637,639,640,642,656,660,666,667,670,672,673,674,675,676
+335|Contact normal en PIM|Prématurité en RC|Contact à conserver

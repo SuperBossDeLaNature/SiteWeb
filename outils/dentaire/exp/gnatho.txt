@@ -1,0 +1,25 @@
+ATM|Articulation Temporo-Mandibulaire
+PLS|Ptérygoïdien Latéral Supérieur
+PLI|Ptérygoïdien Latéral Inférieur
+PL|Ptérygoïdien Latéral
+TM|Temporo-Mandibulaire
+PIM|Position d'Intercuspidie Maximale
+RC|Relation Centrée
+DVO|Dimension Verticale d'Occlusion
+DVR|Dimension Verticale de Repos
+DDS|Dents De Sagesse
+VL|Vestibulo-Lingual
+MV|Mésio-Vestibulaire
+MP|Mésio-Palatine
+DP|Disto-Palatine
+DV|Disto-Vestibulaire
+NT|Non Travaillant
+MS|Musculo-Squelettique
+LAD|Ligament Alvéolo-Dentaire
+TENS|Transcutaneous Electrical Nerve Stimulation
+DTM|Dysfonctionnement Temporo-Mandibulaire
+EMG|ÉlectroMyoGramme
+AMO|Anatomie Médicale Occlusale (rappel des notes)
+ARCON|ARticulateur CONdylien
+NON-ARCON|articulateur NON ARticulé CONdylien
+V3|nerf mandibulaire (3e branche du trijumeau)

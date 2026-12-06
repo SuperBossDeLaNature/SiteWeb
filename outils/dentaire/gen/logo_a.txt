@@ -1,0 +1,310 @@
+1|Logopédiste|Phoniatre|Audioprothésiste
+3|Audition et équilibre|Motricité fine|Comportement et émotions
+4|Évaluation|Traitement|Recherche
+5|Enfant d'âge scolaire seulement|Adulte uniquement|0 → 6 ans
+6|Mémoire et attention|Motricité et équilibre|Lecture et calcul seulement
+9|≈ 1 / 10 000 habitants|≈ 1 / 100 habitants|≈ 1 / 5000 habitants
+12|3|4|7
+13|22 avril 2019|1er avril 2017|12 mars 1964
+14|Poursuivre seule|Arrêter sans prévenir|Augmenter les séances
+15|Bilan de dépistage auditif|Rééducation d'une dyslexie avérée|Bilan après un AVC
+17|Anglais|Langue du patient|Français uniquement
+18|Bilans|Séances de guidance|Rapports écrits
+23|Accepter sans limite|Déclarer à l'INAMI|Accepter si < 50 €
+25|Dichotomie|Compérage|Démarchage
+26|Après 20 séances|À la fin du remboursement|Jamais
+27|Alignement sur le plus cher|Liberté totale sans information|Gratuité
+28|Tarif du collègue voisin|Revenu du patient|Diagnostic médical
+30|30 ans|5 ans|10 ans
+31|Les factures|Le dossier médical complet|Rien (secret)
+33|Promouvoir les méthodes récentes|Publicité collective|Assurer la gratuité
+34|Oral|Tacite|Par la famille seulement
+37|Psychique, génétique, infectieuse|Congénitale, tumorale, auditive|Centrale, périphérique, mixte
+38|Retard de langage|Bégaiement|Dyslexie
+39|Otite séreuse|Surdité de perception|Vertige positionnel
+40|Diagnostic de démence|Prescription médicamenteuse|Rééducation motrice
+42|1905|1888|1953
+43|Gunst|Mussafia|Marie Haps
+44|Dyslexie, dyscalculie|Surdité, cécité|Aphasie, dysarthrie
+45|Paris, 1905|Liège, 1953|Genève, 1945
+46|Bruxelles|Louvain|Gand
+47|« Parler et entendre »|« Voix et langage »|« Les mots d'abord »
+48|ULB|Institut Decroly|HE Vinci-Parnasse
+49|Remboursement mutuelle|Titre reconnu|Licence universitaire
+51|1953|1973|1988
+53|1973|1994|1966
+54|Trop de logopèdes|Tarifs trop bas|Pas de formation
+55|1965|2005|1975
+57|Médicaux, chirurgicaux, sociaux|Oraux, écrits, gestuels|Préventifs, curatifs, palliatifs
+58|Faire un bilan|Rééduquer l'articulation|Tester l'audition
+59|Homme > 50 ans|Femme > 50 ans|Homme < 30 ans
+61|25 %|50 %|90 %
+63|Rééduquer la dyslexie|Traiter le bégaiement|Prescrire un appareil
+64|Dyslexiques, dyscalculiques|Bègues, aphasiques|Autistes, trisomiques
+65|Traitement intensif|Bilan de réorientation|Maintien des fonctions
+67|Dépistage|Prévention|Bilan de réorientation
+68|Pédagogie-médecine-santé|Prévention-maternité-soins|Psychologie-motricité-sociologie
+69|Traitement|Prévention en crèche|Guidance familiale
+71|Neurologie|Pédiatrie|Psychiatrie
+72|1er janvier 2020|20 octobre 1994|1er avril 1988
+74|45 min|60 min|20 min
+75|Séance collective|Bilan intermédiaire|Rapport à l'école
+76|22,88 €|60,12 €|35,00 €
+77|44,47 €|15,50 €|30,00 €
+78|Bénéficiaire d'indemnité maladie|Barème d'intervention minimale|Bureau d'inscription mutualiste
+82|Formulaire 704|Attestation de soins|Annexe 9
+83|Annexe 2, carte d'identité, devis, radio|Bilan, facture, ordonnance, test de QI|Vignette, carte SIS, attestation, photo
+84|Médecin généraliste seul|Logopède elle-même|Enseignant
+86|Radio, prise de sang, ECG|Bulletin scolaire, IRM, EEG|Pano, bilan sanguin, photo
+87|< 70|< 100|< 50
+88|≤ 1 mois|≤ 2 ans|≤ 3 semaines
+92|Se met à sucer|S'endort|Arrête de bouger
+94|Caméra infrarouge|Électrodes sur le crâne|Moniteur cardiaque
+95|Carrée|Triangulaire|Ronde parfaite
+96|Couleurs pastel|Formes floues|Lignes fines grises
+98|Contour (cheveux, menton)|Oreilles|Front
+100|Il dort|Il pleure|Rien
+101|Orientation spatiale|Développement moteur|Apprentissage de la lecture
+102|Les voix d'enfants|La musique|La voix de son père seulement
+103|Pleurs, toux, hoquet|Sourire, rire, babillage|Succion, déglutition, éternuement
+104|Vaccination précoce|Vision testée à la naissance|Allaitement obligatoire
+106|Salées et acides|Amères et alcoolisées|Épicées
+110|L'environnement familial seul|La génétique uniquement|L'école
+114|Mots, phrases, lecture|Babillage, jargon, mots|Imitation, gestes, dessin
+116|3 ans|6 ans|12 mois
+117|Enfants bilingues|Jumeaux|Enfants prématurés
+118|Ordonnatrice|Réalisatrice|Sémiotique
+119|Enfant sourd|Enfant bilingue|Enfant prématuré
+120|Appétitive|Réalisatrice|Sémiotique
+121|Parler à un bébé|Chanter|Lire à voix haute
+122|Appétitive|Ordonnatrice|Expressive
+123|2 ans|8 mois|3 ans
+126|Appeler la mère|Exprimer la faim|Dégager les voies aériennes
+127|Ordonnatrice|Réalisatrice|Sémiotique
+128|Préverbage|Métalalie|Locutoire
+129|Jargon|Préverbage|Écholalie
+130|Imitation des parents|Dentition|Respiration nasale
+131|Les sons de la langue maternelle|Les cris de base|Les premiers mots
+132|Jargon|Locutoire|Élocutoire
+133|Audio-visuelle|Sensori-motrice|Phono-articulatoire
+134|Bilinguisme, gémellité|Prématurité, fente palatine|Trisomie, dyslexie
+136|Babillage trop abondant|Cris excessifs|Sommeil agité
+137|Cri|Locutoire|Élocutoire
+138|Il a faim|Peur du bruit|Il perçoit mal les visages
+142|Enfants uniques|Enfants bilingues|Enfants gauchers
+144|Élocutoire|Préverbage|Métalalie
+145|Ce sont les mots les plus courts|Ce sont les plus entendus|Hasard
+146|Concept abstrait|Méta-concept|Proto-mot
+147|Chien = « wouaf »|Papa = « mama »|Ballon = « bonbon »
+149|2 ans|4 ans|18 mois
+150|Phrases passives|« Moi » isolé|Mots-phrases
+151|120 mots|5 mots|300 mots
+152|20 mots|300 mots|50 mots
+155|1000-2000 mots|20 000-30 000 mots|2500 mots
+156|Test de QI|Audiogramme|Bilan orthophonique complet
+158|p, b, m|t, d, n|a, i, ou
+159|3 ans|8 ans|4 ans
+160|Pour la mutuelle|Pour l'orthodontie|L'oral est moins important
+161|Lecture et écriture|Voix et audition|Vocabulaire et syntaxe
+162|Mots isolés|Syllabes répétées|Cris de faim
+163|Premiers mots|Babillage consonne + voyelle|Imitation de mots
+164|Dit « papa »|Comprend des ordres|Jargonne
+165|3-4 mois|11-12 mois|5-6 mois
+166|Dit ses premiers mots|Fait des phrases|Comprend « non »
+167|Fait des phrases de 3 mots|Possède 300 mots|Dit « je »
+168|Ordre double avec choix|Question ouverte|Ordre négatif complexe
+170|En fin de phrase|Après le verbe|Avec « ne… pas »
+171|L'inversion|« Est-ce que »|Les mots interrogatifs
+172|2 ans|6 ans|30 mois
+174|Phrases simples|Imparfait|Premiers mots
+175|Peur de l'étranger|Frustration de jeu|Imitation des parents
+177|Cri, babillage, mot|Pleurs, rire, jeu|Imitation, opposition, autonomie
+178|Son|Forme|Geste
+180|Mémoire, attention, langage|Voix, souffle, articulation|Lexique, syntaxe, prosodie
+181|Langage écrit|Langage gestuel|Dessin
+182|Langage oral|Langage gestuel|Lecture labiale
+185|3 ans|7 ans|2 ans
+186|Dame de Fay|Test de QI de Wechsler|Figure de Rey
+188|Phonologique et prosodique|Oral et écrit|Sémantique et pragmatique
+189|Court, concret, fréquent|Monosyllabique|Nom propre
+190|Mots de liaison|Verbes au futur|Noms abstraits
+192|Mot composé|Néologisme|Phrase passive
+193|Simple, complexe, composée, nominale|Active, passive, négative, infinitive|Orale, écrite, gestuelle, mimée
+195|≈ 1 million d'années|≈ 10 000 ans|≈ 500 000 ans
+196|FOXP3|SHH|MECP2
+198|Famille française|Tribu africaine|Jumeaux américains
+201|On parle à quelqu'un|On utilise des mots|On échange des objets
+202|Croiser les bras, s'éloigner|Regarder ailleurs, soupirer|Rester immobile, sans expression
+204|Rapides, nombreux, techniques, précis|Simples, rares, courts, latins|Longs, savants, imagés, rares
+205|Passives, négatives, longues|Interrogatives, longues|Infinitives, négatives
+206|Volume trop faible|Ton trop grave|Trop de pauses
+207|Informer, ordonner, juger, vendre|Expliquer, convaincre, soigner, rire|Parler, écouter, lire, écrire
+209|Oral, écrit, gestuel, mimé|Familial, scolaire, professionnel, social|Verbal, non verbal, para-verbal, écrit
+210|Diagnostiquer, soigner, guérir|Écouter, répondre, conclure|Former, évaluer, noter
+211|Oral, écrit, gestuel, mimé|Intime, social, public, professionnel|Verbal, non verbal, vocal, écrit
+212|Physique|Culturel|Temporel
+213|Physique|Culturel|Socio-psychologique
+214|Code, signal, contexte, effet, réponse|Locuteur, auditeur, langue, ton, geste|Bouche, oreille, cerveau, air, son
+216|Physique|Psychologique|Visuel
+217|Sémantique|Psychologique|Visuel
+219|Verbales, non verbales, écrites|Positives, négatives, neutres|Immédiates, différées, nulles
+222|Parasite sémantique|Double codage|Feed-back
+223|Volontaire, réversible, verbale|Facultative, réversible, consciente|Inévitable, réversible, gestuelle
+224|3|4|7
+225|4 ans|17 ans|6 ans
+226|0 et 4 ans|11 et 17 ans|2 et 6 ans
+227|4-11 ans|17-25 ans|6-10 ans
+229|Oral ou écrit|Actif ou passif|Native ou acquise
+230|Additive, soustractive|Précoce, tardive|Simultanée, consécutive
+231|Mêmes images mentales pour les 2 langues|Une langue dominante|Deux identités culturelles
+233|Néerlandais + français|Anglais + français|Allemand + français
+234|Renonce à son identité|N'appartient à aucun groupe|Garde seulement son groupe d'origine
+235|Reconnu dans les 2 groupes|Renonce à son identité|N'appartient à aucun
+237|Reconnu dans les 2 groupes|Garde son groupe d'origine|Renonce à son identité d'origine
+239|Un trouble de l'attention|La 2e langue|Une dyscalculie
+241|Fortement recommandée|Obligatoire|Sans effet
+242|Troubles auditifs|Manque de motivation|Fatigue
+243|Lente mais compréhensible|Mutisme complet|Répétition des mots entendus
+248|Parle à voix haute|Utilise le « moi »|Dessine des têtards
+249|Âge et sexe|Le QI|L'école fréquentée
+250|Vite, avec des termes techniques|Fort et directif|Lentement, en criant
+252|Lui donner une brochure|Hausser le ton|Lui faire signer
+253|Neutralité distante|Autorité|Indifférence bienveillante
+254|Science des phonèmes d'une langue|Étude de l'écriture|Science du sens
+255|Code individuel vs usage commun|Écrit vs oral|Son vs sens
+256|Atteinte de l'articulation|Atteinte de l'audition|Atteinte de la voix
+257|Atteinte du vocabulaire|Atteinte de la syntaxe|Atteinte de la compréhension
+259|Prononcé clairement|Écrit|Accompagné de gestes
+260|Phonèmes|Syllabes|Lettres
+262|em|er|porter
+263|Étude de la substance des sons|Étude de l'écriture|Étude du sens des mots
+264|26|48|18
+265|Ex. : ch = 2 lettres|Les accents comptent|Les lettres muettes
+266|Larynx, langue, lèvres, dents|Poumons, cœur, larynx, cerveau|Souffle, voix, oreille, mémoire
+267|Apériodique|Périodique complexe|Bruit
+269|Périodique simple|Périodique complexe|Pur
+270|Constrictive|Nasale|Liquide
+272|Point, mode, sonorité, durée|Hauteur, intensité, durée, timbre|Aigu, grave, long, bref
+273|Position des lèvres|Résonance nasale|Hauteur de la langue
+274|Ouverture de la bouche|Passage d'air nasal|Position de la langue
+276|« i »|« é »|« a »
+277|Sourd et sonore|Oral et nasal|Durée et intensité
+279|Sonore|Nasal|Constrictif
+281|« Lame »|« Dâme »|« Nam »
+282|p, b, m|a, o, u|t, d, n
+283|Bilabiaux|Rares en français|Trop graves
+284|Isolée, répétée, spontanée|Lente, rapide, normale|Voyelle, consonne, syllabe
+286|Fatigue|Absence d'appui|Respiration
+288|Bilabiale|Vélaire|Nasale
+290|≈ 500 Hz|≈ 10 kHz|≈ 100 Hz
+291|Sons graves mal prononcés|Voyelles nasales absentes|Bégaiement
+293|Buccale, nasale, laryngée|Préparatoire, réflexe, volontaire|Linguale, labiale, dentaire
+296|Postérieur (vélaire)|Latéral|Palatin médian
+297|Masséters, temporaux|Ptérygoïdiens|Génio-glosses
+300|2 ans|7 ans|12 ans
+301|L'apparition du langage|La marche|La fin de l'allaitement
+302|Langue sur la papille|Dents serrées, lèvres fermées|Respiration buccale seule
+303|Totale|Toujours invisible|Associée à une classe III
+304|Dents serrées|Lèvres fermées|Avaler
+305|Lèvres, dents, langue, avaler|Avaler, langue, dents, lèvres|Dents, lèvres, langue, avaler
+308|Angle et Tweed|Andreasen et Moss|Okeson et Posselt
+309|Déformation antérieure|Déformation latérale|Antérieure + latérale
+310|Sans malformation|Déformation latérale|Antérieure + latérale
+312|Sans malformation|Déformation latérale|Déformation antérieure
+313|Mastication, vision, phonation, audition|Goût, odorat, toucher, respiration|Déglutition, audition, équilibre, phonation
+315|Déglutition|Mouvement de langue|Respiration
+317|Rôle nul|Protection des dents|Gustation
+321|Hypersalivation, édentement|Démence, surdité|Fièvre, anémie
+322|L'ORL|Le pédiatre|L'enseignant
+323|Langue haute, respiration nasale|Dents serrées, lèvres fermées|Ouverture limitée, clic articulaire
+324|Ortho seule|Chirurgie|Abstention
+325|Logopédie seule|Chirurgie seule|Abstention
+327|Lecture, écriture, calcul|Audition, vision, équilibre|Comportement, sommeil, appétit
+328|Test auditif|Test de QI|Radio panoramique
+329|À la fin de la séance|Au 3e rendez-vous|Uniquement en déglutition
+330|Eau du robinet|Spray décongestionnant|Huile essentielle
+331|Thoracique haute|Buccale|Claviculaire
+332|Fermeture des lèvres|Gonflement des joues|Déplacement de la langue
+333|Respiration abdominale couchée|Mouchage|Odorat
+334|Calmer l'enfant|Développer le goût|Renforcer la langue
+337|Gonfler les joues, siffler|Mâcher du chewing-gum|Gargarismes
+338|Langue|Voile du palais|Masséter
+339|Entre les incisives|Sur le plancher buccal|Contre les molaires
+340|Écartées|Bout-à-bout|Ouvertes de 5 mm
+341|Entre les lèvres|Sous la langue|Contre les molaires
+343|Langue courte|Frein lingual long|Microglossie
+344|Respiration nasale|Mouvement de la mandibule|Position de la tête
+346|3 par repas|30 par repas|1 par jour
+347|Tout le repas|1 bouchée|¼ de repas
+348|Manque de séances|Mauvaise occlusion|Appareil orthodontique
+349|1 mois, 3 mois, 6 mois|1 jour, 1 semaine|6 mois, 1 an
+352|Purées, yaourts|Soupes, compotes|Biscottes, chips
+353|Déglutition adulte acquise seule|Lecture fluide|Absence de dents
+354|Voyelles nasales|Débit de parole|Intonation
+355|Face, profil, dessus, miroir|Repos, effort, sommeil, repas|Liquide, solide, salive, air
+356|Des dents serrées|Une déglutition normale|Une respiration nasale
+357|Respiration, toux|Rougeur, sudation|Mobilité dentaire
+358|Ballon de baudruche|Chewing-gum|Miroir
+363|Pédiatre seul|ORL et chirurgien|Psychiatre seul
+364|Le pouce est-il propre ?|Depuis quand dort-il seul ?|A-t-il des frères et sœurs ?
+365|Lâcher ses tensions|Faim|Fatigue
+366|Opposition, conflit|Faim|Imitation
+367|La famille idéalise le bébé|Les autres enfants se moquent|Le dentiste interdit
+368|Il se voit comme un bébé|Il a peur du noir|Il ne sait pas arrêter
+371|Bruxisme, dyslexie|Surdité, retard de langage|Bégaiement, asthme
+372|Interdire brutalement|Vernis amer seul|Punir chaque succion
+373|Pansement sur le pouce|Gouttière nocturne|Réveiller l'enfant
+374|Langue pointue|Langue courte et large|Langue bleutée
+375|Tirer la langue, déglutir|Siffler, souffler|Parler, mâcher
+376|« S » → « ch »|« R » → « L »|« T » → « K »
+377|Bégaiement, surdité|Bruxisme, dyslexie|Classe III, béance latérale
+378|1 mois après l'opération|Avant l'opération|6 mois après
+379|Cercle avec la langue|Claquement de langue|Sifflement
+383|Tendus, verrouillés|Pliés à 90°|Croisés
+384|Relevé vers le haut|Projeté en avant|Collé au sternum
+385|Meilleure audition|Meilleure vue|Moins de fatigue
+386|Masséters, temporaux|Trapèzes seuls|Digastriques seuls
+387|Muscles du cou|Muscles faciaux|Muscles abdominaux
+389|Comme un muscle isolé|Comme une contrainte|Comme une douleur
+391|Course rapide|Mastication|Lecture à voix haute
+392|Végétations, rhinite|Sinusite, polypes|Asthme, allergie
+394|Fermeture complète|Inflammation|Saignement
+396|Augmentation|Aucun effet|Inversion
+398|Douleur linguale|Macroglossie|Frein court
+401|Classe II div. 2, supraclusie|Diastème médian|Encombrement inférieur seul
+403|Diabète, HTA|Fractures, entorses|Caries précoces
+404|Rougeur des joues|Lèvres serrées|Nez long
+405|Auditif + visuel|Dentaire + radiologique|Sanguin + allergologique
+406|Chambre très chaude|Fenêtre ouverte en hiver|Humidificateur coupé en été
+407|Chirurgie, médicaments|Gouttière, orthodontie|Repos vocal
+408|Trompe de Fallope|Canal lacrymal|Canal de Sténon
+409|Enfants dyslexiques|Enfants bègues|Enfants gauchers
+411|Toux, crachats|Voix aiguë|Bégaiement
+412|Lèvres serrées, langue haute|Joues gonflées|Tête penchée en arrière
+413|Fractures|Caries|Bégaiement familial
+415|Thoracique haute|Buccale|Claviculaire
+416|Masséters|Orbiculaires|Ptérygoïdiens
+417|Heimlich|Epley|Trendelenburg
+420|Âge > 10 ans, bilinguisme|Port d'un appareil ortho|Classe II
+421|Langue au palais|Lèvres entrouvertes|Dents serrées
+422|Trouble du « r »|Trouble du « l »|Bégaiement
+423|« s » prononcé « ch »|Trouble du « j »|Zézaiement
+424|Mouvements des lèvres|Position de repos|Respiration
+425|10 séances, 2 / semaine|5 séances, 1 / mois|40 séances, 2 / semaine
+427|Allonger le débit|Supprimer les nasales|Corriger la voix
+430|7e-12e semaine IU|1re-3e semaine IU|12e-16e semaine IU
+432|Palais osseux, voile, septum|Langue, plancher|Mandibule, menton
+433|Lèvre sup, arcade, seuil narinaire|Langue, plancher|Paupières, nez
+434|Héréditaires, chromosomiques|Traumatiques, posturaux|Alimentaires, climatiques
+436|1 / 80|1 / 8000|1 / 200
+437|Luette longue|Fente labiale incomplète|Frein court
+440|Bégaiement|Sigmatisme|Voix rauque
+441|Lecture, écriture|Mémoire, attention|Vocabulaire, syntaxe
+442|Microglossie|Langue géographique|Frein lingual court
+444|Langue haute, lèvres toniques|Langue normale|Respiration nasale parfaite
+445|Nez, front|Oreilles|Langue
+447|Médecin, kiné, psy|Ortho, chirurgien, infirmière|Enseignant, pédiatre, assistant social
+449|↑ coûts, ↓ séances, ↑ examens|Plus de séances, plus de suivi|↓ efficacité, ↑ durée
+450|Tardive, sans rôles, écrite|Unique, hiérarchique, ponctuelle|Rapide, centralisée, silencieuse
+L3: 9,13,15,25,27,42,44,45,47,48,49,51,53,54,55,57,58,72,76,77,78,83,86,87,92,94,100,103,111,116,117,121,128,129,130,136,142,147,152,155,159,162,163,164,165,166,167,168,170,171,172,174,183,185,190,192,195,197,198,206,209,210,211,212,213,216,217,219,224,225,226,227,229,230,231,237,239,248,262,265,267,270,273,274,276,281,284,286,288,290,301,303,309,310,311,312,314,315,316,321,327,328,332,333,337,338,341,346,347,349,352,355,356,358,365,366,367,368,376,379,383,384,386,387,389,391,394,398,403,404,405,406,409,411,412,413,415,416,420,423,424,433,434,437,444,445
+336|Luette|Plancher buccal|Crête alvéolaire inférieure

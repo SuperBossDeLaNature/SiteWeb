@@ -1,0 +1,132 @@
+1|Fracture de la restauration|Usure occlusale|Décoloration marginale
+2|Contraction thermique (thermocycling)|Hydrolyse du composite|Corrosion marginale
+3|Couleur, opacité|Viscosité, charge|Module, dureté
+4|Siloranes|Ormocers|Cyanoacrylates
+5|Rapidité, faible coût|Radio-opacité, fluor|Longévité, conductivité
+6|≈ 20|≈ 500|≈ 50
+7|Fusayama|Nakabayashi|Kanca
+8|Buonocore|Bowen|Kanca
+9|Collage à sec (dry bonding)|Mordançage sélectif|Auto-mordançage
+11|70 %|95 %|33 %
+12|22 %|45 %|12 %
+13|33 %|3 %|12 %
+15|Tubulaire|Lamellaire|Amorphe
+16|Rugueux, rétentif, sans plaque|Poreux, humide, vivant|Tubulaire, élastique, stérile
+17|Prismes, fluor, rigidité, aprismatique|HAp, inertie, sécheresse, lissité|Plaque, salive, sang, fluor
+18|20 000 / mm²|10 000 / mm²|90 000 / mm²
+19|45 000 / mm²|5 000 / mm²|60 000 / mm²
+21|Salive capillaire|Liquide gingival|Condensation thermique
+22|Primaire, secondaire, tertiaire|Saine, cariée, réactionnelle|Coronaire, radiculaire, péritubulaire
+23|Hybrid layer|Resin tags|Enamel rods
+24|10 à 20 µm|0,1 à 0,5 µm|50 à 100 µm
+25|Collagène, eau, fluor|HAp, résine, salive|Plaque, mucines, fluor
+26|Chlorhexidine (2 %)|Acide citrique (10 %)|NaOCl (0,5 %)
+27|Désinfecte les tubuli|Mordance l'émail|Reminéralise la dentine
+28|Collagénases bactériennes|Phosphatases alcalines|Hyaluronidases
+30|Chimique|Physico-chimique (ionique)|Électrostatique
+31|Lissage, énergie de surface ↓|Reminéralisation, dureté ↑|Hydratation, porosité ↓
+32|Chimique, électrostatique|Thermique, mécanique|Ionique, covalente
+34|Buonocore|Fusayama|Bowen
+35|Traction|Cisaillement|Flexion
+36|Compression|Torsion|Abrasion
+37|+50 à 70 %|+1 à 5 %|+100 %
+40|10-méthacryloxy décyl éthyl phosphate|4-méthacryloxyéthyl trimellitate|2-hydroxyéthyl méthacrylate
+41|Van Meerbeek|Buonocore|Nakabayashi
+44|Acide + primer|Acide + bonding|Tout en un
+45|Primer + bonding|Acide + bonding|Tout en un
+47|1990|2010|1980
+51|Smear layer conservée, tubuli fermés, collagène protégé|Tubuli obturés, émail dissous, pulpe irritée|Collagène dissous, HAp intacte, tubuli rétrécis
+52|Par séchage à l'air|Par photopolymérisation|Par chauffage
+53|10 s|5 s|120 s
+54|≈ 5 mL|≈ 100 mL|≈ 1 mL
+55|Acide trop dilué, séchage excessif|Rinçage trop long, gel trop épais|Polymérisation trop courte, solvant trop volatil
+56|Couche hybride complète|Émail périphérique|Tags de résine
+57|Over etching / under etching|Over curing / under curing|Over filling / under filling
+59|Neutraliser l'acide|Polymériser la couche hybride|Dissoudre la smear layer
+60|HEMA, 4-META, MDP|Acétone, éthanol, eau|Camphoroquinone, amine, BHT
+61|Bis-GMA, UDMA|TEGDMA, Bis-EMA|Acétone, éthanol
+62|Acétone, glycérine, HEMA|Eau, éther, chloroforme|Alcool, eugénol, glycol
+64|Seringue à air|Microbrush sec|Rouleau de coton sec
+66|Inhibiteur de polymérisation|Agent de mordançage|Couche sacrificielle
+67|Augmente rétraction, rigidifie l'interface, isole thermiquement|Libère du fluor, mordance, désinfecte|Opacifie, colore, polit
+71|Primer hydrophile|Acide phosphorique|Silane
+72|Hydrolyse du collagène|Surmordançage|Polymérisation incomplète en surface
+73|Aspect brillant translucide|Teinte grisâtre|Aspect jaunâtre
+77|Microleakage|Percolation|Collapsus
+79|Coiffage direct à l'adhésif|Fond de Ca(OH)2 systématique|Mordançage prolongé de la dentine
+80|Dureté, translucidité, viscosité|Solubilité, opacité, rétraction|Résistance, couleur, fluidité
+81|Flexion, compression, torsion|Dureté Vickers, abrasion, usure|Fatigue, fluage, impact
+82|10 mm/min|0,1 mm/min|5 mm/min
+83|Test de microtraction|Thermocyclage|Microdureté
+84|Occlusale (émail)|Incisale (émail)|Vestibulaire (émail)
+85|Meilleur collage|Plus de fluor|Plus radio-opaque
+86|Couleur, viscosité, solvant, odeur, marque, rapidité, prix|Radio-opacité, fluor, dureté, couleur, prix, marque, délai|Esthétique, solidité, prix, fluor, odeur, marque, recul
+87|90 %|75 %|30 %
+88|M&R3 et SAM2|M&R3 et SAM1|M&R2 et SAM2
+90|Amine tertiaire|Camphoroquinone|Acide phosphorique
+91|Aucun|Certains|Beaucoup
+93|Moins chères, conservation illimitée|Plus d'adhésif, séchage rapide|Polymérisation plus rapide, moins de solvant
+94|Polymérisation spontanée|Cristallisation|Perte de viscosité
+95|Allonger la polymérisation|Raccourcir le séchage|Mordancer la dentine
+96|Allonger le séchage|Supprimer le primer|Mordancer plus longtemps
+99|SAM1|SAM2|Aucun adhésif
+101|M&R3|SAM1|M&R2
+102|M&R3|SAM2|M&R2
+103|SAM1|SAM2|M&R2
+105|M&R2 (≈ 6,2 %)|SAM2 (≈ 4,7 %)|M&R3 (≈ 4,8 %)
+106|≈ 8,1 %|≈ 6,2 %|≈ 1 %
+108|Le prix|La marque|Le conditionnement
+109|298 (2 157 articles)|512 (89 articles)|1 024 (150 articles)
+110|Adhésif sans solvant|Céramique auto-collante|Composite sans rétraction
+129|Empreinte, coulée, cuisson|Modélisation, pressée, glaçage|Scan, impression, frittage
+131|Directe|Semi-directe|Mixte
+132|CFAO directe|CFAO indirecte|CFAO hybride
+133|Meilleure translucidité|Plus de cristaux|Moins de phase vitreuse
+134|85 %|75 %|92 %
+136|Zircone stratifiée|Feldspathique stratifiée|Alumine infiltrée
+137|Kerasos (pierre)|Keramikos (feu)|Kalos (beau)
+138|Pierre Fauchard|Nicolas Dubois de Chémant|Charles Land
+139|Organique, polymérisé|Métallique, coulé|Inorganique, métallique
+140|Matrice résineuse, charges|Phase métallique, oxydes|Liant organique, pigments
+143|Coulée|Polymérisation|Pressage à froid
+144|Couleur, prix, marque, opacité|Dureté, module, ténacité, flexion|Indication, épaisseur, teinte, collage
+146|30 %|100 %|50 %
+148|Vitreuse, infiltrée, polycristalline|Feldspathique, leucite, zircone|Pressée, usinée, stratifiée
+150|Ductile (déformation plastique)|Élastique réversible|Viscoélastique (fluage)
+151|Compression + milieu sec|Chaleur + froid|Polissage + fluor
+153|E = déformation / contrainte|E = force × surface|E = contrainte × déformation
+156|≈ 80 GPa|≈ 5 GPa|≈ 45 GPa
+157|≈ 350 GPa|≈ 100 GPa|≈ 80 GPa
+158|≈ 200 GPa|≈ 110 GPa|≈ 500 GPa
+159|60–80 GPa|≈ 200 GPa|≈ 45 GPa
+160|90–110 GPa|≈ 30 GPa|≈ 200 GPa
+161|≈ 10 GPa|≈ 80 GPa|≈ 45 GPa
+162|≈ 30 GPa|≈ 80 GPa|≈ 2 GPa
+164|Contrainte maximale en compression|Résistance à la propagation des fissures|Rapport contrainte/déformation
+166|GPa|MPa/m²|N·m
+167|Rupture précoce|Déformation plastique|Usure rapide
+168|≈ 8 MPa·m½|3–4 MPa·m½|0,1–0,2 MPa·m½
+169|≈ 1 MPa·m½|≈ 2,5 MPa·m½|≈ 20 MPa·m½
+170|360–400 MPa|130–160 MPa|2 000–3 000 MPa
+171|Translucidité, opalescence, fluorescence|Teinte, opacité, brillance|Valeur, chroma, métamérisme
+173|3Y-TZP|4Y-TZP|Elles sont équivalentes
+174|≈ 1,5|≈ 1,62|≈ 1,33
+175|IPS e.max CAD, Empress CAD|Vita Enamic, Cerasmart|Lava, Zirkonzahn
+176|Facette|Inlay|Onlay
+177|Fracture précoce|Décollement|Usure antagoniste
+179|≈ 360 MPa|≈ 900 MPa|≈ 60 MPa
+180|Molaires|Bridges postérieurs|Piliers implantaires
+182|Rose|Blanc opaque|Jaune
+183|1 500 °C, 2 h|600 °C, 2 min|1 200 °C, 1 h
+184|Alumine + 30 % zircone|Leucite + 50 % silice|Zircone + 5 % yttrium
+185|≈ 130–160 MPa|≈ 900–1 200 MPa|≈ 600 MPa
+188|IPS e.max Press|Vita Mark II|Vita Suprinity
+189|≈ 360 MPa|≈ 900 MPa|≈ 60 MPa
+190|Bridges postérieurs, armatures|Piliers implantaires, bridges|Bridges complets, inlays-cores
+192|Réglage de la teinte|Polissage|Essayage
+194|Vita Enamic, Cerasmart|IPS Empress CAD, Vita Mark II|Lava Ultimate, Katana
+195|DSL|PICN|Y-TZP
+196|Fluorescence élevée|Opalescence nulle|Opacité totale
+197|Fracture de l'antagoniste par fragilité|Coloration de l'antagoniste|Hypersensibilité
+198|Collage impossible|Usinage impossible|Teinte instable
+L3: 3,4,6,8,9,12,13,18,19,24,26,37,40,41,47,53,54,82,87,90,91,95,96,101,102,103,105,106,109,114,134,138,156,157,158,159,160,161,162,163,168,169,170,174,179,183,184,185,189,194

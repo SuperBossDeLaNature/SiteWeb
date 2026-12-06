@@ -1,0 +1,202 @@
+53|Devis signé seul|Fiche d'anamnèse|Ordonnance
+331|Mordre sur du papier|Test au froid|Radio de contrôle
+332|Scialytique|Lampe UV|Néon du cabinet
+333|Pantone 300|RAL 9010|Shade 12
+334|1 seule fois, à la pose|Après la pose, en 12 mois|Remboursé intégralement par l'INAMI
+337|1|6|10
+338|Couronnes fraisées|Crochets|Bridge collé
+339|200-300 €|5 000-6 000 €|50-100 €
+341|Perte d'eau|Absence de pulpe|Âge de la dent
+342|Teinte, forme, prix, âge, sexe|Douleur, mobilité, fistule, carie, tartre|Endo, couronne, tenon, inlay, implant
+343|« Le moins cher est le mieux »|« Toujours couronner »|« No pain, no gain »
+344|Remplacer par un implant|Maximiser la rétention|Couronner systématiquement
+345|Dent noire, fragile, morte|Pulpe calcifiée, LAD absent|Racine résorbée, os perdu
+348|Collagénases bactériennes|Phosphatases alcalines|Lysozymes
+349|Reminéralisation|Hydratation|Renforcement
+351|Plus de douleur, plus de sang|Plus d'eau, plus de fluor|Dentine plus dure, émail plus mou
+354|Fracture du tenon|Décoloration|Descellement
+355|Pointes cuspidiennes|Racines|Plancher pulpaire
+358|NaOCl 5 %|EDTA 17 %|Eau oxygénée
+359|10 %|90 %|30 %
+361|20 %|63 %|10 %
+365|« Always post, always crown »|« Post if root canal »|« Crown first »
+366|Couronne|Endocouronne|Tenon + couronne
+368|Inlay|Onlay|Facette
+369|Tenon, couronne|Dentine profonde, contours fins|Préparation rétentive, biseau
+370|0,5 mm|5 mm|1 mm
+371|Tenon + couronne|Inlay-core|Couronne céramo-métallique
+372|Rétention dans la racine|Contraintes sur le tenon|Ancrage mécanique profond
+374|≥ 0,5 mm|≥ 5 mm|Aucun
+375|0,5 mm|5 mm|1 mm
+376|Canalaire, tenon, couronne|Biseau, rainure, logette|Mordançage, adhésif, composite
+377|Grands délabrements sous-gingivaux|Chambre < 3 mm|Dents antérieures
+378|Esthétique, prix, longueur, solidité|Facile, résistance, tenon, rétention|Simple, rapide, endo, fraisage
+379|Esthétique, rapidité, prix bas, simplicité|Fracture, carie, couleur, hygiène|Douleur, mobilité, allergie, goût
+382|Rétention, résistance, esthétique|Incision, mastication, déglutition|Protrusion, rétrusion, latéralité
+383|Guidage des mouvements|Désocclusion|Alignement esthétique
+384|Coronaire, radiculaire, apicale|Vestibulaire, linguale, proximale|Mésiale, distale, occlusale
+385|ICDAS|Kennedy|USPHS
+386|Sous-gingivale|Intra-osseuse|Juxta-osseuse
+387|< 1/4 hauteur|< 3/4 hauteur|Toujours
+388|Restauration coronaire composite collée|Reconstitution collée à résine|Racine coulée en résine
+389|Restauration coronaire fraisée|Racine composite fluide|Reconstitution coulée fixe
+390|Carie, teinte, abrasion|Mobilité, ankylose, fluorose|Allergie, corrosion, goût
+391|Translucidité|Élasticité élevée|Légèreté
+392|Directe, foulée|Numérique, imprimée|Collée, vissée
+394|Racine circulaire|Racine courte|Dent antérieure
+395|0,5 mm|2 mm|0,2 mm
+396|Rétention de la couronne|Esthétique|Ancrage canalaire
+398|Plus d'esthétique|Moins de caries|Plus de rétention de la couronne seule
+399|Augmenter l'esthétique|Remplacer la couronne|Lubrifier le canal
+400|Diapo : non, jamais|Seulement en antérieur|Seulement si 4 parois
+401|0-1 paroi|Aucune paroi|Toutes les parois intactes
+402|2-4 parois > 1 mm|4 parois intactes|3 parois > 2 mm
+403|0-1 paroi|Limites sous-gingivales|Hauteur < 1/3
+404|Pas de couronne|Inlay seul|Facette
+406|Esthétique, prix|Légèreté, élasticité|Fracture, résorption
+408|Économe / fracture|Esthétique / corrosion|Conique / rétentif
+410|Plus rétentif|Plus fragile|Plus esthétique
+411|Métalliques|Zircone|Céramique
+412|≈ 80 GPa|≈ 200 GPa|≈ 5 GPa
+415|Polyéthylène|Silicone|Polycarbonate
+416|Silane vs titane|Bis-GMA vs silice|Résine vs fibre de carbone
+418|Silice 30 µm, 4 bars, 20 s|Alumine 250 µm, 6 bars, 30 s|Bicarbonate, 1 bar, 2 s
+419|HF 9 % 20 s|H3PO4 37 % 30 s|EDTA 2 min
+421|Ciment phosphate de zinc|Colle photo seule|CVI conventionnel
+422|Réduire le prix|Accélérer la prise|Améliorer la teinte
+424|1/4|Toute la racine|1/10
+425|Toujours jusqu'à l'apex|Forer droit|Dépasser l'apex
+426|Teinte, forme, carie, plaque|Pulpe, gencive, salive, plaque|Couronne, prix, temps, labo
+427|Forme en « C »|Racine unique ronde|Trois racines
+428|Eau oxygénée|Alcool|Acide citrique
+429|iTero|Primescan|Medit
+430|Couronne artificielle|Greffe osseuse|Vis de cicatrisation
+431|Selon l'os disponible seul|Au hasard|Selon le chirurgien seul
+432|Coût moindre|Plus rapide|Pas de chirurgie
+433|Bridge|PAP résine|Abstention
+434|Antihypertenseurs|Pénicilline|Paracétamol
+436|3 mois|1 mois|12 mois
+438|Un pour trois dents|Un pour deux dents|Deux par dent
+440|Solution provisoire|Contre-indiqué|Réservé aux PM
+441|Diagnostique, curative, palliative|Chirurgicale, prothétique, ortho|Anamnèse, radio, pose
+442|Idéal|Prioritaire|Sans importance
+443|Facture, radio, ordonnance|Photo, teinte, devis|Rien
+444|Gouttière de blanchiment|Repère sur la gencive|Empreinte optique
+445|Plâtre, cire, résine|Composite fluide, alginate|Papier, carton
+447|Pano seule|Rétro-alvéolaire|IRM
+448|1:1,3|1:2|1:0,5
+451|0,5 mm|5 mm|10 mm
+453|Paralysie faciale|Trismus|Perte du goût
+454|Fracture de la symphyse|Lésion du nerf lingual|Infection
+455|Sinus|Fosses nasales|Canal incisif seulement
+456|Foramen mentonnier, canal mandibulaire|Symphyse, artères sublinguales|Langue, plancher
+457|Bridges unitaires|Couronnes unitaires|Implants antérieurs
+461|Secteur molaire|Secteur prémolaire|Mandibule postérieure
+462|Open flap|Lambeau trapézoïdal|Greffe
+463|Appui muqueux|Appui dentaire seul|Aucun guide
+465|Panoramique seule|Photo|Sondage
+466|Alliage Ti-6Al-4V|Titane-zircone|Titane-nickel
+469|Résistance mécanique|Prix bas|Corrosion
+470|Fragilité, esthétique|Légèreté, prix|Rapidité, précision
+471|Coulés, surcoulés|Provisoires, définitifs|Collés, scellés
+472|Femelle sur pilier, mâle dans l'implant|Vissage direct de la couronne|Collage
+474|Moins cher, plus simple, plus rapide|Esthétique, teinte, prix|Pas de vis, pas de pilier, pas de couronne
+475|Hexagone externe, octogone, sphère|Locator, barre, bouton|Plate, ronde, ovale
+476|Rétention|Étanchéité|Esthétique
+478|15-20°|1-2°|30°
+479|Hexagone externe|Plate|Locator
+480|Plate + octogone|Hexagone externe|Sphérique
+481|Plus de rétention|Moins de vis|Meilleure teinte
+483|~100 µm|~1 mm|0 µm
+485|Active|Rigide forcée|Approximative
+486|Carie, fluor|Gingivite, plaque|Teinte, couleur
+487|Saignement, teinte, odeur|Test au froid, mobilité|Sondage, PCR
+488|Ciel fermé, pop-up|Twist lock|Scan body
+489|Ciel ouvert, pick-up|Scan body|Duralay
+490|Cylindriques|Plats|Sphériques
+491|Implants très divergents|Nombreux piliers|Implants enfouis
+494|Simple, peu d'espace|Imprécise|Rapide
+495|Coton|Papier aluminium|Cavit
+498|Plâtre dur|Résine rose|Cire
+499|Prendre l'empreinte quand même|Changer d'implant|Ignorer
+500|Vaseline|Cire|Coton
+501|Analogue|Pilier|Transfert pick-up
+502|Avec body, sans antagoniste, sans occlusion|Antagoniste seul|Occlusion seule
+503|Axe vs émergence|Couleur vs forme|Os vs gencive
+504|Radio panoramique|Photo|Sondage
+505|300-500 € vs 1 000 €|2 500-3 000 € vs 200 €|Identiques
+506|Acier|Or|Zircone
+507|5|100|1
+509|Scellée|Collée|Indifférent
+510|Scellée|Collée|Clipsée
+511|Esthétique, prix, simplicité|Rapidité, prix, solidité|Pas de puits, pas de vis, pas de pilier
+512|Ciment, dépose impossible, imprécision|Prix bas, simplicité|Allergie, corrosion
+517|Bactéries|Allergie|Âge
+519|Longueur|Marque|Matériau
+521|2,8 / 3,5 mm|4,1 / 4,8 mm|3,0 / 5,0 mm
+522|Vissage direct|Soudure|Clipsage
+523|Facturation|Remboursement|Garantie
+524|PAC sans implants|Prothèse fixe implantaire|PAP sur implants
+525|INAMI|FDI|CSS
+526|Prix, poids, couleur, goût|Esthétique, phonation, fluor, carie|Mobilité, douleur, saignement, odeur
+527|Implant → résorption → fracture|Carie → endo → extraction|Rebasage → confort → stabilité
+528|Diminuer la DVO|Changer de matériau|Prescrire un adhésif
+529|Teinte, forme, prix|Anesthésie, radio, devis|Polissage, emballage, livraison
+530|5 mm|0,2 mm|3 cm
+531|Alginate|Plâtre|Cire rose
+532|~60 %|~90 %|~1 %
+533|~10 %|~95 %|~30 %
+534|1992|2009|2022
+535|PAC conventionnelle|Bridge sur 6 implants|PACSI sur 4 implants
+538|Teinte, prix, poids, couleur, goût|Fluor, carie, plaque, tartre, haleine|Phonation, respiration, posture, sommeil, vue
+539|0,1 vs 0,4 mm|1 vs 1 mm|4 vs 1 mm
+541|Plus de fibres|Plus équilibré|Inchangée
+542|Crête large, os abondant|Patient jeune|Édentement partiel
+543|Tubérosité|Ramus postérieur|Région molaire
+545|Guidance canine|Protection mutuelle|Fonction de groupe
+546|L'occlusion|La teinte|Le volume
+548|Rotation latérale|Aucun|Enfoncement unilatéral
+551|Avec vs sans fausse gencive|Vissé vs scellé|Céramique vs résine
+552|Bridge fixe|Implant unitaire|PAP résine
+553|Région molaire|Région incisive centrale|Région prémolaire distale
+555|45-50°|5°|10-15°
+556|Asymétrique, en distal|Au niveau des molaires|Tous du même côté
+557|Gouttière de blanchiment|Bridge provisoire|Empreinte alginate
+558|2 palatins, 2 vestibulaires|20 palatins|Aucun
+559|Mâle (intrados), femelle (implant)|Vis, écrou|Bouton, boucle
+560|Faciliter l'insertion|Augmenter la rétention|Esthétique
+561|Carie|Fracture d'implant|Fluorose
+562|Coronaires, radiculaires|Rigides, souples|Vissés, collés
+563|Barre, cavalier|Glissière, verrou|Crochet, appui
+564|Teinte, forme, matériau, poids|Âge, sexe, poids, taille|Marque, couleur, odeur, goût
+565|15 N·cm|50 N·cm|5 N·cm
+567|À 35 N·cm|À la clé dynamométrique|À 50 N·cm
+569|Changer l'insert seul|Rien|Coller
+570|10 à 15 mm|0,5 mm|1 à 2 mm
+572|Moins de rétention|Rien|Plus de stabilité
+575|0-10° par implant|20-30° par implant|> 40°
+576|1,36 kg|0,68 kg|5 kg
+577|Vert, rouge, orange|Noir, gris, blanc|Jaune, violet, marron
+579|Radio|Sondage|Clé dynamométrique
+580|Protéger la gencive|Augmenter la rétention|Lubrifier
+583|Titane, nylon|Or, plastique|Zircone, PEEK
+584|Locator double|Sphérique|Locator simple
+585|Rigide, complexe, cher|Esthétique, invisible|Sans entretien
+586|Inserts nylon|Boutons sphériques|Aimants
+587|Moins chère|Plus esthétique|Plus rapide
+589|Test de Kerr|Test au papier|Test de Shimstock
+591|Or|Zircone|Acier
+594|3|2|10
+596|Nylon ou téflon|Or ou acier|Silicone ou caoutchouc
+598|5 mm|0,5 mm|3 mm
+599|Extraire, réimplanter|Couronner, bridger|Rebaser, polir
+600|Pâte de Kerr|Alginate|Plâtre
+601|Polissage|Ajout de dents|Ajout de crochets
+602|Alcool|Silicone|Cire
+603|Excès de rétention|Allergie|Tabac
+607|Bridge cantilever|PAP résine|Implants seuls
+608|Javel, eau chaude|Dentifrice abrasif|Rien
+609|Tous les 6 mois|Une fois par an|Tous les mois
+611|700-1 000 €|10 000 €|1 500 €
+612|Dernière intention|Contre-indiquée|Seulement si PAC impossible
+L3: 333,337,338,339,342,343,345,348,349,351,354,359,361,369,370,374,375,376,377,378,379,382,383,385,388,389,391,392,395,396,399,402,412,415,416,418,419,421,422,424,426,427,428,429,438,443,445,446,453,454,455,456,457,463,465,466,467,470,471,474,475,476,477,478,479,480,486,487,494,495,498,499,500,502,503,505,506,507,509,519,521,522,523,525,526,529,530,531,533,539,541,543,548,551,555,556,557,558,560,561,563,564,566,567,569,570,572,576,577,579,580,583,585,587,590,591,592,593,594,596,597,598,600,601,602,603,604,605,607,611

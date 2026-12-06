@@ -1,0 +1,120 @@
+# Glossaire Pédodontie
+DDL|Dents de lait (dents temporaires ou lactéales), notées en chiffres romains sur l'odontogramme.|Dent de lait
+DD|Dents définitives (permanentes), notées en chiffres arabes.|
+odontogramme;odontogrammes|Schéma des dents du patient ; en pédodontie on dessine les dentitions lactéale et définitive et la denture présente.|
+dentition;dentitions|Phénomène dynamique de formation et d'éruption des dents (2 chez l'humain).|
+denture;dentures|Image figée des dents présentes à un moment (lactéale, mixte, définitive).|
+synchondroses;synchondrose|Jonctions cartilagineuses de la base du crâne, moteurs actifs de la croissance crânio-faciale.|Synchondrose
+effet de fronde|Traction du ligament alvéolo-dentaire qui entraîne la croissance de l'os alvéolaire avec la dent.|
+LAD|Ligament alvéolo-dentaire (desmodonte) : il relie la racine à l'os et entraîne sa croissance.|Ligament parodontal
+ankylose|Fusion de la racine et de l'os (plus d'espace desmodontal) : la dent ne suit plus la croissance (« impaction »).|Ankylose dentaire
+gaine de Hertwig|Gaine épithéliale qui guide la forme et le nombre des racines ; à préserver pour l'apexogenèse.|Gaine épithéliale de Hertwig
+débris de Malassez|Restes de la gaine de Hertwig dans le ligament.|
+fibres de Sharpey|Fibres du ligament ancrées dans le cément et l'os.|
+ligne néonatale|Strie de l'émail et de la dentine qui marque la naissance.|
+stries de Retzius|Lignes de croissance de l'émail.|Stries de Retzius
+amélogenèse imparfaite|Anomalie héréditaire de l'émail qui touche toutes les dents, sur toute leur surface.|Amélogenèse imparfaite
+signe de Quintero|Incisive latérale déplacée par une canine incluse : risque de résorption de sa racine.|
+voûte de la thèque|Toit de la crypte du germe définitif : limite apicale de la pulpectomie d'une dent de lait.|
+rhizalyse|Résorption physiologique de la racine des dents de lait, favorisée par la pression du germe ; centrifuge.|
+furcation|Zone entre les racines des molaires de lait, où siègent souvent abcès et parulies.|
+Piaget|Psychologue des stades du développement cognitif : sensori-moteur, préopératoire, opérations concrètes puis formelles.|Jean Piaget
+choix illusoire|Technique pour l'âge du « non » : on propose deux options qui mènent toutes deux au soin.|
+dire-montrer-faire|Technique de base de gestion du comportement : expliquer, montrer, puis réaliser le geste.|
+lipothymie|Malaise vagal sans perte de connaissance complète ; on place le patient en Trendelenburg.|Lipothymie
+Trendelenburg|Position allongée, jambes surélevées, en cas de malaise.|Position de Trendelenburg
+épinéphrine;EpiPen|Adrénaline auto-injectable de la trousse d'urgence (choc anaphylactique).|Adrénaline
+transillumination|Éclairage de la dent par une lumière froide pour voir caries proximales et fêlures.|Transillumination
+frein lingual|Repli sous la langue ; trop court, il s'opère tôt (incision horizontale, suture verticale) puis exercices.|Ankyloglossie
+frein labial|Repli médian de la lèvre ; on attend 7–9 ans avant d'envisager une frénectomie.|
+frénectomie|Section chirurgicale d'un frein trop court.|Frénectomie
+disjonction|Élargissement du maxillaire en ouvrant la suture palatine (appareil fixe).|Expansion rapide du palais
+quad-hélix|Appareil fixe à ressorts pour élargir ou distaler les 6.|
+arc de Nance|Mainteneur d'espace fixe sur bagues de 6 avec un bouton palatin.|
+transmission verticale|Contamination de l'enfant par les bactéries cariogènes de ses parents (cuillère, tétine léchée).|
+fluorapatite|Ca5(PO4)3F : forme fluorée de l'apatite, plus résistante à l'acide que l'hydroxyapatite.|Fluorapatite
+fluorose|Taches de l'émail dues à un excès prolongé de fluor pendant la minéralisation ; classification de Dean (0–5).|Fluorose dentaire
+Dean|Classification de la fluorose de 0 (normal) à 5 (corrosion).|
+ppm|Partie par million : 1 ppm = 1 mg/L ; unité de concentration en fluor des dentifrices et de l'eau.|Partie par million
+Duraphat|Vernis fluoré à 22 600 ppm appliqué par le dentiste.|
+Cervitec|Vernis à la chlorhexidine qui cible les bactéries.|
+SDF|Fluorure diamine d'argent (Silver Diamine Fluoride) : l'argent parchemine la carie, le fluor reminéralise ; colore en noir.|Fluorure diamine d'argent
+CVI|Ciment verre ionomère : tolère l'humidité, libère du fluor ; scellement « Triage » ou restauration temporaire.|Ciment verre ionomère
+CAOD;caod|Indice carieux (dents Cariées, Absentes, Obturées) : majuscules pour les définitives, minuscules pour les lactéales.|Indice CAO
+indice carieux spécifique|Indice carieux du tiers de la population le plus atteint.|
+clearance|Temps de séjour d'un aliment en bouche : plus il est long, plus l'aliment est cariogène.|
+EAPD|Académie européenne de dentisterie pédiatrique : recommande 1000 ppm de fluor dès la 1re dent (2019).|
+MIH;SIM|Hypominéralisation incisives-molaires : émail crayeux et fragile des 1res molaires et incisives définitives, cause inconnue (Weerheim 2001).|Hypominéralisation molaire-incisive
+apexogenèse|Traitement qui garde la pulpe radiculaire vivante pour que la racine finisse sa formation (≈ 6 mois).|
+apexification|Fermeture de l'apex d'une dent immature nécrosée par un pont calcifié ou une barrière (MTA, Biodentine).|Apexification
+Biodentine|Silicate tricalcique bioactif : coiffage, pulpotomie, barrière apicale ; prise rapide, sans dyschromie.|
+MTA|Mineral Trioxide Aggregate : ciment bioactif de coiffage et d'apexification.|Mineral trioxide aggregate
+Ca(OH)2|Hydroxyde de calcium : très basique, il se rince facilement mais fragilise la dentine au long cours.|Hydroxyde de calcium
+pulpotomie|Amputation de la pulpe camérale ; partielle (Cvek) ou cervicale selon l'étendue.|Pulpotomie
+pulpectomie|Retrait de toute la pulpe ; en dent de lait, jusqu'à la voûte de la thèque puis pâte résorbable.|Pulpectomie
+autotransplantation|Déplacement chirurgical d'une dent (souvent une 8 aux 2/3 de racine) dans l'alvéole d'une autre.|Autotransplantation dentaire
+Mejare|Étude (2005) sur le devenir des 1res molaires atteintes de MIH (extractions, restaurations défectueuses).|
+cliché occlusal|Film placé entre les arcades : meilleur cliché chez le petit et en traumatologie antérieure.|
+bite-wing|Cliché mordu qui montre les faces proximales : caries proximales.|Radiographie interproximale
+syndesmotome|Instrument qui sectionne le ligament autour de la dent avant extraction, préféré à l'élévateur chez l'enfant.|
+Spix|Anesthésie tronculaire du nerf alvéolaire inférieur à l'épine de Spix ; chez l'enfant, au niveau du plan occlusal.|Bloc du nerf alvéolaire inférieur
+Akinosi|Anesthésie tronculaire bouche fermée, utile si l'enfant refuse d'ouvrir.|
+intraligamentaire|Anesthésie injectée dans le ligament de la dent.|
+vasoconstricteur;VC|Adrénaline ajoutée à l'anesthésique pour prolonger son effet et limiter le saignement.|Vasoconstricteur
+lidocaïne|Anesthésique amide de référence, vasodilatateur, utilisé avec adrénaline ; 2 % = 20 mg/mL.|Lidocaïne
+mépivacaïne|Anesthésique amide peu vasodilatateur, utilisable sans vasoconstricteur (carpule verte) pour les actes courts.|Mépivacaïne
+articaïne|Anesthésique très puissant et long, peu étudié chez l'enfant (risque de morsures).|Articaïne
+allodynie|Douleur provoquée par un stimulus normalement indolore.|Allodynie
+midazolam;Dormicum|Benzodiazépine de sédation (anxiolyse, amnésie, sans analgésie) ; antidote flumazénil.|Midazolam
+flumazénil;Anexate|Antagoniste des benzodiazépines.|Flumazénil
+amoxicilline|Antibiotique de 1re intention en dentisterie, seulement si ganglions, fièvre ou diffusion.|Amoxicilline
+phlegmon|Infection diffuse des tissus mous ; on n'incise que s'il est collecté.|Phlegmon
+parulie|Petit abcès gingival fistulisé qui draine une dent infectée.|
+Andreasen|Classification de référence des traumatismes dentaires (tissus durs et parodontaux).|
+concussion|Choc sans mobilité ni déplacement ; abstention.|
+subluxation|Choc avec mobilité anormale sans déplacement, saignement sulculaire.|
+extrusion|Dent sortie en partie de son alvéole (paraît plus longue).|
+luxation latérale|Dent déplacée et bloquée, souvent avec fracture de la paroi alvéolaire ; pronostic assez mauvais.|
+intrusion;impaction|Dent enfoncée dans l'os (paraît plus courte ou « disparue »).|
+avulsion|Dent complètement expulsée de son alvéole ; en définitive, réimplanter tout de suite ; en lactéale, jamais.|Avulsion dentaire
+contention|Attelle flexible collée qui stabilise une dent traumatisée et permet la réinsertion du ligament.|
+IADT|International Association of Dental Traumatology : guide des durées de contention et des conduites à tenir (2020).|
+Silverman|Syndrome de l'enfant battu (Silverman 1953) : hématomes d'âges différents, anamnèse incohérente.|Syndrome de Silverman
+oblitération|Calcification progressive de la chambre pulpaire après un trauma (dent jaune).|
+résorption interne|Résorption de la dentine depuis la pulpe, qui suppose une pulpe vivante.|
+résorption externe|Résorption de la racine depuis le ligament : de surface, inflammatoire ou de remplacement (ankylose).|
+dilacération|Coudure de la couronne ou de la racine d'une dent définitive après un choc sur la dent de lait.|Dilacération dentaire
+dent muriforme|Dent définitive déformée par l'infection de la dent de lait sus-jacente.|
+mainteneur;mainteneur d'espace|Appareil qui garde la place d'une dent perdue trop tôt.|
+tétracyclines|Antibiotiques qui freinent la résorption radiculaire, mais colorent les dents en formation (pas avant 12 ans selon l'IADT).|Tétracycline
+# Sigles (générés depuis exp/)
+DDS|Abréviation de « Dents De Sagesse ».|
+IU|Abréviation de « In Utero ».|
+IL|Abréviation de « Incisive Latérale ».|
+PM1|Abréviation de « 1re PréMolaire ».|
+PM2|Abréviation de « 2e PréMolaire ».|
+PM|Abréviation de « PréMolaire ».|
+MV|Abréviation de « Mésio-Vestibulaire ».|
+AB|Abréviation de « AntiBiotiques ».|
+WE|Abréviation de « Week-End ».|
+AG|Abréviation de « Anesthésie Générale ».|
+CAOF|Abréviation de « Cariées, Absentes, Obturées (par Face) ».|
+FDI|Abréviation de « Fédération Dentaire Internationale ».|
+CHX|Abréviation de « ChlorHeXidine ».|
+ART|Abréviation de « Atraumatic Restorative Treatment ».|
+RDV|Abréviation de « Rendez-Vous ».|
+BW|Abréviation de « Bite-Wing ».|
+CBCT|Abréviation de « Cone Beam Computed Tomography ».|
+UE|Abréviation de « Union Européenne ».|
+SN|Abréviation de « Système Nerveux ».|
+IMAO|Abréviation de « Inhibiteurs de la MonoAmine Oxydase ».|
+N2O|Abréviation de « protoxyde d'azote ».|
+PCB|Abréviation de « PolyChloroBiphényles ».|
+ZOE|Abréviation de « Oxyde de Zinc – Eugénol ».|
+R4|Abréviation de « ciment canalaire à l'eugénate (« R4 ») ».|
+RC|Abréviation de « Responsabilité Civile ».|
+ATM|Abréviation de « Articulation Temporo-Mandibulaire ».|
+Q1|Abréviation de « Quadrant 1 (maxillaire droit) ».|
+Q2|Abréviation de « Quadrant 2 (maxillaire gauche) ».|
+Q3|Abréviation de « Quadrant 3 (mandibule gauche) ».|
+Q4|Abréviation de « Quadrant 4 (mandibule droite) ».|

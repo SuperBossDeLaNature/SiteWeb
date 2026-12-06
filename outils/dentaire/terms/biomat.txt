@@ -1,0 +1,104 @@
+# Glossaire Biomatériaux : mot;synonyme|définition|Titre Wikipédia (vide = pas d'image)
+M&R;mordançage-rinçage;mordançage total|Adhésifs « mordançage et rinçage » : on mordance à l'acide phosphorique 37 %, on rince, puis on applique primer et bonding (en 3 flacons pour M&R3, 2 pour M&R2). Les plus performants, surtout sur l'émail, mais sensibles à l'humidité de la dentine.|Adhésif dentaire
+M&R3|Adhésif M&R en 3 étapes séparées (acide → primer → bonding) : la référence en performance et en recul clinique, aucun composant acide résiduel.|
+M&R2|Adhésif M&R en 2 étapes (acide puis primer + bonding dans le même flacon) : plus simple que le M&R3, mais plus hydrophile et plus sensible à la gestion de l'humidité.|
+SAM;auto-mordançants;auto-mordançant|Adhésifs auto-mordançants (self-etch) : un monomère acide déminéralise et infiltre en même temps, sans rinçage ; la boue dentinaire est intégrée. Plus simples et moins de sensibilités post-opératoires, mais mordançage de l'émail plus faible.|Adhésif dentaire
+SAM1|Adhésif auto-mordançant « tout-en-un » (1 flacon, depuis 2000) : le plus rapide, mais le plus hydrophile, sensible à l'hydrolyse et à la séparation de phase ; taux d'échec annuel le plus élevé (≈ 8 %).|
+SAM2|Adhésif auto-mordançant en 2 étapes : primer acide puis couche de résine hydrophobe. Bon compromis efficacité / simplicité, recommandé en dentine profonde.|
+couche hybride|Zone d'enchevêtrement entre les fibres de collagène dénudées de la dentine et la résine adhésive (Nakabayashi 1982). Elle assure la rétention micro-mécanique et répartit les contraintes de polymérisation.|
+smear layer;boue dentinaire|Couche de débris (hydroxyapatite, collagène, bactéries) de 1 à 7 µm laissée par la fraise sur la dentine. Les M&R l'éliminent, les SAM l'intègrent.|
+percolation;microleakage|Passage de fluides, bactéries et ions le long de l'interface dent-restauration quand le joint n'est pas étanche : cause de sensibilités, de colorations et de caries secondaires.|
+nanoleakage|Infiltration à l'échelle nanométrique dans une couche hybride incomplètement imprégnée de résine (zone déminéralisée non infiltrée), typique du surmordançage.|
+carie secondaire|Carie qui se développe à l'interface entre une restauration et la dent : première cause d'échec des composites.|Carie dentaire
+tubuli;tubulus|Canalicules de la dentine qui contiennent les prolongements des odontoblastes ; plus nombreux et plus larges près de la pulpe (≈ 45 000/mm²), d'où une dentine profonde plus humide.|Dentine
+hydroxyapatite;HAp|Phosphate de calcium cristallin Ca10(PO4)6(OH)2 : principal minéral de l'émail (≈ 95 %) et de la dentine (≈ 45 % en volume).|Hydroxyapatite
+émail|Tissu le plus minéralisé du corps (≈ 95 % d'hydroxyapatite), inerte et prismatique ; idéal pour le collage après mordançage.|Émail dentaire
+dentine|Tissu vivant sous l'émail, riche en collagène et en eau, traversé de tubuli : substrat de collage plus difficile que l'émail.|Dentine
+collagène|Protéine fibreuse de la matrice dentinaire (≈ 33 %) ; une fois dénudée par l'acide, elle doit être infiltrée de résine pour former la couche hybride.|Collagène
+MMP;métalloprotéinases|Métalloprotéinases matricielles : enzymes de la dentine qui dégradent lentement le collagène de la couche hybride ; la chlorhexidine les inhibe.|Métalloprotéinase matricielle
+chlorhexidine|Antiseptique (souvent à 2 % en dentisterie adhésive) qui inhibe les MMP et préserve ainsi la couche hybride dans le temps.|Chlorhexidine
+EDTA|Acide éthylène-diamine-tétra-acétique : chélateur du calcium ; dilué (0,37 % dans le Tubulicid) il élimine la boue dentinaire.|Acide éthylènediaminetétraacétique
+Tubulicid|Solution de nettoyage cavitaire contenant de l'EDTA (0,37 %), utilisée pour éliminer la boue dentinaire.|
+MDP;10-MDP|10-méthacryloyloxydécyl dihydrogénophosphate : monomère fonctionnel qui se lie chimiquement au calcium de l'hydroxyapatite et aux oxydes (zircone) ; gage de longévité du collage.|
+4-META|Monomère adhésif (Nakabayashi 1978) à base d'anhydride trimellitique, base de la colle Super-Bond ; adhère à la dent et très bien aux métaux.|
+HEMA|Hydroxyéthyl méthacrylate : monomère hydrophile des primers et bondings ; favorise la pénétration dans la dentine humide mais rend l'adhésif sensible à l'hydrolyse.|Méthacrylate d'hydroxyéthyle
+Bis-GMA|Monomère diméthacrylate visqueux et hydrophobe, base des composites et des bondings (résine de Bowen).|Bis-GMA
+TEGDMA|Triéthylène glycol diméthacrylate : monomère fluide hydrophobe qui dilue le Bis-GMA ; c'est aussi la résine d'infiltration Icon.|
+UDMA|Uréthane diméthacrylate : monomère hydrophobe des bondings et composites, alternative au Bis-GMA.|
+primer|Solution de monomères hydrophiles dans un solvant qui infiltre le collagène et les tubuli et prépare la surface au bonding.|
+bonding|Résine adhésive (surtout hydrophobe) appliquée en dernier ; chargée, elle forme un joint élastique qui compense la rétraction de prise.|
+silane;γ-MPTS|Agent de couplage (γ-méthacryloxypropyltriméthoxysilane) : il se lie à la silice des céramiques vitreuses par liaisons covalentes et copolymérise avec la colle.|Silane
+acide phosphorique|Acide utilisé à 37 % en gel pour mordancer l'émail (30 s) et la dentine (15 s) ; il nettoie la céramique mais ne la mordance pas.|Acide phosphorique
+HF;acide fluorhydrique|Acide qui dissout la phase vitreuse des vitrocéramiques (5 ou 9 %) et crée des micro-rétentions ; inefficace sur la zircone, sans phase vitreuse.|Acide fluorhydrique
+mordançage|Application d'un acide pour rendre une surface rugueuse et augmenter son énergie de surface, afin que la résine y pénètre et forme des brides.|
+surmordançage|Mordançage trop long ou rinçage insuffisant : la résine n'infiltre que la moitié superficielle de la zone déminéralisée, qui s'hydrolyse (nanoleakage, sensibilité).|
+séparation de phase|Démixtion des composants hydrophiles et hydrophobes d'un SAM1 (eau + monomères) qui laisse des gouttelettes d'eau dans la couche adhésive.|
+hydrolyse|Dégradation chimique des liaisons de la résine ou du collagène par l'eau : principal mécanisme de vieillissement des adhésifs riches en monomères hydrophiles.|Hydrolyse
+amine tertiaire|Co-amorceur des colles et composites chémopolymérisables ; un adhésif acide la neutralise, d'où une mauvaise prise (incompatibilité).|Amine
+sulfinate de sodium|Activateur ajouté pour rendre un adhésif acide compatible avec une colle chémopolymérisable.|
+silorane|Matrice de composite à anneaux oxirane, peu rétractable et hydrophobe ; elle nécessite un SAM2 dédié.|
+Buonocore|Michael Buonocore a décrit en 1955 le mordançage acide de l'émail, base de la dentisterie adhésive.|Michael Buonocore
+Fusayama|Takao Fusayama a proposé en 1979 le mordançage de la dentine (mordançage total).|
+Nakabayashi|Nobuo Nakabayashi a décrit la couche hybride (1982) et créé le 4-META (1978).|
+Degrange|Michel Degrange a proposé en 2004 la classification des adhésifs en M&R et SAM.|
+Peumans|Marleen Peumans (2005) a comparé les taux d'échec annuels cliniques des familles d'adhésifs.|
+coiffage|Recouvrement de la pulpe (direct) ou d'une fine couche de dentine (indirect) par un matériau protecteur ; le coiffage direct à l'adhésif n'est pas recommandé.|Coiffage pulpaire
+CFAO|Conception et fabrication assistées par ordinateur : acquisition (empreinte optique) → conception (CAO) → usinage (FAO), au cabinet (directe), au labo (indirecte) ou les deux (semi-directe).|Conception et fabrication assistées par ordinateur
+céramique;céramiques|Matériau inorganique non métallique consolidé par frittage ; la matrice vitreuse apporte translucidité et collage, les cristaux la résistance.|Céramique dentaire
+frittage|Consolidation thermique d'une poudre en dessous de sa température de fusion, par soudure des grains.|Frittage
+feldspathique;feldspathiques|Céramique vitreuse traditionnelle (Vita Mark II, Cerec Bloc) : très esthétique et collable, mais peu résistante (≈ 130 MPa) ; pas de bridge.|Feldspath
+vitrocéramique;vitrocéramiques|Céramique à matrice vitreuse renforcée de cristaux (leucite, disilicate de lithium, ZLS) obtenus par cristallisation contrôlée ; mordançable au HF.|Vitrocéramique
+leucite|Cristal (aluminosilicate de potassium) qui renforce l'IPS Empress ; ≈ 160 MPa en flexion, faible dureté donc peu d'usure de l'antagoniste.|Leucite
+disilicate de lithium;DSL|Vitrocéramique renforcée (IPS e.max) : ≈ 360 MPa en flexion, collable au HF 20 s ; choix de référence en postérieur (inlays, onlays, couronnes).|Disilicate de lithium
+e.max;IPS e.max CAD|Bloc de disilicate de lithium d'Ivoclar, usiné à l'état pré-cristallisé (bleu) puis cristallisé au four (850 °C, 15 min).|
+ZLS|Silicate de lithium renforcé de zircone (Vita Suprinity, Celtra Duo) : effet caméléon et bonne résistance, mais dur pour l'antagoniste et difficile à polir.|
+zircone;Y-TZP|Dioxyde de zirconium stabilisé à l'yttrium : céramique polycristalline sans phase vitreuse, très résistante (900–1 200 MPa) mais opaque et difficile à coller ; plus d'yttrium (5Y) = plus translucide, moins résistante.|Dioxyde de zirconium
+alumine|Oxyde d'aluminium (Al₂O₃) : céramique polycristalline très rigide (≈ 350 GPa) ; aussi utilisée en poudre de sablage (50 µm).|Alumine
+PICN;hybride;hybrides|Polymer-Infiltrated Ceramic Network : réseau céramique infiltré de résine (Vita Enamic, 14 % de résine) ; absorbe les chocs, se polit bien, permet des restaurations très fines.|
+Vita Enamic;Enamic|Bloc hybride PICN (céramique feldspathique infiltrée de 14 % de résine), module ≈ 30 GPa, proche de la dentine.|
+Cerasmart|Composite haute performance CFAO de GC, module ≈ 10 GPa ; usinable et souple, indiqué pour couronnes postérieures.|
+module de Young;module d'élasticité|Rapport contrainte / déformation (en GPa) : rigidité d'un matériau. Un module proche de la dent (émail ≈ 80, dentine ≈ 20 GPa) limite les contraintes à l'interface.|Module de Young
+ténacité|Résistance à la propagation d'une fissure (en MPa·m½) : élevée pour la zircone (≈ 8), faible pour la leucite (≈ 1).|Ténacité
+flexion|Résistance à la rupture en flexion (MPa) : critère principal de comparaison des céramiques (feldspathique ≈ 130, DSL ≈ 360, zircone ≈ 1 000).|Flexion (matériau)
+chipping|Éclat de la céramique cosmétique stratifiée (typique de la zircone stratifiée), moins fréquent sur un DSL monolithique.|
+translucidité|Capacité à laisser passer une partie de la lumière : décroît quand la proportion de cristaux augmente.|Translucidité
+fluorescence|Absorption des UV et réémission à une longueur d'onde plus grande (bleutée) ; dans la dent, due surtout au collagène de la dentine.|Fluorescence
+opalescence|Effet bleuté en lumière réfléchie et orangé en lumière transmise, maximal au bord libre de l'émail.|Opalescence
+métamérisme|Deux teintes identiques sous une lumière, différentes sous une autre ; les poudres fluorescentes le réduisent.|Métamérisme
+indice de réfraction|Rapport des vitesses de la lumière dans le vide et dans le matériau ; un écart avec la dent (zircone ≈ 2,2 vs émail ≈ 1,62) donne de l'opacité.|Indice de réfraction
+Yamamoto|Classification de la translucidité incisale en 3 types (A, B, C).|
+Vanini|Classification des mamelons du bord libre incisif en 5 types, utilisée en stratification.|
+CVI|Ciment verre ionomère : prise acide-base, adhésion par échange d'ions, libère du fluor ; sensible à l'humidité au début de sa prise.|Ciment verre ionomère
+CVI-MAR|Ciment verre ionomère modifié par adjonction de résine : plus résistant, moins soluble et moins sensible à l'humidité que le CVI classique.|
+phosphate de zinc|Ciment de scellement historique (Harvard) : prise acide-base, rétention par microclavetage, aucun traitement de surface, mais soluble et irritant pulpaire.|Ciment au phosphate de zinc
+polycarboxylate|Ciment polycarboxylate de zinc (Smith 1968) : premier ciment à adhésion chimique, bien toléré par la pulpe ; scellement provisoire de longue durée.|
+microclavetage|Rétention mécanique d'un ciment qui s'insinue dans les rugosités de la dent et de la prothèse, sans liaison chimique.|
+effet piston|Surpression hydraulique quand on enfonce une couronne pleine de ciment : peut empêcher l'enfoncement complet.|
+scellement|Assemblage par un ciment sans affinité chimique pour les supports : la rétention est mécanique.|
+collage|Assemblage par une colle qui a de l'affinité pour la dent ET la prothèse (liaison chimique + micro-mécanique).|
+colle duale|Colle qui polymérise à la lumière et chimiquement : obligatoire sous une céramique épaisse que la lumière traverse mal.|
+Panavia;Panavia V5|Colle composite à potentiel adhésif au MDP (Kuraray), avec Tooth Primer pour la dent et Ceramic Primer Plus pour céramique, zircone et métal.|
+Super-Bond|Colle de référence au 4-META/MMA-TBB, très adhérente aux métaux.|
+IDS|Immediate Dentin Sealing : scellement dentinaire immédiat à l'adhésif juste après la préparation, avant l'empreinte, pour protéger la dentine fraîche.|
+sablage|Projection de particules d'alumine (≈ 50 µm, 1 cm, 5 s, 2 bars) pour nettoyer et rendre rugueuse une surface avant collage.|Sablage
+étamage|Dépôt d'étain sur un alliage précieux pour permettre l'adhésion chimique de la colle.|Étamage
+fluorosilicate|Sels de fluorosilicate déposés après mordançage HF ; ils gênent le collage et s'éliminent par acide phosphorique + ultrasons.|
+tack-cure|Photopolymérisation très brève (3–5 s) des excès de colle pour les retirer en gel à la sonde.|
+onlay;inlay;overlay|Restaurations partielles collées : l'inlay reste dans la cavité, l'onlay recouvre une ou plusieurs cuspides, l'overlay toute la face occlusale.|Inlay
+facette;facettes|Fine pellicule de céramique (ou composite) collée sur la face vestibulaire d'une dent antérieure.|Facette dentaire
+CCM|Couronne céramo-métallique : armature métallique recouverte de céramique, scellable au ciment classique.|
+CCT|Couronne céramo-céramique (tout céramique).|
+# Sigles (générés depuis exp/)
+PMMA|Abréviation de « PolyMéthAcrylate de Méthyle ».|
+CAO|Abréviation de « Conception Assistée par Ordinateur ».|
+FAO|Abréviation de « Fabrication Assistée par Ordinateur ».|
+TZP|Abréviation de « Tetragonal Zirconia Polycrystal ».|
+HP|Abréviation de « Haute Performance ».|
+HT|Abréviation de « High Translucency (haute translucidité) ».|
+LT|Abréviation de « Low Translucency (basse translucidité) ».|
+MO|Abréviation de « Medium Opacity (opacité moyenne) ».|
+ADA|Abréviation de « American Dental Association ».|
+LED|Abréviation de « Light-Emitting Diode ».|
+UV|Abréviation de « UltraViolets ».|
+MPa|Abréviation de « MégaPascal ».|
+GPa|Abréviation de « GigaPascal ».|

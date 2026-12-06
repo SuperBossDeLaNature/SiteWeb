@@ -1,0 +1,195 @@
+321|Très sensible|Le moins cher|Le plus rapide
+322|Joint étanche confirmé|Surobturation|Fracture marginale
+323|Coloration marginale|Mobilité|Saignement gingival
+324|Digue, pas de salive|Obscurité totale, joint sous-gingival|Dent anesthésiée, séchage
+325|Augmentée|Inchangée|Rouge vif
+327|Une carie active|Une fracture|Une percolation à traiter
+329|> 10 µm|> 1 mm|> 5 µm
+331|Excès de fluor, bruxisme|Teinte inadaptée, polissage|Ancrage radiculaire, fêlure
+333|Composite|CVI|Céramique
+334|Mercure et argent|Cuivre et zinc|Mercure et étain
+336|Teinte de la couronne|Épaisseur de la céramique|Type de préparation
+340|Composite|Céramique|CVI
+344|Atteinte de l'émail externe|Atteinte pulpaire|Simple coloration marginale
+345|Repolir → réparer|Observer → extraire|Sceller → couronner
+346|Courbe ROC|Kaplan-Meier|Forest plot
+348|Cariée|Dévitalisée|Mobile
+349|Remplacement systématique|Couronne d'office|Extraction
+350|L'avancer|La doubler|La facturer
+351|Replace, Repair, Reseal, Refurbish, Review, Prevent|Prevent, Replace, Repair, Review, Reseal, Refurbish|Repair, Replace, Review, Refurbish, Prevent, Reseal
+352|Repolissage, flow, fluor|Sablage, silane, composite|Extraction, implant, couronne
+353|Ajout de flow|Remplacement complet|Mordançage + bond
+354|Repolissage au Soflex|Remplacement|Sablage + silane + composite
+355|Repolissage simple|Scellement du joint|Retrait complet
+356|Remplacement|Repolissage|Surveillance
+357|A, B, C, D|Grade I, II, III|Vert, orange, rouge
+359|Fraise boule, ponce|Disque diamanté, HF|Sablage, silane
+360|Mordançage|Réparation au composite|Scellement au flow
+361|HF, rinçage, adhésif|Ponce, fluor, vernis|Fraisage, CVI, composite
+362|100 %|≤ 30 %|≥ 95 %
+363|Époxyde|Oxirane|Acrylamide
+368|Technique abandonnée|Solution provisoire|Contre-indiquée
+369|2 faces|3 faces|0 face
+371|25,3 %|80,1 %|12,5 %
+372|L'alignement|La forme|La taille
+374|Absence de maladie|Bien-être physique seul|Capacité de travailler
+376|Faut-il un composite d'abord ?|Faut-il anesthésier ?|Faut-il fraiser ?
+378|Le teintier Vita|La gencive|Les dents du bas
+379|Reflet jaune|Opacification|Taches brunes
+380|Lampe UV|Teintier sous digue|Transillumination
+383|Dentine sensibilisée|pH trop basique|Émail plus dur
+384|Dentine exposée|pH acide|Gencive irritée
+386|Améliorer l'adhésion|Augmenter la fluorescence|Réduire la teinte
+387|Acide, primer, bonding|Etch, Bond, Flow|Prep, Dry, Seal
+388|Contenir du HCl|Protéger de l'humidité|Indiquer la teinte
+389|3 à 6 mois|3 à 5 ans|Illimitée
+392|L'infiltrant|L'éthanol|Les embouts
+394|Déminéralisation de la dentine|Pigment exogène|Fluor en excès
+395|1,33|1,51|1,0
+396|1,33|1,62|1,36
+398|1,51|1,33|1,62
+399|1,36|1,62|1,33
+401|Elle contient des pigments|Elle dissout les taches|Elle reminéralise l'émail
+402|Caries dentinaires, fêlures, dyschromies tétracyclines|Taches brunes, tartre, nécrose|Amalgame, abrasion, érosion
+404|Rouleaux de coton|Aucune|Écarteur seul
+405|Acide phosphorique|Alcool|Chlorhexidine
+406|H₃PO₄ 37 % en gel|HF 5 % liquide|EDTA 17 % en gel
+408|Dissoudre la dentine|Sécher l'émail|Polir la surface
+410|30 s|5 min|10 s
+411|5 s|2 min|10 min
+412|Anesthésie, gants|Aucune particulière|Masque FFP2, blouse
+413|Pulpite|Teinte plus foncée|Hypersensibilité gingivale
+414|Acétone 50 %|Eau distillée|Éthanol 70 %
+415|Désinfecter et polir|Mordancer et rincer|Colorer et contrôler
+418|Tache encore crayeuse|Après 1 seul etch quoi qu'il arrive|Après 5 etch obligatoires
+419|Brillant|Translucide|Jaunâtre
+420|Bis-GMA chargé|Composite fluide|CVI modifié
+421|1 min|10 min|30 s
+424|3 min|10 s|5 min
+425|Sablage|Mordançage|Pierre verte
+426|H₂O₂ 35 %|EDTA|Acide citrique
+427|Etch 10 fois|Abandon|Couronne
+428|Facette céramique|Nouveau etch|Bonding seul
+434|Arrêt de la maladie|Restauration définitive|Reminéralisation
+437|Causale|Préventive|Minimalement invasive
+440|Coût matériel élevé|Pas d'efficacité|Résultats lents à voir
+442|Non efficace|Non remboursé|Non suivi
+443|Oui, toujours|Oui si en émail|Extraire
+445|Manque de matériel|Formation insuffisante|Demande des patients
+446|Âge, sexe, poids, taille, ethnie, revenu|Couleur, forme, taille, nombre, axe, position|Tabac, alcool, sport, sommeil, stress, café
+448|Indice de plaque, CAOD|Transillumination, radio|Test au froid, test électrique
+450|Adolescents sportifs, végétariens, jeunes adultes|Porteurs d'implants, femmes enceintes, fumeurs|Patients orthodontiques, bruxomanes, diabétiques équilibrés
+451|Fraisage, composite, couronne, endo, extraction|Amalgame, CVI, ART, Hall, SDF|Blanchiment, facettes, implants, bridge, ortho
+452|Maslow|Kübler-Ross|Bandura
+453|ALARA|SMART|ABCDE
+455|Gras saturé|Sel|Acidité
+456|10 fois plus|Autant|1/2
+457|Érosion|Fluorose|Carie précoce de l'enfant
+459|Le fluor|Le brossage|Le vernis
+460|Restauration au composite|Extraction|Surfaçage radiculaire
+461|Supérieure|Identique|Nulle
+463|Sodium Diamine Fluoride|Silver Dental Fluor|Stannous Difluoride
+464|5 %|1,23 %|12 %
+465|Goût métallique|Toxicité systémique|Coût élevé
+466|Seringue intraligamentaire|Gouttière|Fraise
+467|Dentine infectée profonde|Pulpe exposée|Dent anesthésiée
+468|Familles aisées|Enfants sportifs|Familles végétariennes
+469|À 3 ans|À l'entrée à l'école|À 6 ans
+470|Non-Root Canal Treatment|New Resin Cavity Technique|Natural Remineralisation Care Therapy
+471|On la comble au CVI|On la scelle|On la cure à la fraise
+473|Tous les 6 mois|Tous les 3 mois|Tous les 5 ans
+476|La taille de la fraise|Le temps disponible|La radio
+479|Tunnel, slot, box-only|Couronne, onlay, inlay|Infiltration, SDF, CHX
+480|Scellement, PRR, onlay|Couronne, bridge, inlay|Amalgame, CVI, SDF
+481|Carie dentinaire|Risque carieux nul|Sillon cavité
+482|Prouvé efficace|Supérieur au CVI|Indispensable
+484|Fluorure de sodium|Chlorhexidine|Alcool éthylique
+485|10 %|5 %|50 %
+486|5 s|2 min|Immédiatement
+489|Exposée à plus de fluor|Reminéralisée par la résine|Stérilisée par l'acide
+490|Risque élevé partout|Risque nul|Adultes sans carie
+491|Fraisage dentinaire profond|Mordançage seul|Ponce seule
+492|Fluor + vernis|Couronne + scellement|Infiltration + flow
+493|Après l'obturation|Jamais|Deux semaines après
+495|Carie dentinaire cavitée|Lésion occlusale|Carie radiculaire
+498|Box-only|Slot|PRR
+500|Nécrose pulpaire|Sensibilité|Carie interne
+501|Amalgame ou composite condensable|Résine d'infiltration|Ciment provisoire
+502|Turbines à grande vitesse|Fraises carbure de grande taille|Sablage
+503|Plus esthétique|Plus rapide|Moins chère
+504|Coût plus élevé|Plus de sensibilités|Moins esthétique
+505|Reminéralisée|Sclérotique|Hypersensible
+507|Oui|Oui, sauf en proximal|Seulement si visible
+508|CPITN|IP|ICDAS
+510|≈ 1 %|≈ 30 %|≈ 50 %
+512|Fluorapatite|Collagène|Brushite
+513|Quand elle est douloureuse|Dès la 1re dissolution|À la cavitation dentinaire
+515|Reminéralisation > déminéralisation|Équilibre parfait|Absence de biofilm
+517|Lésion active|Carie secondaire|Fluorose
+519|Une prévention|Une guérison|Une reminéralisation
+520|Âge, sexe, hygiène, fluor|Couleur, dureté, forme, taille|Douleur, saignement, mobilité, gonflement
+522|Activité, risque, pronostic|Douleur, vitalité, mobilité|Cause, durée, traitement
+523|Position de la lésion|Taille de la lésion|Présence de la lésion
+524|VN / (VN + FP)|VP / (VP + FP)|VN / (VN + FN)
+525|VP / (VP + FN)|VN / (VN + FN)|VP / (VP + FP)
+527|Rate Of Caries|Reliability Of Classification|Radiographic Optical Contrast
+528|Sa pente initiale|Sa longueur|Son point d'inflexion
+529|1|0|0,25
+531|Valeurs de précision positive/nulle|Variance des prédicteurs|Validité prédite par vision
+532|Réalisé par le même observateur|Plus rapide que la méthode|Moins cher que la méthode
+535|Plus de fluor, moins d'eau, dureté|Plus de minéraux, moins de porosité|Couleur, taille, position
+536|Électrique, OCT, ultrasons|Diagnodent, QLF, Canary|ECM, radiométrie, Raman
+538|Just Normal Density|Joint Numeric Display|Judgment of Nominal Detail
+540|Âge du patient, sexe|Type de fauteuil|Marque du capteur
+541|Radiographie|Fluorescence laser|Transillumination
+544|Accumulation de plaque|Fluor en excès|Pigment bactérien
+545|Linguales des incisives inf.|Occlusales des 1res molaires|Vestibulaires des canines
+548|International Classification of Dental Anomalies System|Index of Caries Diagnosis and Assessment Standard|Integrated Caries Detection and Activity Score
+550|1ers changements après séchage|Visible sur dent mouillée|Perte d'émail
+551|Rien après séchage|Visible sur dent mouillée|Ombre dentinaire
+552|Visible seulement après séchage|Perte structurelle de l'émail|Cavité dentinaire
+553|Ombre dentinaire|Visible sur dent mouillée|Cavité importante
+554|Perte d'émail|Cavité dentinaire|Visible après séchage
+555|Ombre dentinaire|Cavité importante|Perte d'émail
+556|Cavité avec dentine exposée|Ombre dentinaire|Perte structurelle de l'émail
+557|Entre 1 et 2|Entre 5 et 6|Entre 2 et 3
+559|Fluorescence Optical Tissue Imaging|Fiber Optic Tooth Indicator|Fluoride Oral Treatment Index
+560|Lumière UV par l'occlusal|Laser rouge par la pulpe|Rayons X par la gencive
+561|Restauration|Tartre|Plaque
+564|Fluorescence laser|Transillumination|Méthode électrique
+565|Surexposition|Superposition du sinus|Flou cinétique
+567|Panoramique|Rétro-alvéolaire|Occlusal
+569|50 %|89 %|33 %
+570|ASAP|SMART|ADEPT
+571|ISO 9001|DICOM part 3|HL7
+572|Rate Of Image|Radiographic Optical Index|Resolution Of Interface
+574|Plus sensibles|Moins chères|Sans irradiation
+575|Laser bleu|Ultraviolet|Infrarouge lointain
+576|Hydroxyapatite|Collagène|Hémoglobine
+578|Émail sain, salive, fluor|Dentine sclérotique, eau, air|Plaque fraîche, sucre, émail
+580|Eau, salive|Fluor, CHX|Air, alcool
+581|Sous-traitement|Coloration de la dent|Irradiation
+582|Bleu / jaune|Rouge / vert|Blanc / noir
+583|Zone brillante|Zone verte|Zone bleue
+584|Mesurer la minéralisation|Vitalité pulpaire|Épaisseur d'émail
+586|Superposition radio|Intelligence artificielle|Cartographie thermique
+587|Lésion = moins d'eau → conduit moins|Mesure de la température|Lésion = plus de minéraux
+588|Coût|Douleur|Rayonnement
+589|0,95-0,99|0,10-0,20|0,90-1,00
+590|Rayons X mous|Ultrasons|Laser rouge
+591|Infrarouge à transformée de Fourier|Ultraviolet|Spectroscopie de masse
+592|Diagnocam|Soprolife|Midwest Caries ID
+596|Sensibilité basse|Mauvaise vue|Absence de radio
+599|Une gingivite|Une carie primaire voisine|Une pulpe nécrosée
+601|Douleur, profondeur, taille, âge|Couleur, forme, odeur, chaleur|Sensibilité, mobilité, saignement, gonflement
+605|ICDAS|CAMBRA|Cariostat
+606|Âge, sexe, taille, poids|Tabac, alcool, sport, stress|Couleur, forme, axe, taille
+607|Café sans sucre|Eau gazeuse|Lait
+608|Test salivaire|Culture bactérienne|Prise de sang
+609|Débit salivaire|Indice de plaque|Âge
+610|Composite, amalgame, couronne|Extraction, endo, pulpotomie|Antibiotiques, bains de bouche, soda
+611|Scellement|Infiltration|Chlorhexidine
+L3: 322,324,329,331,334,346,357,359,362,363,368,369,371,374,383,384,389,392,396,398,399,404,411,412,424,426,440,445,452,455,456,464,466,468,470,482,484,486,491,502,510,511,512,527,531,535,538,545,559,560,565,569,571,572,575,580,586,588,589,590,591,592,607
+85|Smile line / lip line|Black triangle|Buccal corridor
+276|Sans risque prouvé|Mutagène seulement|Allergisant seulement
+307|Carie cachée|Lésion arrêtée|Carie active

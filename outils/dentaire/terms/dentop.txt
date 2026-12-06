@@ -1,0 +1,119 @@
+# Glossaire Dentisterie opératoire
+CAOD;DMFT|Indice carieux : nombre de dents Cariées, Absentes (pour carie) ou Obturées ; il ne peut qu'augmenter, car une dent restaurée reste comptée.|Indice CAO
+ICDAS|International Caries Detection and Assessment System : classe la lésion de 0 (saine après séchage 5 s) à 6 (cavité étendue) ; la limite invasif / non invasif passe entre 3 et 4.|
+spécificité|Proportion de sujets sains reconnus comme sains : VN / (VN + FP). Un test spécifique évite le surtraitement.|Spécificité (statistiques)
+ROC;courbe ROC|Courbe sensibilité vs (1 − spécificité) pour tous les seuils d'un test ; on la résume par l'aire sous la courbe (Az), 0,5 = hasard.|Courbe ROC
+Az;AUC|Aire sous la courbe ROC : 0,5 = test aléatoire, 1 = test parfait.|
+gold standard|Méthode de référence pour juger un test ; elle doit être indépendante du test évalué (souvent l'histologie sur dents extraites).|Gold standard (médecine)
+JND|Just Noticeable Difference : plus petite différence de gris perceptible ; elle augmente avec l'âge de l'observateur.|
+bite-wing|Cliché intrabuccal « mordu » qui montre les faces proximales des molaires et prémolaires des deux arcades : référence pour les caries proximales.|Radiographie interproximale
+ALARA|As Low As Reasonably Achievable : principe de radioprotection, la dose la plus faible possible pour l'information utile.|ALARA
+DICOM|Standard d'imagerie médicale ; sa partie 14 fixe la calibration des écrans de lecture.|Digital imaging and communications in medicine
+ROI|Region of Interest : zone sur laquelle on règle le contraste pour lire une radiographie.|
+carie cachée;caries cachées|Lésion dentinaire sous un émail occlusal d'apparence saine (« hidden caries »), favorisée par les dentifrices fluorés ; la radio la révèle.|
+Diagnodent|Appareil à laser rouge (655 nm) qui mesure la fluorescence des porphyrines bactériennes ; faux positifs avec tartre, sang, colorations.|
+porphyrines|Pigments produits par les bactéries cariogènes, qui fluorescent en rouge sous excitation lumineuse.|Porphyrine
+QLF|Quantitative Light-induced Fluorescence : sous lumière bleue, l'émail déminéralisé apparaît sombre et les bactéries fluorescent en rouge.|
+VistaProof|Caméra de fluorescence qui code le sain en vert et l'infecté en rouge.|
+FOTI|Fiber-Optic Transillumination : transillumination par fibre optique ; la lésion apparaît comme une ombre.|Transillumination
+OCT|Tomographie par cohérence optique : imagerie en coupe à la lumière proche infrarouge, encore expérimentale pour la carie.|Tomographie par cohérence optique
+ECM;CarieScan|Méthodes électriques : la lésion contient plus d'eau et conduit mieux le courant ; gênées par l'humidité, inutilisables en proximal.|
+Canary|Appareil de radiométrie photothermique et luminescence modulée pour détecter la carie.|
+Nyvad|Critères cliniques d'activité d'une lésion : lustre, couleur, rugosité, biofilm, douleur.|
+Cariogramme|Logiciel de Bratthall qui estime le risque carieux à partir des facteurs (alimentation, plaque, fluor, salive…).|
+SDF|Fluorure diamine d'argent à 38 % (Silver Diamine Fluoride) : arrête la carie et reminéralise, appliqué au microbrush, mais colore la lésion en noir ; l'iodure de potassium atténue la coloration.|Fluorure diamine d'argent
+NRCT|Non-Restorative Cavity Treatment : on arrondit les parois de la cavité pour qu'elle devienne auto-nettoyante, avec hygiène, fluor et contrôles.|
+PRR|Preventive Resin Restoration : petite cavité exploratrice dans un sillon, obturée puis scellée.|
+scellement;scellements|Résine fluide collée dans les puits et sillons pour empêcher la rétention de plaque ; −11 à −51 % de caries à 24 mois (Cochrane).|Scellement des sillons
+infiltration|Imprégnation d'une lésion amélaire non cavitée par une résine très fluide (Icon) qui bloque sa progression et masque la tache.|
+tunnel|Préparation qui accède à une carie proximale par la face occlusale en conservant la crête marginale.|
+box-only;slot|Cavité proximale minimale limitée à la boîte, sans extension occlusale.|
+laurylsulfate de sodium|Tensioactif ajouté à l'acide phosphorique pour qu'il pénètre plus profondément dans les sillons.|Laurylsulfate de sodium
+KISS|« Keep It Simple and Short » : conseils de prévention simples et courts.|
+Prochaska|Modèle transthéorique du changement (Prochaska et DiClemente) : stades par lesquels passe un patient qui modifie un comportement.|Modèle transthéorique
+Icon|Système d'infiltration (DMG) en 3 seringues : Icon-Etch (HCl 15 %), Icon-Dry (éthanol), Icon-Infiltrant (TEGDMA).|
+HCl|Acide chlorhydrique : à 15 % en gel (Icon-Etch), il retire ≈ 40 µm d'émail hyperminéralisé de surface.|Acide chlorhydrique
+TEGDMA|Triéthylène glycol diméthacrylate non chargé (indice 1,51) : résine d'infiltration Icon, proche de l'émail sain (1,62).|
+indice de réfraction;indices de réfraction|Mesure de la déviation de la lumière ; si l'air (1) des pores est remplacé par une résine d'indice proche de l'émail, la tache blanche disparaît.|Indice de réfraction
+white spots;tache blanche|Lésion blanche crayeuse de l'émail due à l'air piégé dans un émail poreux (déminéralisation, fluorose, MIH).|
+fluorose|Hypominéralisation de l'émail due à un excès de fluor pendant sa formation (taches blanches à brunes).|Fluorose dentaire
+MIH|Hypominéralisation molaires-incisives : défaut qualitatif de l'émail des 1res molaires et incisives définitives.|Hypominéralisation molaire-incisive
+Haywood|Repère de Haywood : si les dents sont moins lumineuses que le blanc des yeux, un éclaircissement préalable est utile.|
+Soflex|Disques abrasifs de finition et de polissage (3M).|
+carie secondaire|Carie associée à une restauration, qui se forme à l'interface : surdiagnostiquée (spécificité basse des praticiens).|Carie dentaire
+fantômes|Faux aspects de carie autour d'une restauration : reflets d'amalgame, couche d'adhésif radio-claire, artefacts logiciels.|
+USPHS|Critères Ryge / USPHS d'évaluation clinique des restaurations (Alpha = idéal, Bravo = acceptable, Charlie = à refaire).|
+Refurbish|Repolissage ou resurfaçage d'une restauration (Soflex) au lieu de la remplacer.|
+Reseal|Rescellement du joint : mordançage, adhésif et flow sur un défaut marginal.|
+Repair|Réparation : sablage, mordançage, silane, primer puis ajout de composite sur l'ancienne restauration.|
+Moncada|Auteur chilien des études de suivi des restaurations défectueuses réparées vs remplacées.|
+amalgame|Alliage d'argent, d'étain, de cuivre et de mercure, peu propice au biofilm ; interdit dans l'UE depuis le 1er janvier 2025.|Amalgame dentaire
+composite|Résine chargée collée : esthétique mais non antibactérienne, associée à plus de caries secondaires que l'amalgame.|Composite dentaire
+denture temporaire;dents temporaires|Les 20 dents de lait (lactéales), à garder jusqu'à leur chute physiologique.|Dent de lait
+rhizalyse|Résorption physiologique des racines des dents temporaires par la dent définitive sous-jacente.|
+furcation|Zone entre les racines d'une molaire ; chez les temporaires, les canaux pulpo-parodontaux du plancher y propagent l'infection.|
+pulpotomie|Amputation de la pulpe camérale en gardant la pulpe radiculaire vivante (inflammation réversible, > 1/2 distance émail-pulpe).|Pulpotomie
+pulpectomie|Retrait de toute la pulpe puis obturation des canaux par une pâte résorbable (jamais de gutta en denture temporaire).|Pulpectomie
+coiffage indirect|Ciment protecteur posé sur une fine couche de dentine laissée au-dessus de la pulpe (94 % de succès à 24 mois).|Coiffage pulpaire
+coiffage direct|Matériau posé directement sur une pulpe exposée ; rarement indiqué en denture temporaire.|Coiffage pulpaire
+Hall|Technique de Hall (2006) : couronne préformée scellée sur la molaire temporaire sans curetage ni anesthésie.|
+formocrésol|Médicament de pulpotomie (formule de Buckley) abandonné : le formaldéhyde est cancérogène (CIRC 2004).|Formocrésol
+Ca(OH)2;hydroxyde de calcium|Hydroxyde de calcium : pH 12, stimule un pont dentinaire, mais cause des résorptions internes en pulpotomie temporaire.|Hydroxyde de calcium
+sulfate ferrique|Hémostatique (15,5 %, 15 s) utilisé en pulpotomie ; si le saignement persiste, on passe à la pulpectomie.|
+MTA|Mineral Trioxide Aggregate (Torabinejad 1993) : ciment silicate de calcium bioactif ; dyschromie, coûteux.|Mineral trioxide aggregate
+Biodentine|Silicate tricalcique bioactif : prise plus rapide et plus résistante que le MTA, sans dyschromie.|
+ZOE|Oxyde de zinc-eugénol : pâte d'obturation canalaire résorbable des dents temporaires.|Oxyde de zinc eugénol
+Vitapex|Pâte d'hydroxyde de calcium + iodoforme pour les canaux des dents temporaires.|
+IRM|Intermediate Restorative Material : ZOE renforcé de résine, obturation provisoire.|
+Endo Z|Fraise à bout non travaillant pour ouvrir la chambre sans toucher le plancher.|
+parulie|Petit bouton gingival fistulisé qui draine un abcès dentaire.|
+MEOPA|Mélange équimolaire 50 % N₂O / 50 % O₂ pour la sédation consciente, réversible en quelques minutes ; patients ASA I-II.|Mélange équimolaire oxygène protoxyde d'azote
+N2O;protoxyde d'azote|Gaz anesthésique faible (CAM 104 %), peu soluble, éliminé par les poumons sans transformation ; inactive la vitamine B12.|Protoxyde d'azote
+CAM|Concentration alvéolaire minimale qui empêche le mouvement chez 50 % des patients ; plus elle est haute, plus le gaz est faible.|Concentration alvéolaire minimale
+ASA|Classification de l'American Society of Anesthesiologists (I sain → VI mort cérébrale) ; le MEOPA au cabinet est réservé à ASA I-II.|Score ASA
+Guedel|Stades de l'anesthésie (I analgésie, II excitation, III chirurgicale, IV paralysie respiratoire).|
+effet Fink;hypoxie de diffusion|Chute d'O₂ alvéolaire à l'arrêt du N₂O, qui ressort massivement des tissus ; prévenue par 5 min d'O₂ en fin de séance.|
+Kalinox|Marque de MEOPA en bouteille unique autorisée en Belgique.|
+SEGA|Système d'évacuation des gaz anesthésiques (≈ 45 L/min).|
+midazolam|Benzodiazépine sédative, anxiolytique et amnésiante, sans analgésie ; ne s'associe pas au MEOPA au cabinet.|Midazolam
+hydroxyzine|Antihistaminique anxiolytique, seule prémédication tolérée avec le MEOPA.|Hydroxyzine
+DSM-5|Manuel diagnostique de l'Association américaine de psychiatrie (5e édition) ; la phobie dentaire y figure parmi les phobies sang-injection-blessure.|DSM-5
+CSS|Conseil supérieur de la santé (Belgique) : recommandations 2016 sur le MEOPA (≤ 50 %, 50 ppm sur 8 h, formation).|Conseil supérieur de la santé
+ILS;EPILS|Formations de réanimation (Immediate Life Support, European Paediatric Immediate Life Support) exigées pour pratiquer le MEOPA.|
+corridor buccal|Espace sombre entre les dents latérales et les commissures au sourire ; son absence donne un sourire agressif.|
+golden proportion;proportion d'or|Proportion φ ≈ 1,618 entre les largeurs visibles IC / IL / C (1,6 / 1 / 0,6) en vue de face.|Nombre d'or
+RED proportion|Proportion largeur/longueur de l'incisive centrale (≈ 75–80 %).|
+zénith gingival|Point le plus apical du feston gingival, légèrement distalisé sur les incisives centrales.|
+gummy smile;sourire gingival|Sourire découvrant beaucoup de gencive au-dessus des incisives supérieures.|Sourire gingival
+éruption passive altérée|Gencive restée trop coronaire après l'éruption : dents courtes ; gingivoplastie ou allongement coronaire.|
+gingivoplastie|Remodelage chirurgical de la gencive pour dégager la couronne (si le sulcus est profond).|
+mock-up|Maquette du projet (issue du wax-up) posée en bouche en résine provisoire pour visualiser le résultat.|
+wax-up|Modélisation en cire du résultat esthétique sur le modèle en plâtre.|
+ligne ophryaque|Ligne horizontale qui passe par les sourcils.|
+ligne bicommissurale|Ligne qui relie les deux commissures labiales.|
+ligne bipupillaire|Ligne qui relie les deux pupilles ; elle doit être parallèle au plan incisif.|
+Polyclète|Sculpteur grec : visage inscrit dans un carré parfait (canon).|Polyclète
+Vitruve|Architecte romain : visage en trois tiers égaux.|Vitruve
+Magne|Pascal Magne : référence en dentisterie esthétique adhésive (symétrie, harmonie).|
+Tjan|Auteur décrivant la ligne du sourire : bord incisif parallèle à la lèvre inférieure.|
+métamérisme|Deux teintes identiques sous une lumière, différentes sous une autre : on prend la teinte sous plusieurs éclairages.|Métamérisme
+stratification|Montage du composite en couches (émail – dentine – émail) pour imiter la dent naturelle.|
+# Sigles (générés depuis exp/)
+VP|Abréviation de « Vrais Positifs ».|
+FN|Abréviation de « Faux Négatifs ».|
+VN|Abréviation de « Vrais Négatifs ».|
+FP|Abréviation de « Faux Positifs ».|
+CHX|Abréviation de « ChlorHeXidine ».|
+CVI|Abréviation de « Ciment Verre Ionomère ».|
+KI|Abréviation de « iodure de potassium (K = potassium, I = iode) ».|
+HTIC|Abréviation de « HyperTension IntraCrânienne ».|
+GABA-A|Abréviation de « récepteur A de l'acide Gamma-AminoButyrique ».|
+NMDA|Abréviation de « N-Méthyl-D-Aspartate ».|
+CIRC|Abréviation de « Centre International de Recherche sur le Cancer ».|
+NaOCl|Abréviation de « hypochlorite de sodium ».|
+RED|Abréviation de « Recurring Esthetic Dental proportion ».|
+IC|Abréviation de « Incisive Centrale ».|
+IL|Abréviation de « Incisive Latérale ».|
+DV|Abréviation de « Dimension Verticale ».|
+AG|Abréviation de « Anesthésie Générale ».|
+IA|Abréviation de « Intelligence Artificielle ».|

@@ -1,0 +1,103 @@
+# Glossaire Gnathologie
+ATM|Articulation temporo-mandibulaire : articulation synoviale bicondylienne entre le condyle mandibulaire et l'os temporal, avec un disque interposé.|Articulation temporo-mandibulaire
+condyle|Processus articulaire de la mandibule (18–23 mm × 8–10 mm), dont le pôle médial est plus proéminent.|Condyle mandibulaire
+tubercule articulaire|Saillie convexe de l'os temporal en avant de la fosse mandibulaire ; os dense qui porte la charge et fixe la pente condylienne.|
+fosse mandibulaire|Dépression de l'os temporal qui reçoit le condyle ; son toit est mince et ne supporte pas de charge.|
+disque;disque articulaire|Lame fibro-cartilagineuse biconcave, non vascularisée et non innervée, entre condyle et temporal ; le condyle s'articule sur sa zone intermédiaire.|Disque articulaire
+zone bilaminaire;tissus rétrodiscaux|Tissu situé derrière le disque, très vascularisé et innervé, avec un faisceau supérieur élastique et un faisceau inférieur collagène.|
+luxation discale|Déplacement du disque (surtout antéro-médial) : réductible (clic à l'ouverture) ou irréductible (ouverture limitée à 20–30 mm).|
+PLS|Faisceau supérieur du ptérygoïdien latéral : stabilise le complexe condyle-disque en charge (power stroke, serrage) ; inactif à l'ouverture.|Muscle ptérygoïdien latéral
+PLI|Faisceau inférieur du ptérygoïdien latéral : inséré sur le col du condyle ; protrusion (bilatéral), latéralité controlatérale (unilatéral), ouverture.|Muscle ptérygoïdien latéral
+ptérygoïdien médian|Muscle ptérygoïdien médian : élévateur, de la fosse ptérygoïde à la face interne de l'angle ; forme avec le masséter une sangle.|Muscle ptérygoïdien médial
+masséter|Muscle élévateur puissant (de l'arcade zygomatique à la face latérale du ramus), qui participe aussi à la protrusion ; nerf massétérique (V3).|Muscle masséter
+muscle temporal|Muscle élévateur en éventail inséré sur le coronoïde ; sa partie antérieure est la plus puissante, ses fibres postérieures rétrudent la mandibule.|Muscle temporal
+digastrique|Muscle abaisseur de la mandibule : ventre postérieur innervé par le VII, ventre antérieur par le nerf mylohyoïdien.|Muscle digastrique
+ligament temporo-mandibulaire;ligament TM|Ligament latéral de l'ATM : sa portion oblique externe limite l'ouverture en rotation, sa portion horizontale interne limite le recul du condyle.|
+ligament capsulaire|Ligament qui entoure l'ATM, retient le liquide synovial et assure la proprioception (V3).|
+stylo-mandibulaire|Ligament accessoire du processus styloïde à l'angle mandibulaire ; limite la protrusion.|
+sphéno-mandibulaire|Ligament accessoire sans effet limitant significatif sur les mouvements.|
+lubrification|Dans l'ATM : lubrification limite (en mouvement) et par suintement (articulation comprimée immobile) ; son épuisement crée une adhérence.|
+auriculo-temporal|Nerf principal de l'ATM (branche du V3).|Nerf auriculo-temporal
+PIM|Position d'intercuspidie maximale : position où les dents s'engrènent au maximum, quelle que soit la position des condyles.|
+RC;relation centrée|Position des condyles la plus antérieure et supérieure, contre le versant postérieur du tubercule, disques bien interposés : position de stabilité musculo-squelettique.|Relation centrée
+DVO|Dimension verticale d'occlusion : hauteur de l'étage inférieur dents serrées ; en prothèse complète, DVO = DVR − 2 mm.|
+DVR|Dimension verticale de repos : hauteur de l'étage inférieur en posture de repos.|
+espace libre;espace libre d'inocclusion|Espace d'environ 2 mm entre les arcades en position de repos clinique.|
+courbe de Spee|Courbe antéro-postérieure des cuspides vestibulaires inférieures, de la pointe canine aux molaires ; concave à la mandibule.|Courbe de Spee
+courbe de Wilson|Courbe transversale (vue frontale) : les cuspides linguales inférieures sont plus basses que les vestibulaires.|
+sphère de Monson|Sphère de 10 cm de rayon sur laquelle s'inscriraient les surfaces occlusales.|
+zone neutre|Couloir d'équilibre entre la pression de la langue et celle des lèvres et des joues, où se placent les dents ; enregistrée par piézographie.|
+piézographie|Enregistrement de la zone neutre par un matériau modelé par les muscles pendant la phonation.|
+cuspides supports;cuspides d'appui|Cuspides vestibulaires inférieures et palatines supérieures : larges et arrondies, elles calent l'occlusion et maintiennent la DVO.|
+cuspides guides|Cuspides linguales inférieures et vestibulaires supérieures : effilées, elles guident, protègent les tissus et maintiennent le bol sur la table occlusale.|
+articulé croisé|Inversion de l'engrènement transversal : les cuspides linguales inférieures dans les fosses supérieures.|Articulé croisé
+classe d'Angle;classes d'Angle|Classification sagittale des rapports des 1res molaires (I normale, II mandibule en retrait, III mandibule en avant).|Classification d'Angle
+overjet|Recouvrement horizontal des incisives (surplomb).|
+overbite|Recouvrement vertical des incisives ; négatif = béance.|
+béance|Absence de contact vertical entre dents antagonistes (overbite négatif), très récidivante (langue, tétine).|Béance (dentisterie)
+protrusion|Avancée de la mandibule, guidée par les incisives ; mouvement « du dentiste », différent de l'incision naturelle.|
+latérotrusion;latéralité|Déplacement latéral de la mandibule ; côté travaillant (vers lequel elle va) et côté non travaillant.|
+médiotrusion;médiotrusif;médiotrusifs|Mouvement du côté non travaillant (balançant) ; un contact médiotrusif est une interférence destructrice.|
+rétrusion|Recul de la mandibule (1–2 mm), limité par les ligaments.|
+guidance canine|Désocclusion de toutes les dents postérieures par la seule canine en latéralité ; idéale (racine longue, bon ratio C/R).|
+fonction de groupe|Guidage en latéralité par la canine et les prémolaires (± cuspide MV de la 6) ; la plus fréquente, de plus en plus avec l'âge.|
+occlusion balancée|Contacts simultanés côtés travaillant et non travaillant : recherchée en prothèse complète, à éviter en denture naturelle saine.|
+protection mutuelle|Les dents postérieures arrêtent la fermeture, les antérieures guident et désoccluent les postérieures.|
+cycles de Murphy|Cycles masticatoires de la phase de fractionnement, en forme de poire vue de face.|
+power stroke|Phase d'écrasement de fin de fermeture du cycle masticatoire (à 3–4 mm d'espace interdentaire).|
+Posselt|Schéma de l'enveloppe limite des mouvements dans le plan sagittal (Posselt 1952-1953).|
+axe charnière|Axe transversal passant par les condyles autour duquel la mandibule tourne en rotation pure (en RC, 20–25 mm d'ouverture).|
+arc gothique|Tracé en pointe de flèche de l'enveloppe limite horizontale, obtenu avec un stylet fixé sur les dents mandibulaires.|
+mouvement de Bennett;Bennett|Translation latérale de la mandibule en latérotrusion ; le condyle orbitant va en bas, en avant et en dedans.|
+condyle orbitant|Condyle du côté non travaillant, qui avance et descend en latéralité.|
+condyle pivotant|Condyle du côté travaillant, qui tourne presque sur place en latéralité.|
+pente condylienne|Angle du trajet du condyle avec le plan de référence : déterminant postérieur fixe de la morphologie occlusale.|
+guidance antérieure|Guidage par les dents antérieures (overjet, overbite) : déterminant antérieur, modifiable par nos restaurations.|
+side shift;immediate side shift|Translation latérale immédiate du condyle pivotant en début de latéralité ; elle impose des cuspides courtes.|
+prématurité|Contact dentaire sur le chemin de fermeture (en RC) avant la PIM.|
+interférence;interférences|Contact dentaire gênant pendant un mouvement excentrique (protrusion, rétrusion, latéralité).|
+équilibration;meulage sélectif|Suppression des prématurités et interférences par soustraction (meulage), addition ou déplacement ; irréversible.|
+butée antérieure|Petit plan sur les incisives qui empêche les contacts postérieurs et déprogramme les muscles en quelques minutes.|
+shift|Glissement de la RC vers la PIM ; antérieur de 1–1,25 mm chez ~90 % des sujets (physiologique), latéral = prématurité.|
+réflexe myotatique|Réflexe monosynaptique (fuseaux neuromusculaires → noyau moteur du V → motoneurone α) qui maintient le tonus des élévateurs contre la gravité.|Réflexe myotatique
+organes tendineux de Golgi|Récepteurs de tension des tendons, à l'origine du réflexe myotatique inverse (relaxation du muscle étiré).|Organe tendineux de Golgi
+LAD;ligament alvéolo-dentaire|Desmodonte : fibres obliques qui transforment la pression occlusale en tension sur l'os.|Ligament parodontal
+tripodisation|Contact d'une cuspide dans une fosse en trois points, qui centre les forces ; idéal mais rare.|
+TENS|Neurostimulation électrique transcutanée, utilisée pour la position « neuromusculaire » et contre la douleur musculaire.|Neurostimulation électrique transcutanée
+contracture myostatique|Raccourcissement musculaire non douloureux et réversible après une contraction prolongée.|
+DTM|Dysfonctionnement temporo-mandibulaire : douleurs, bruits et limitations de l'ATM et des muscles masticateurs.|Dysfonctionnement de l'articulation temporo-mandibulaire
+trismus|Limitation de l'ouverture buccale par co-contraction protectrice des muscles (soft end feel).|Trismus
+déflexion|Trajet d'ouverture dévié sans retour au milieu (limitation du condyle du même côté).|
+subluxation|Saut du condyle devant le tubercule en ouverture maximale avec bruit sourd ; non pathologique.|
+crépitements;crépitement|Bruits râpeux de l'ATM, signe d'atteinte dégénérative (red flag).|
+Shimstock|Feuille métallique de 8 µm sans encre : retenue à la traction = contact.|
+frémitus|Vibration d'une dent sentie au doigt quand le patient tapote en PIM ; signe de surcontact.|
+Mühlemann|Indice de mobilité dentaire en 4 classes (1 physiologique → 4 mobilité axiale).|
+érosion|Usure chimique (acides) des tissus dentaires.|Érosion dentaire
+attrition|Usure par frottement dent contre dent (facettes).|
+abrasion|Usure à trois corps par des particules (dentifrice, aliments).|
+abfraction|Lésion cervicale cunéiforme attribuée à la flexion de la dent (controversée).|Abfraction
+Ehlers-Danlos|Maladie génétique du collagène avec hyperlaxité ; hypermobilité mandibulaire (> 50 mm).|Syndrome d'Ehlers-Danlos
+articulateur;articulateurs|Simulateur des mouvements mandibulaires sur lequel on monte les modèles ; occluseur, semi-adaptable ou entièrement adaptable.|Articulateur dentaire
+occluseur|Appareil qui ne reproduit que l'ouverture-fermeture arbitraire ; pour l'unitaire avec DVO stable.|
+ARCON|Articulateur dont les boîtiers condyliens sont sur la branche supérieure, comme l'ATM.|
+arc facial|Arc qui transfère la position du maxillaire par rapport aux ATM vers l'articulateur (plan de Francfort).|Arc facial
+plan de Francfort|Plan horizontal de référence passant par le porion et le point sous-orbitaire.|Plan de Francfort
+plan de Camper|Plan passant par le tragus et l'aile du nez, parallèle au plan d'occlusion.|
+cire Moyco|Cire d'enregistrement de la RC, ramollie à 52 °C.|
+Willis|Compas de Willis : la distance œil–fente labiale égale la distance nez–menton (estimation de la DVO).|
+Wirth|Étude montrant que l'axe charnière réel est à moins de 6 mm du méat dans 80 % des cas.|
+# Sigles (générés depuis exp/)
+PL|Abréviation de « Ptérygoïdien Latéral ».|
+TM|Abréviation de « Temporo-Mandibulaire ».|
+DDS|Abréviation de « Dents De Sagesse ».|
+VL|Abréviation de « Vestibulo-Lingual ».|
+MV|Abréviation de « Mésio-Vestibulaire ».|
+MP|Abréviation de « Mésio-Palatine ».|
+DP|Abréviation de « Disto-Palatine ».|
+DV|Abréviation de « Disto-Vestibulaire ».|
+NT|Abréviation de « Non Travaillant ».|
+MS|Abréviation de « Musculo-Squelettique ».|
+AMO|Abréviation de « Anatomie Médicale Occlusale (rappel des notes) ».|
+NON-ARCON|Abréviation de « articulateur NON ARticulé CONdylien ».|
+V3|Abréviation de « nerf mandibulaire (3e branche du trijumeau) ».|

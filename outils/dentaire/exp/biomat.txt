@@ -1,0 +1,38 @@
+M&R|Mordançage et Rinçage
+M&R3|Mordançage et Rinçage en 3 étapes
+M&R2|Mordançage et Rinçage en 2 étapes
+SAM|Self-etch Adhesive (adhésif auto-Mordançant)
+SAM1|Auto-Mordançant en 1 étape
+SAM2|Auto-Mordançant en 2 étapes
+MDP|10-MéthacryloyloxyDécyl dihydrogénoPhosphate
+HEMA|HydroxyÉthyl MéthAcrylate
+TEGDMA|TriÉthylène Glycol DiMéthAcrylate
+UDMA|Uréthane DiMéthAcrylate
+Bis-GMA|Bisphénol A-GlycidylMéthAcrylate
+PMMA|PolyMéthAcrylate de Méthyle
+4-META|4-MÉthacryloxyéthyl Trimellitate Anhydride
+EDTA|Acide ÉthylèneDiamineTétraAcétique
+HAp|HydroxyApatite
+MMP|MétalloProtéinases Matricielles
+CFAO|Conception et Fabrication Assistées par Ordinateur
+CAO|Conception Assistée par Ordinateur
+FAO|Fabrication Assistée par Ordinateur
+DSL|DiSilicate de Lithium
+ZLS|Zirconia-reinforced Lithium Silicate
+TZP|Tetragonal Zirconia Polycrystal
+PICN|Polymer-Infiltrated Ceramic Network
+HP|Haute Performance
+HT|High Translucency (haute translucidité)
+LT|Low Translucency (basse translucidité)
+MO|Medium Opacity (opacité moyenne)
+CVI|Ciment Verre Ionomère
+CVI-MAR|Ciment Verre Ionomère Modifié par Adjonction de Résine
+CCM|Couronne Céramo-Métallique
+CCT|Couronne Céramo-Céramique (tout céramique)
+HF|acide FluorHydrique
+IDS|Immediate Dentin Sealing
+ADA|American Dental Association
+LED|Light-Emitting Diode
+UV|UltraViolets
+MPa|MégaPascal
+GPa|GigaPascal

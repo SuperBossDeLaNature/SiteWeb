@@ -25,6 +25,20 @@ Les réglages (matière, chapitres, nombre) sont choisis par l'hôte et envoyés
 2. Settings > Pages > Source : branche `main`, dossier `/ (root)`.
 3. Ouvre l'URL fournie sur deux téléphones : l'un crée un salon, l'autre rejoint avec le code ou le lien.
 
+## Rangement en dossiers (promo › quadrimestre)
+Les matières (quiz et Révision) sont rangées par promo puis par quadrimestre, et par UE quand il y en a.
+Un niveau qui n'a qu'un seul choix est sauté automatiquement ; le fil d'Ariane et la flèche ← remontent d'un dossier, et le site se souvient du dernier dossier ouvert.
+- `catalogue.js` : liste des promos (`QUIZ_PROMOS`) et rangement des matières de médecine (UE).
+- Une matière est rangée grâce à ses champs `promo`, `quad` et `ue` (les fichiers générés pour la dentisterie les contiennent déjà).
+- Pour un nouveau quadrimestre (ex. Q2) : générer les matières avec `quad: 'Q2'`, le dossier apparaît tout seul.
+
+## Dentisterie MA1 · Q1
+- Questions : `questions/dent-ma1-q1.js`, généré depuis le paquet `anki/Master_dentisterie_ma1.apkg` (7 matières, 3 891 questions ; une carte présente aussi dans le paquet « Facile » = niveau 🟢).
+- Tout l'outillage est dans `outils/dentaire/` : `gen/<clé>_*.txt` contient les 3 mauvaises réponses de chaque question (`n|faux1|faux2|faux3`) et la liste `L3:` des questions difficiles.
+  - Regénérer les questions : `python3 outils/dentaire/build_dent.py questions/dent-ma1-q1.js`
+  - Regénérer les fiches : `python3 outils/dentaire/build_rev_dent.py revision` (garde les cours de médecine dans `revision/index.js`).
+  - Glossaires dentaires : `outils/dentaire/terms/<clé>.txt` ; sigles : `outils/dentaire/exp/<clé>.txt`.
+
 ## Ajouter tes cours
 Dans `questions.js`, chaque matière a une liste de chapitres et des questions :
 
@@ -55,7 +69,7 @@ victoires / défaites / nuls par pseudo, filtre par matière. Seuls les duels en
 Si la table n'existe pas encore, l'écran l'indique : colle `supabase-setup.sql` dans Supabase > SQL Editor.
 
 ## Révision
-Bouton « 📚 Révision » : les 15 fiches résumés, avec les mots importants surlignés en bleu.
+Bouton « 📚 Fiches résumés » : les fiches résumés (15 de médecine, 7 de dentisterie), avec les mots importants surlignés en bleu.
 Survol (ordinateur) ou appui (téléphone) → bulle avec une explication + images d'exemple chargées depuis Wikipédia.
 - `revision/<matière>.js` : fiche + glossaire (généré, ne pas éditer à la main).
 - `outils/glossaires/<matière>.txt` : une ligne par mot : `mot;synonyme|définition|Titre de l'article Wikipédia` (titre vide = pas d'image).

@@ -1,0 +1,237 @@
+1|Masséter vs temporal|Pression de l'air vs salive|Os alvéolaire vs gencive
+2|Fortes mais intermittentes|Nulles au repos|Fortes et constantes
+3|Pantographie|Gnathométrie|Céphalométrie
+4|Masséter|Buccinateur|Orbiculaire des lèvres
+6|Distale|Linguale|Vestibulaire
+8|~25 ans|~40 ans|~80 ans
+9|10 %|30 %|95 %
+10|15 ans|35 ans|45 ans
+13|Gagner du temps|Réduire le coût|Limiter l'anesthésie
+14|Cuspides linguales inf. + palatines sup.|Bords incisifs sup. + cuspides vest. sup.|Sillons centraux inf.
+15|Sphère de Bonwill|Sphère de Spee|Sphère de Wilson
+16|Distale|Nulle (verticale)|Vestibulaire
+17|Mésiale|Nulle (verticale)|Linguale
+18|Courbe de Wilson|Courbe de Monson|Courbe de Bonwill
+21|Pour suivre la langue|Pour la phonation|Par manque de place
+24|Vestibulaire|Nulle|Distale
+27|Masséter|Temporal|Ptérygoïdien latéral
+28|Incisives et canines|Sillons et fosses|Crêtes marginales
+30|128 mm|116 mm|136 mm
+32|Vest. sup. + linguales inf.|Palatines sup. + linguales inf.|Vest. sup. + vest. inf.
+33|Guidage, protection des joues|Incision, phonation|Section du bol
+35|~1/6 de la largeur|~1/2 de la largeur|~1/10 de la largeur
+36|Vest. inf. + palatines sup.|Palatines sup. + linguales inf.|Vest. inf. + vest. sup.
+37|Larges, arrondies|Plates, émoussées|Doubles, bifides
+40|Cuspide guide plus large|Crête marginale plus haute|Fosse plus profonde
+41|Occlusion en ciseau|Classe III|Béance latérale
+42|Langue haute, respiration nasale|Classe II div. 2, bruxisme|Déglutition adulte, lèvres toniques
+44|Calage vertical|Guidage latéral|Protection de la langue
+46|Canines|Incisives centrales|2es molaires
+47|Classe II|Classe III|Classe II div. 2
+48|Embrasure 5–6 inf.|Fosse centrale de la 6 inf.|Sillon distal de la 6 inf.
+49|Sillon vestibulaire de la 6 sup.|Embrasure 6–7 sup.|Fosse centrale de la 6 sup.
+50|Sillon vestibulaire de la 6 inf.|Embrasure 5–6 inf.|Fosse distale de la 7 inf.
+52|Fosse distale de la 6 inf.|Embrasure 6–7 inf.|Sillon vestibulaire de la 7 inf.
+53|Sillon vestibulaire de la 6 inf.|Embrasure 5–6 inf.|Fosse centrale de la 7 inf.
+54|Embrasure 6–7 sup.|Sillon vestibulaire de la 6 sup.|Fosse centrale de la 5 sup.
+56|Embrasure canine–1re PM sup.|Fosse palatine de la canine sup.|Embrasure centrale–latérale sup.
+57|0–5°|35–45°|50–60°
+58|~1 mm|~8 mm|Au cingulum
+59|Recouvrement vertical|Décalage des milieux|Espace interincisif
+60|Recouvrement horizontal|Décalage sagittal molaire|Espace libre d'inocclusion
+61|Rétroclinée|Palato-versée|Ingressée
+62|Proclinées|Vestibulo-versées|Normales
+65|Classe II div. 1|Articulé croisé postérieur|Supraclusie
+66|Bruxisme, serrage|DDS, encombrement|Classe III, prognathie
+67|Enveloppe de fonction|Elles sont identiques|Enveloppe de mastication
+68|Ouverture, fermeture, déglutition|Incision, mastication, phonation|Rotation, translation, élévation
+69|Cuspides vest. inf. sur fosses sup.|Canines seules|Molaires seules
+70|Mésial|Interne|Vestibulaire
+71|Distal|Externe|Lingual
+73|Travaillants|Protrusifs|Rétrusifs
+74|Versant int. cusp. ling. inf.|Versant int. cusp. vest. inf.|Pointe cusp. pal. sup.
+75|Versant int. cusp. vest. inf.|Versant ext. cusp. vest. inf.|Fosse centrale inf.
+76|Versant ext. cusp. ling. inf.|Versant int. cusp. ling. inf.|Versant ext. cusp. vest. inf.
+77|Guidance canine|Fonction de groupe|Occlusion mutuellement protégée
+79|Incisives centrales|1res prémolaires|1res molaires
+81|Débute sur canine, finit sur molaire|Guidance par incisives seules|Contacts bilatéraux équilibrés
+82|Cusp. DV de la 7 sup.|Canine sup.|1re PM sup.
+84|Distal|Vestibulaire|Externe
+85|Mésial|Lingual|Interne
+86|Bloc postérieur|Molaires|Prémolaires
+88|Maxillaire, hyoïde, sphénoïde|Mandibule, hyoïde, occipital|Frontal, temporal, zygomatique
+89|Mandibule|Os hyoïde|Disque articulaire
+90|Impair et compact|Pair et plat|Impair et pneumatique
+91|Fronto-nasale|Transverse palatine|Zygomatico-maxillaire
+93|Fosse digastrique|Trigone mentonnier|Tubercule géni
+94|Cortical et spongieux|Compact et pneumatique|Membraneux et cartilagineux
+95|Coronoïde et styloïde|Condylien et mastoïde|Alvéolaire et angulaire
+97|8–10 mm|30–35 mm|10–12 mm
+98|18–23 mm|3–5 mm|12–15 mm
+100|Sommet du crâne|Nasion|Selle turcique
+101|Partie pétreuse|Mastoïde|Processus styloïde
+102|Tubercule articulaire|Processus zygomatique|Conduit auditif interne
+103|Processus mastoïde|Processus styloïde|Éminence pétreuse
+105|La DVO|La guidance canine|L'angle de Bennett
+107|Trochléenne simple|Sphéroïde|Ginglyme
+109|Bord postérieur|Bord antérieur|Zone bilaminaire
+110|Bord antérieur|Zone intermédiaire|Pôle médial
+111|Biconvexe|Plan|Concavo-convexe
+112|Triangulaire|Rectangulaire|Circulaire
+113|Arrondie|Rectangulaire|Filiforme
+115|Ostéoblastes et ostéocytes|Kératinocytes et mélanocytes|Myocytes et adipocytes
+116|Postéro-latérale|Postérieure|Supérieure
+117|Lame latérale du ptérygoïde|Fosse ptérygoïde|Arcade zygomatique
+118|Col du condyle|Processus coronoïde|Angle mandibulaire
+119|Crépitement|Limitation brutale|Bruit sourd unique
+121|Un|Trois|Quatre
+122|Translation|Rotation + translation|Aucun
+123|Rotation|Glissement latéral seul|Aucun
+125|Zone intermédiaire|Fossette ptérygoïdienne|Fissure tympanique
+127|Collagènes|Musculaires lisses|Réticulaires
+128|Élastiques|Musculaires striées|Nerveuses
+129|Bord postérieur du condyle|Processus coronoïde|Tubercule articulaire
+132|Tirer le disque en arrière à l'ouverture|Lubrifier l'articulation|Stabiliser le condyle en latéralité
+133|Se vide|Ne change pas|Se contracte
+134|Disque articulaire|Ligament capsulaire|Glande parotide
+136|Par suintement|Hydrodynamique|Électrostatique
+137|Limite|Hydrostatique|Visqueuse
+139|Adhésion|Les deux sont permanentes|Ni l'une ni l'autre
+143|Contraction, spasme, raideur|Calcification, ossification, fusion|Inflammation, infection, nécrose
+144|Temporo-mandibulaires|Sphéno-mandibulaires|Stylo-mandibulaires
+146|Temporo-mandibulaire|Sphéno-mandibulaire|Stylo-mandibulaire
+147|Sphénoïde → angle mandibulaire|Styloïde → angle|Zygoma → coronoïde
+148|Antéro-postérieures|Verticales supérieures|Rotationnelles
+149|VII (facial)|V2 (maxillaire)|IX (glosso-pharyngien)
+151|Horizontale interne|Capsulaire antérieure|Stylo-mandibulaire
+152|Oblique externe|Collatérale latérale|Sphéno-mandibulaire
+154|Sphéno-mandibulaire|Temporo-mandibulaire|Collatéral médial
+156|Faisceau inf. bilaminaire|Ligament stylo-mandibulaire|Ligament collatéral latéral
+157|Lig. TM horizontal + PLS|Lig. stylo-mandibulaire + disque|Lig. sphéno-mandibulaire + PLI
+158|Faciale|Linguale|Carotide interne
+160|Massétérique|Temporal profond antérieur|Lingual
+161|Translation antérieure du condyle|Rotation postérieure du condyle|Bascule du disque vers l'avant
+162|Antérieur|Médial|Aucune rotation
+164|PLS|Ligament capsulaire antérieur|Faisceau inf. bilaminaire
+165|Ligament TM + PLI|Liquide synovial + muscle temporal|Plexus veineux + masséter
+166|Faisceau sup. bilaminaire|Ligament collatéral|PLI
+170|Rétraction du disque|Translation du condyle|Dépression intra-articulaire
+172|Se déchire|Avance|S'aplatit
+173|Masséter, temporal, digastrique, buccinateur|Masséter, PM, mylohyoïdien, génio-hyoïdien|Temporal, PL, orbiculaire, buccinateur
+174|Masséter, temporal, PL|Temporal, digastrique, PM|Masséter, PL, digastrique
+175|Antérieur et postérieur|Supérieur et inférieur|Médial et latéral
+176|Fosse temporale|Lame ptérygoïde latérale|Fosse digastrique
+177|Processus coronoïde|Col du condyle|Face interne de l'angle
+179|Nerf temporal profond (V3)|Nerf facial (VII)|Nerf mylohyoïdien (V3)
+180|Losange|Rectangle|Fuseau
+181|Col du condyle|Face latérale de l'angle|Fosse digastrique
+182|Postérieure (horizontale)|Moyenne|Toutes équivalentes
+183|Antérieures (verticales)|Moyennes|Aucune
+184|Artère faciale|Artère linguale|Artère ptérygoïdienne
+185|Arcade zygomatique|Fosse temporale|Grande aile du sphénoïde
+186|Face latérale du ramus|Col du condyle|Processus coronoïde
+190|Fosse ptérygoïde|Grande aile du sphénoïde|Arcade zygomatique
+192|Masséter|Temporal postérieur|Digastrique
+193|PLI gauche|Les deux PLI|PLS gauche
+194|Ouvrir la bouche|Protruder la mandibule|Abaisser l'os hyoïde
+195|Augmentée|Inchangée|Nulle à gauche
+198|Nerf mylohyoïdien (V3)|Nerf hypoglosse (XII)|Nerf glosso-pharyngien (IX)
+199|Nerf facial (VII)|Nerf hypoglosse (XII)|Nerf lingual
+200|Processus mastoïde|Tubercules géniaux|Os hyoïde
+201|Génio-hyoïdien|Digastrique|Stylo-hyoïdien
+202|Masséter + temporal|PLS + PM|Temporal + PLS
+203|Digastrique, PLI, génio-hyoïdien|PLS, digastrique, PM|Temporal postérieur, PLI
+205|Phonation, respiration, salivation, gustation|Incision, respiration, sourire, toux|Mastication, bâillement, posture, déglutition
+206|Prémolaires|Molaires|Canines seules
+207|Deux|Trois|Six
+208|Propulsion|Élévation|Déplacement latéral
+209|Abaissement|Élévation|Rétrusion
+210|Déplacement latéral|Abaissement|Rétrusion
+211|Propulsion|Abaissement|Rotation latérale
+214|Non cyclique, fonctionnel|Réflexe de protection|Mouvement de déglutition
+217|Protruder|Ouvrir grand|Serrer
+218|1 contact en PIM|1 latéralité droite + gauche|1 déglutition
+220|Muscle masséter|Disque articulaire|Ligament capsulaire
+221|Broiement du bol|Écrasement (power stroke)|Déglutition
+223|Lèvres|Joues|Palais mou
+224|Cycles de Posselt|Cycles de Bennett|Cycles de Gysi
+225|Losange|Cercle|Huit
+226|30–35 mm|5–6 mm|40–50 mm
+227|16–18 mm|1–2 mm|10–12 mm
+228|± 15 mm|± 1 mm|± 25 mm
+229|Side shift|Tap-tap|Bennett shift
+230|10–12 mm|0,5 mm|20 mm
+231|Ouverture maximale|Protrusion|Bout-à-bout canin
+232|Côté non travaillant|Côté balançant|Côté médiotrusif
+235|Légère rotation postérieure|Translation latérale|Recul important
+237|Plus antérieur|Plus latéral|Identique
+239|Fin|Identique|Aléatoire
+240|~683 ms|~20 ms|~1 s
+241|Musculaires|Articulaires|Pulpaires
+243|Canines uniquement|Incisives|Molaires uniquement
+246|Plus verticale|Plus courte|Unilatérale stricte
+247|Plus amples, réguliers|Identiques|Plus rapides
+248|Cuspides hautes|Fosses profondes|Anatomie très marquée
+250|Extérieur → intérieur|Antérieur → postérieur|Vertical pur
+251|Intérieur → extérieur|Postérieur → antérieur|Vertical pur
+253|Faire protruder|Faire serrer en PIM|Latéralités au papier épais
+254|Digastriques|Ptérygoïdiens latéraux|Sus-hyoïdiens
+255|Temporal + masséter|Digastriques|Mylohyoïdiens
+257|Bouche ouverte, langue entre les dents|Bout-à-bout, lèvres ouvertes|Inocclusion, lèvres serrées
+259|Contacts dentaires|Lèvres ouvertes|Muscles masticateurs
+260|~194 ms|~2 s|~50 ms
+261|Deux|Quatre|Cinq
+263|Contre le voile du palais|Entre les incisives|Sur le plancher buccal
+265|1–2 s|30 s|0,5 s
+266|Gravité seule|Aspiration pharyngée|Mouvements de la langue
+267|Facial (VII)|Vague (X)|Hypoglosse (XII)
+269|Sur un mouvement excentrique|En position de repos|À l'ouverture maximale
+270|Sur le chemin de fermeture|En PIM|En RC uniquement
+273|Cause unique|Sans aucun rôle|Facteur protecteur
+274|Articulaires et musculaires|Gingivaux et osseux|Pulpaires et salivaires
+278|Meulage, couronne, extraction|Gouttière, ortho, chirurgie|Ajout, rebasage, attelle
+279|Symétrie stricte|Économie de temps|Correction maximale d'emblée
+280|Saines|Antérieures|Mandibulaires
+282|Meulage plus profond|Abstention|Gouttière définitive
+285|PIM|Mouvements excentriques|Relation centrée
+286|Chemin de fermeture|Relation centrée|Protrusion
+287|PIM|Chemin de fermeture|Relation centrée
+288|Mouvements excentriques|PIM|Chemin de fermeture
+289|> 0,2 mm|> 3 mm|Tout shift
+290|Frontal|Horizontal|Latéral
+291|Perte de proprioception|Fatigue articulaire|Douleur pulpaire
+292|Gouttière de reconditionnement|Papier d'occlusion|Cire Moyco
+293|Plusieurs heures|Quelques secondes|Une nuit
+295|Ouverture maximale, déglutition|Mastication, phonation|Serrage prolongé
+297|Le contact le plus fort|La PIM|La protrusion
+298|Versant disto-interne cusp. palatine|Versant mésio-externe cusp. vest.|Pointe cusp. palatine
+299|Versant mésio-interne cusp. vest.|Versant disto-externe cusp. linguale|Pointe cusp. vest.
+301|Fracture radiculaire|Hypersensibilité|Perte de la canine
+302|Versant disto-interne cusp. palatine|Pointe cusp. vest.|Versant mésio-externe cusp. palatine
+303|Versant mésio-interne cusp. linguale|Pointe cusp. linguale|Versant disto-interne cusp. vest.
+304|La maxillaire|Les deux|Aucune
+305|Contacts larges, unilatéraux, forts|Contacts surfaciques, antérieurs|Contacts uniquement molaires
+306|Supprimer le contact|Ajouter du composite|Réduire la cuspide
+307|Ajout de composite|Meulage de l'antagoniste uniquement|Abstention
+310|Supprimer tous les contacts|Augmenter le contact NT|Abstention
+311|Pans distaux, versants ext. vestibulaires|Pointes des cuspides|Faces linguales inf.
+312|Rétrusion sur canine seule|Rétrusion sur PM seule|Aucun contact
+313|1re prémolaire|Canine|Incisive latérale
+315|Bruxisme, abrasion, fluorose|Agénésie, rotation, diastème|Gingivite, récession, mobilité
+317|Fréquentes|Systématiques|Impossibles
+318|Diminué|Nul|Inchangé
+319|Travaillantes|Protrusives|Rétrusives
+320|Mobilité irréversible|Nécrose pulpaire|Fracture coronaire visible
+321|Occlusion balancée|Guidance incisive|Contacts molaires seuls
+323|Avancer le menton|Ouvrir grand|Serrer fort
+326|Interférences travaillantes|Prématurités|Interférences protrusives
+327|Guidance canine|Fonction de groupe|Parodonte sain
+328|Externes des cuspides guides|Pointes des cuspides supports|Faces vestibulaires
+330|Contact canine en latérotrusion|Contact incisif en protrusion|Contact molaire en PIM
+331|Mésio-externe cusp. support|Pointe cusp. palatine|Fosse centrale
+332|Disto-externe cusp. support|Pointe cusp. vest.|Fosse distale
+333|Sillon vers palatin|Réduction de la pointe|Ajout de composite
+334|Sillon vers vestibulaire|Réduction de la cuspide support|Approfondissement de la fosse
+337|Asymétrique|Avec déviation latérale|Sur une seule incisive
+340|Guidage sur les deux centrales|Désocclusion postérieure totale|Contact canin bilatéral
+L3: 3,8,9,10,15,27,30,35,40,42,44,49,50,52,53,54,56,57,58,61,70,71,74,75,76,82,84,85,90,91,93,97,98,100,101,102,112,113,115,117,127,128,129,133,137,145,147,148,149,154,156,157,158,159,160,175,176,177,179,184,185,186,190,195,198,199,200,201,224,228,230,235,237,240,255,260,263,265,267,268,298,299,301,302,303,304,311,312,313,315,320,325,326,328,331,332,333,334

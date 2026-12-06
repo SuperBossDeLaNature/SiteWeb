@@ -258,19 +258,107 @@ $('#btn-join').onclick   = () => {
   openRoom(c, 'guest');
 };
 
+/* ---------- Dossiers : promo > quadrimestre > (UE) > matière ---------- */
+const PROMOS = window.QUIZ_PROMOS || [];
+const promoOf = id => PROMOS.find(p => p.id === id) || { id, name: id || 'Autres', icon: '📁', color: '#64748b' };
+const quadName = q => ({ Q1: '1er quadrimestre', Q2: '2e quadrimestre' })[q] || q || 'Divers';
+const uniq = arr => [...new Set(arr)];
+function navGet(k){ try { const v = JSON.parse(store.get(k) || 'null'); if (v && typeof v === 'object') return v; } catch(e){} return { promo: null, quad: null }; }
+// Corrige la position (dossier disparu) et saute les niveaux qui n'ont qu'un seul choix.
+function navFix(nav, items){
+  const promos = uniq(items.map(i => i.promo));
+  if (nav.promo && !promos.includes(nav.promo)) nav.promo = nav.quad = null;
+  if (!nav.promo && promos.length === 1) nav.promo = promos[0];
+  const quads = uniq(items.filter(i => i.promo === nav.promo).map(i => i.quad));
+  if (nav.quad && !quads.includes(nav.quad)) nav.quad = null;
+  if (nav.promo && !nav.quad && quads.length === 1) nav.quad = quads[0];
+  return { promos, quads };
+}
+// Remonte d'un dossier ; renvoie false si on est déjà tout en haut.
+function navUp(nav, items){
+  const { promos, quads } = navFix(nav, items);
+  if (nav.quad && quads.length > 1){ nav.quad = null; return true; }
+  if (nav.promo && promos.length > 1){ nav.promo = nav.quad = null; return true; }
+  return false;
+}
+function folderCard(icon, name, info, color, onClick){
+  const b = document.createElement('button');
+  b.className = 'tcard folder'; b.style.setProperty('--c', color);
+  b.innerHTML = `<span class="ti">${icon}</span><span class="tn">${esc(name)}</span><span class="tc">${esc(info)}</span>`;
+  b.onclick = onClick;
+  return b;
+}
+/* box : conteneur ; items : objets avec promo / quad / ue ; leaf(item) : carte d'une matière ;
+   count(liste) : texte sous un dossier ; key : clé de mémorisation ; title : élément <h2> à mettre à jour. */
+function renderFolders({ box, items, leaf, count, key, title, leafTitle }){
+  const nav = navGet(key);
+  const { promos, quads } = navFix(nav, items);
+  store.set(key, JSON.stringify(nav));
+  const redraw = () => renderFolders({ box, items, leaf, count, key, title, leafTitle });
+  const go = (p, q) => { store.set(key, JSON.stringify({ promo: p, quad: q })); redraw(); window.scrollTo(0, 0); };
+  box.innerHTML = '';
+  // Fil d'Ariane
+  if (promos.length > 1 || quads.length > 1){
+    const bc = el('nav', 'crumbs');
+    const crumb = (txt, fn) => { const b = el('button', 'crumb' + (fn ? '' : ' cur'), txt); if (fn) b.onclick = fn; bc.appendChild(b); };
+    crumb('🗂️ Promos', nav.promo && promos.length > 1 ? () => go(null, null) : null);
+    if (nav.promo){
+      const p = promoOf(nav.promo);
+      bc.appendChild(el('span', 'crumb-sep', '›'));
+      crumb(p.icon + ' ' + p.name, nav.quad && quads.length > 1 ? () => go(nav.promo, null) : null);
+    }
+    if (nav.quad){ bc.appendChild(el('span', 'crumb-sep', '›')); crumb(quadName(nav.quad), null); }
+    box.appendChild(bc);
+  }
+  const g = el('div', 'theme-grid');
+  if (!nav.promo){
+    if (title) title.textContent = 'Choisis ta promo';
+    promos.forEach(id => {
+      const p = promoOf(id), list = items.filter(i => i.promo === id);
+      const nq = uniq(list.map(i => i.quad)).length;
+      g.appendChild(folderCard(p.icon, p.name, count(list) + (nq > 1 ? ` · ${nq} quadrimestres` : ''), p.color, () => go(id, null)));
+    });
+    box.appendChild(g); return;
+  }
+  if (!nav.quad){
+    const p = promoOf(nav.promo);
+    if (title) title.textContent = p.name;
+    quads.forEach(q => {
+      const list = items.filter(i => i.promo === nav.promo && i.quad === q);
+      g.appendChild(folderCard('📂', quadName(q), count(list), p.color, () => go(nav.promo, q)));
+    });
+    box.appendChild(g); return;
+  }
+  if (title) title.textContent = leafTitle;
+  const list = items.filter(i => i.promo === nav.promo && i.quad === nav.quad);
+  const ues = uniq(list.map(i => i.ue || ''));
+  ues.forEach(ue => {
+    if (ue && ues.length > 1) box.appendChild(el('h3', 'rev-ue', ue));
+    const gg = el('div', 'theme-grid');
+    list.filter(i => (i.ue || '') === ue).forEach(i => gg.appendChild(leaf(i)));
+    box.appendChild(gg);
+  });
+}
+
 /* ---------- Thèmes ---------- */
+const plural = (n, s) => `${n} ${s}${n > 1 ? 's' : ''}`;
 function renderThemes(){
-  const g = $('#theme-grid'); g.innerHTML = '';
-  THEMES.forEach(t => {
-    const b = document.createElement('button');
-    b.className = 'tcard'; b.style.setProperty('--c', t.color);
-    const nch = t.chapters ? ` · ${t.chapters.length} chapitres` : '';
-    b.innerHTML = `<span class="ti">${t.icon}</span><span class="tn">${esc(t.name)}</span><span class="tc">${t.questions.length} questions${nch}</span>`;
-    b.onclick = () => openSetup(t.key);
-    g.appendChild(b);
+  renderFolders({
+    box: $('#theme-grid'), items: THEMES, key: 'md_nav_quiz', title: $('#themes-title'), leafTitle: 'Choisis une matière',
+    count: list => `${plural(list.length, 'matière')} · ${list.reduce((s, t) => s + t.questions.length, 0)} questions`,
+    leaf: t => {
+      const b = document.createElement('button');
+      b.className = 'tcard'; b.style.setProperty('--c', t.color);
+      const nch = t.chapters ? ` · ${t.chapters.length} chapitres` : '';
+      b.innerHTML = `<span class="ti">${t.icon}</span><span class="tn">${esc(t.name)}</span><span class="tc">${t.questions.length} questions${nch}</span>`;
+      b.onclick = () => openSetup(t.key);
+      return b;
+    }
   });
 }
 $('#themes-back').onclick = () => {
+  const nav = navGet('md_nav_quiz');
+  if (navUp(nav, THEMES)){ store.set('md_nav_quiz', JSON.stringify(nav)); renderThemes(); return; }
   if (pending === 'rematch') show('s-result');
   else { document.documentElement.style.removeProperty('--accent'); show('s-home'); }
 };
@@ -1222,19 +1310,16 @@ const REV = { cur: null, loading: {} };
 const revIndex = window.REVISION_INDEX || [];
 
 function revRenderList(){
-  const box = $('#rev-list'); box.innerHTML = '';
-  const ues = [...new Set(revIndex.map(r => r.ue))];
-  ues.forEach(ue => {
-    box.appendChild(el('h3', 'rev-ue', ue));
-    const g = el('div', 'theme-grid');
-    revIndex.filter(r => r.ue === ue).forEach(r => {
+  renderFolders({
+    box: $('#rev-list'), items: revIndex, key: 'md_nav_rev', title: $('#rev-title'), leafTitle: 'Fiches résumés',
+    count: list => plural(list.length, 'cours'),
+    leaf: r => {
       const b = document.createElement('button');
       b.className = 'tcard'; b.style.setProperty('--c', r.color);
       b.innerHTML = `<span class="ti">${r.icon}</span><span class="tn">${esc(r.title)}</span><span class="tc">${r.nsec} parties · ${r.nterms} mots expliqués</span>`;
       b.onclick = () => revOpen(r.key);
-      g.appendChild(b);
-    });
-    box.appendChild(g);
+      return b;
+    }
   });
 }
 
@@ -1268,8 +1353,41 @@ async function revOpen(key){
   glHide();
 }
 $('#btn-rev').onclick = () => { revRenderList(); homeCounts(); show('s-rev'); };
+$('#rev-hero-sub').textContent = `${revIndex.length} cours · mots clés expliqués en bulle`;
+
+/* ---------- Paquets Anki : choix à la carte ---------- */
+const DECKS = window.ANKI_DECKS || [];
+function ankiOpen(){
+  const box = $('#anki-list'); box.innerHTML = '';
+  DECKS.forEach((d, i) => {
+    const lab = el('label', 'anki-it');
+    const cb = document.createElement('input'); cb.type = 'checkbox'; cb.dataset.i = i;
+    lab.append(cb, el('span', 'anki-ic', d.icon), el('span', 'anki-nm', d.label), el('small', 'anki-sz', d.size));
+    box.appendChild(lab);
+  });
+  $('#anki-dlg').hidden = false;
+}
+function ankiClose(){ $('#anki-dlg').hidden = true; }
+$('#btn-anki').onclick = ankiOpen;
+$('#anki-x').onclick = ankiClose;
+$('#anki-dlg').onclick = e => { if (e.target.id === 'anki-dlg') ankiClose(); };
+$('#anki-go').onclick = () => {
+  const sel = $$('#anki-list input:checked').map(c => DECKS[+c.dataset.i]);
+  if (!sel.length){ toast('Coche au moins un paquet'); return; }
+  // un lien par paquet, avec un petit délai pour que le navigateur accepte plusieurs téléchargements
+  sel.forEach((d, k) => setTimeout(() => {
+    const a = document.createElement('a'); a.href = d.file; a.download = d.name;
+    document.body.appendChild(a); a.click(); a.remove();
+  }, k * 600));
+  ankiClose();
+  toast(sel.length > 1 ? `${sel.length} paquets en téléchargement` : 'Téléchargement lancé');
+};
 $('#rev-err').onclick = () => { errRender(); show('s-err'); };
-$('#rev-back').onclick = () => show('s-home');
+$('#rev-back').onclick = () => {
+  const nav = navGet('md_nav_rev');
+  if (navUp(nav, revIndex)){ store.set('md_nav_rev', JSON.stringify(nav)); revRenderList(); return; }
+  show('s-home');
+};
 $('#revr-back').onclick = () => { glHide(); document.body.classList.remove('reading'); document.documentElement.style.removeProperty('--accent'); show('s-rev'); };
 $('#revr-toc-btn').onclick = () => { const t = $('#revr-toc'); t.hidden = !t.hidden; };
 $('#revr-up').onclick = () => window.scrollTo({ top: 0, behavior: 'smooth' });

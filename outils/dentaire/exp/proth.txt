@@ -1,0 +1,34 @@
+PAP|Prothèse Amovible Partielle
+PAC|Prothèse Amovible Complète
+PACSI|Prothèse Amovible Complète Stabilisée sur Implants
+JPP|Joint Palatin Postérieur
+LPGC|Ligne de Plus Grand Contour
+RC|Relation Centrée
+IM|Intercuspidie Maximale
+PM|PréMolaire
+IL|Incisive Latérale
+M2|2e Molaire
+DO|Dentisterie Opératoire
+CBCT|Cone Beam Computed Tomography
+ATM|Articulation Temporo-Mandibulaire
+HBD|Hygiène Bucco-Dentaire
+DVO|Dimension Verticale d'Occlusion
+PEI|Porte-Empreinte Individuel
+INAMI|Institut National d'Assurance Maladie-Invalidité
+BIM|Bénéficiaire de l'Intervention Majorée
+VIPO|Veufs, Invalides, Pensionnés, Orphelins
+MOD|Mésio-Occluso-Distale
+RCR|Reconstitution Corono-Radiculaire
+RCRC|Reconstitution Corono-Radiculaire Coulée
+RCRF|Reconstitution Corono-Radiculaire Foulée
+MMP|MétalloProtéinases Matricielles
+GP|Gutta-Percha
+LAD|Ligament Alvéolo-Dentaire
+PE|Porte-Empreinte
+PEEK|PolyÉtherÉtherKétone
+ADLC|Amorphous Diamond-Like Carbon
+CFAO|Conception et Fabrication Assistées par Ordinateur
+RTX|Locator « RTX » (rétention externe)
+H2O2|peroxyde d'hydrogène (eau oxygénée)
+ISO|International Organization for Standardization
+Cr-Co|Chrome-Cobalt

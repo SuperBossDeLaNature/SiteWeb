@@ -1,0 +1,12 @@
+INAMI|Institut National d'Assurance Maladie-Invalidité
+PMS|Psycho-Médico-Social
+BIM|Bénéficiaire de l'Intervention Majorée
+UCL|Université Catholique de Louvain
+ULB|Université Libre de Bruxelles
+HE|Haute École
+QI|Quotient Intellectuel
+NL|NéerLandais
+FR|FRançais
+ORL|Oto-Rhino-Laryngologie
+FOXP2|FOrkhead boX P2
+SNC|Système Nerveux Central

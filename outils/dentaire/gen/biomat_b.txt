@@ -1,0 +1,101 @@
+199|Indication de choix|Réservée aux bridges|Obligatoire en stratifié
+201|30 %|50 %|5 %
+203|< 1 mm|1,5 mm|2 mm
+205|Composante vitreuse|Taux de cristaux élevé|Cuisson à haute température
+206|Vita Enamic|IPS Empress CAD|Vita Mark II
+207|50 MPa à 37 °C|300 MPa à 1 500 °C|1 atm à 120 °C
+208|50 %|70 %|95 %
+209|55–75 % vs 100 %|80 % vs 80 %|100 % vs 90 %
+210|Zircone et Vita Mark II|Empress CAD et Enamic|Suprinity et Celtra Duo
+212|Couleur du bloc, marque, prix, poids, fluor|Taille, poids, odeur, marque, recul|Opacité, dureté, densité, conductivité, prix
+214|Haute ténacité (remplace la dentine)|Hybride teinté|Haute opacité (masque)
+215|0,3–0,5 mm (émail seul)|0,8 mm (armature)|2,5–3 mm (dentine seule)
+216|0,5 mm (0,25 + 0,25)|1,5 mm (1 + 0,5)|0,3 mm (armature seule)
+218|Trop translucide|Grisâtre|Trop fragile
+219|HT|LT|HO
+220|Plus faible|Identique|Nulle (absorption pure)
+221|Émail (prismes)|Cément|Pulpe
+222|Augmente|Ne change pas|Double
+223|Orangée|Verdâtre|Rouge
+224|Bleutée|Violette|Blanche
+225|Tiers cervical|Face palatine|Collet
+226|Vanini|Vita|Munsell
+227|Yamamoto|Magne|Chu
+229|≈ 360 mW/cm²|≈ 160 mW/cm²|≈ 600 mW/cm²
+231|1 mm|2 mm|0,1 mm
+251|Teinte, forme, prix|Colle, ciment, provisoire|Anesthésie, isolation, empreinte
+256|Esthétique, solidité|Isolation thermique, fluor|Rétention, translucidité
+257|Usure, fracture de la céramique|Décoloration, perte de brillance|Récession, perte de vitalité
+258|Fluor, translucidité, dureté|Rétraction, expansion, porosité|Microclavetage, sablage, silane
+260|≈ 50 MPa|≈ 200 MPa|≈ 30 MPa
+261|50 MPa|100 MPa|30 MPa
+262|Basique (puis acidification)|Neutre en permanence|Basique en permanence
+263|0,5 g / 1,5 mL|3–4 g / 0,1 mL|1 g / 1 mL
+264|Reste la moitié|Reste 1/10|Après 1 an d'ouverture
+265|10–15 s|5 min|3 s
+266|Effet de coin|Effet de ventouse|Effet de cerclage
+270|Facettes, inlays céramique, collages|Provisoires, scellement de bridges collés|Zircone, tenons fibrés, facettes
+271|Ketac Cem|Durelon|Panavia
+272|Wilson|Nakabayashi|Buonocore
+274|Céramique + zircone|Alliages précieux uniquement|Composites uniquement
+277|Harvard|Fuji|RelyX Unicem
+279|Couche hybride|Brides de résine|Couche de silane
+280|Calcium|Zinc|Phosphate
+281|Température de mélange|Durée de polymérisation|Taille des particules
+283|Facettes, inlays céramique|Tenons fibrés, facettes|Collages minimes, inlays composite
+284|Harvard / Phospha CEM|Durelon / Poly F|Panavia / Variolink
+285|CVI-HV|CPM|RMGI-F
+289|Résines MDP / 4-META|Ciments acide-base|Silicates de zinc
+290|Buonocore|Fusayama|Bowen
+291|30 MPa|5 MPa|50 MPa
+292|15 MPa|5 MPa|60 MPa
+293|Panavia V5|RelyX Unicem|Variolink Esthetic
+295|Chémo seule|Photo seule|Thermique
+296|30 / 30 MPa|5 / 20 MPa|25 / 5 MPa
+297|14 MPa|5 MPa|50 MPa
+299|1995|2012|1980
+300|≈ 50 µm|≈ 100 µm|≈ 0,5 µm
+302|Prise acide-base|Liaison chimique|Antibactérien
+303|Diminuer la sensibilité|Accélérer la prise|Améliorer la teinte
+304|Al₂O₃, 5 cm, 20 s, 4 bars|Bicarbonate, 1 cm, 30 s, 6 bars|Silice, 3 cm, 2 s, 1 bar
+305|DBA (Dentin Bonding Agent)|IDA (Immediate Dentin Adhesion)|DIS (Dentin Isolation Seal)
+306|Al₂O₃ 250 µm, 5 cm, 20 s, 4 bars|Silice 30 µm, 1 cm, 30 s, 6 bars|Al₂O₃ 110 µm, 3 cm, 2 s, 1 bar
+307|Acide fluorhydrique|Alcool à 70 %|Hypochlorite
+308|Air sec, 10 s|Alcool, 30 s|Eau du robinet, 5 s
+310|HF ou silane seul|Mordançage H₃PO₄ seul|Aucun traitement
+313|37 % ou 40 %|1 % ou 2 %|15 % ou 20 %
+314|60 s|120 s|5 s
+315|20 s|120 s|10 s
+316|60 s|20 s|240 s
+318|Cristaux de leucite|Oxyde d'aluminium|Phosphate de calcium
+319|Rinçage 10 s, HF 30 s, séchage 5 s|Alcool 1 min, silane 30 s, air 2 min|Sablage 5 s, H₃PO₄ 2 min, rinçage 10 s
+322|HF 9 % + silane|H₃PO₄ + silane|HF 5 % + MDP
+324|Bis-GMA|HEMA|4-META
+325|5 s|20 s|5 min
+326|Ionique puis métallique|Covalente puis van der Waals|Hydrogène seule
+327|Le collagène|L'hydroxyapatite|La phase cristalline
+328|50 °C, 10 min|150 °C, 10 s|200 °C, 5 min
+329|100 ± 5 °C, 2 min|80 ± 5 °C, 10 s|37 °C, 5 min
+331|Silanisation|Galvanisation|Oxydation
+332|250 à 300 µm|10 à 20 µm|5 µm
+333|Un silane|Du HF|Un adhésif SAM1
+334|Prix, marque, couleur, odeur|Âge, sexe, hygiène, tabac|Durée, saison, fatigue, horaire
+336|Scellement au phosphate de zinc|Scellement provisoire|Scellement au polycarboxylate
+337|90°, 3 mm|30°, 0,5 mm|60°, 2 à 3 mm
+338|Ciment phosphate de zinc|CVI conventionnel|Ciment provisoire
+339|Rinçage à l'eau, séchage|Fraisage, sablage|Polissage, HF
+341|Remordançage|Silanisation|Rescellement
+344|Tooth Primer|K-Etchant|Clearfil SE Bond
+345|Appliquer, rincer|Appliquer, photopolymériser 20 s|Mélanger, attendre 5 min
+346|HF 9 % + silane|H₃PO₄ seul|Aucun traitement
+347|Acide phosphorique 37 % (60 s)|Sablage (20 s)|Silane seul
+348|K-Etchant 30 s|HF 5 % 20 s|Aucun mordançage
+349|20 s|1 s|60 s
+350|30 s|10 min|Aucun maintien
+351|30 s|5 min|10 min
+352|2 min|10 s|5 min
+353|3 s|40 s|60 s
+355|1 min|30 min|24 h
+356|Sablage + Tooth Primer|HF 20 s + adhésif|Aucun traitement
+357|HF + silane|K-Etchant + Tooth Primer|H₃PO₄ seul
+L3: 201,207,208,209,210,216,226,227,229,231,260,261,263,264,265,272,290,291,292,293,296,297,299,300,304,306,313,315,316,319,328,329,332,337,343,347,348,349,350,351,352,353,355,356,357,371,373
